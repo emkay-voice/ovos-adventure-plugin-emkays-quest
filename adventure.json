@@ -1,0 +1,1908 @@
+{
+ "format": 1,
+ "id": "emkays-quest",
+ "start": "throne",
+ "win": "balcony",
+ "music": {
+  "style": "polka",
+  "tempo": 108,
+  "parts": [
+   "drums",
+   "bass",
+   "accordion",
+   "piano"
+  ],
+  "volume": 0.2
+ },
+ "win_music": {
+  "style": "pop",
+  "tempo": 120,
+  "volume": 0.35
+ },
+ "voices": {
+  "king": {
+   "picture": "king_on",
+   "off": "king_off",
+   "at": [
+    684,
+    14,
+    104
+   ],
+   "rooms": [
+    "throne"
+   ],
+   "chatter": [
+    "king_1",
+    "king_2",
+    "king_3"
+   ],
+   "every": 4
+  },
+  "hans": {
+   "picture": "hans_on",
+   "off": "hans_off",
+   "at": [
+    684,
+    14,
+    104
+   ],
+   "rooms": [
+    "courtyard",
+    "hall",
+    "garden",
+    "village"
+   ],
+   "chatter": [
+    "hans_1",
+    "hans_2",
+    "hans_3",
+    "hans_4",
+    "hans_5"
+   ],
+   "every": 5
+  },
+  "prince": {
+   "picture": "prince_on",
+   "off": "prince_off",
+   "at": [
+    684,
+    14,
+    104
+   ],
+   "rooms": [
+    "cloudtop",
+    "giant_gate",
+    "giant_kitchen",
+    "giant_hall",
+    "city",
+    "bridge"
+   ],
+   "chatter": [
+    "prince_1",
+    "prince_2",
+    "prince_3",
+    "prince_4"
+   ],
+   "every": 4
+  },
+  "cat": {
+   "picture": "cat_on",
+   "off": "cat_off",
+   "at": [
+    684,
+    14,
+    104
+   ],
+   "rooms": [
+    "rabbit",
+    "hall_of_doors",
+    "alice_garden",
+    "tea_party",
+    "croquet"
+   ],
+   "chatter": [
+    "cat_1",
+    "cat_2",
+    "cat_3",
+    "cat_4"
+   ],
+   "every": 3
+  }
+ },
+ "rooms": {
+  "throne": {
+   "exits": {
+    "hall": {},
+    "balcony": {
+     "locked": [
+      "has:mirror",
+      "has:tinderbox",
+      "has:goose"
+     ],
+     "locked_say": "balcony_locked"
+    }
+   }
+  },
+  "balcony": {
+   "exits": {}
+  },
+  "hall": {
+   "exits": {
+    "throne": {},
+    "kitchen": {},
+    "library": {},
+    "guestroom": {},
+    "spinroom": {},
+    "courtyard": {}
+   }
+  },
+  "kitchen": {
+   "exits": {
+    "hall": {}
+   }
+  },
+  "library": {
+   "exits": {
+    "hall": {}
+   }
+  },
+  "guestroom": {
+   "exits": {
+    "hall": {}
+   }
+  },
+  "spinroom": {
+   "exits": {
+    "hall": {}
+   }
+  },
+  "courtyard": {
+   "exits": {
+    "hall": {},
+    "garden": {},
+    "village": {},
+    "well": {
+     "locked": "rope_tied",
+     "locked_say": "well_deep"
+    }
+   }
+  },
+  "garden": {
+   "exits": {
+    "courtyard": {},
+    "cloudtop": {
+     "locked": "beanstalk",
+     "locked_say": "no_beanstalk"
+    }
+   }
+  },
+  "village": {
+   "exits": {
+    "courtyard": {},
+    "smithy": {},
+    "forest_edge": {},
+    "bridge": {},
+    "harbor": {}
+   }
+  },
+  "smithy": {
+   "exits": {
+    "village": {}
+   }
+  },
+  "well": {
+   "exits": {
+    "courtyard": {},
+    "meadow": {}
+   }
+  },
+  "meadow": {
+   "exits": {
+    "well": {},
+    "holle": {}
+   }
+  },
+  "holle": {
+   "exits": {
+    "meadow": {}
+   }
+  },
+  "forest_edge": {
+   "exits": {
+    "village": {},
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "deep_forest": {
+   "exits": {
+    "forest_edge": {},
+    "grandma": {},
+    "gingerbread": {},
+    "mine": {},
+    "thornhedge": {},
+    "rapunzel": {},
+    "clearing": {},
+    "rabbit": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   },
+   "dark": true,
+   "dark_say": "forest_dark"
+  },
+  "grandma": {
+   "exits": {
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "gingerbread": {
+   "exits": {
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "mine": {
+   "exits": {
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "thornhedge": {
+   "exits": {
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "clearing": {
+   "exits": {
+    "deep_forest": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "rapunzel": {
+   "exits": {
+    "deep_forest": {},
+    "rapunzel_top": {
+     "locked": "hair_down",
+     "locked_say": "tower_high"
+    }
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "rapunzel_top": {
+   "exits": {
+    "rapunzel": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "rabbit": {
+   "exits": {
+    "deep_forest": {},
+    "hall_of_doors": {}
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 56,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "hall_of_doors": {
+   "exits": {
+    "rabbit": {},
+    "alice_garden": {
+     "locked": "small",
+     "locked_say": "door_tiny"
+    }
+   },
+   "music": {
+    "style": "disco",
+    "tempo": 112,
+    "volume": 0.2
+   }
+  },
+  "alice_garden": {
+   "exits": {
+    "hall_of_doors": {},
+    "tea_party": {},
+    "croquet": {}
+   },
+   "music": {
+    "style": "disco",
+    "tempo": 112,
+    "volume": 0.2
+   }
+  },
+  "tea_party": {
+   "exits": {
+    "alice_garden": {}
+   },
+   "music": {
+    "style": "disco",
+    "tempo": 112,
+    "volume": 0.2
+   }
+  },
+  "croquet": {
+   "exits": {
+    "alice_garden": {},
+    "garden": {
+     "locked": "has:mirror",
+     "locked_say": "glass_dull"
+    }
+   },
+   "music": {
+    "style": "disco",
+    "tempo": 112,
+    "volume": 0.2
+   }
+  },
+  "bridge": {
+   "exits": {
+    "village": {},
+    "hollow_tree": {
+     "locked": "troll_gone",
+     "locked_say": "troll_blocks"
+    }
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "hollow_tree": {
+   "exits": {
+    "bridge": {},
+    "chamber1": {},
+    "copper_castle": {}
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "chamber1": {
+   "exits": {
+    "hollow_tree": {},
+    "chamber2": {
+     "locked": "dog1_calm",
+     "locked_say": "dog1_blocks"
+    }
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "chamber2": {
+   "exits": {
+    "chamber1": {},
+    "chamber3": {
+     "locked": "dog2_calm",
+     "locked_say": "dog2_blocks"
+    }
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "chamber3": {
+   "exits": {
+    "chamber2": {}
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "copper_castle": {
+   "exits": {
+    "hollow_tree": {}
+   },
+   "music": {
+    "style": "march",
+    "tempo": 100,
+    "volume": 0.2
+   }
+  },
+  "cloudtop": {
+   "exits": {
+    "garden": {},
+    "giant_gate": {}
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "giant_gate": {
+   "exits": {
+    "cloudtop": {},
+    "giant_kitchen": {
+     "locked": "let_in",
+     "locked_say": "gate_shut"
+    }
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "giant_kitchen": {
+   "exits": {
+    "giant_gate": {},
+    "giant_hall": {}
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "giant_hall": {
+   "exits": {
+    "giant_kitchen": {}
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "harbor": {
+   "exits": {
+    "village": {},
+    "beach": {},
+    "city": {}
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "beach": {
+   "exits": {
+    "harbor": {},
+    "sea_cave": {
+     "locked": "has:pearl",
+     "locked_say": "cant_breathe"
+    }
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "sea_cave": {
+   "exits": {
+    "beach": {}
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "city": {
+   "exits": {
+    "harbor": {},
+    "desert": {}
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "desert": {
+   "exits": {
+    "city": {},
+    "aladdin_cave": {}
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "aladdin_cave": {
+   "exits": {
+    "desert": {}
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  }
+ },
+ "items": {
+  "king": {
+   "in": "throne",
+   "at": [
+    300,
+    120,
+    200
+   ]
+  },
+  "storybook": {
+   "in": "library",
+   "at": [
+    330,
+    250,
+    140
+   ]
+  },
+  "cook": {
+   "in": "kitchen",
+   "at": [
+    140,
+    180,
+    200
+   ]
+  },
+  "bone": {
+   "in": "kitchen",
+   "take": true,
+   "at": [
+    560,
+    400,
+    70
+   ]
+  },
+  "cake": {
+   "in": "kitchen",
+   "hidden": true,
+   "take": true,
+   "at": [
+    460,
+    300,
+    70
+   ]
+  },
+  "mattresses": {
+   "in": "guestroom",
+   "at": [
+    260,
+    70,
+    300
+   ]
+  },
+  "pea": {
+   "in": "guestroom",
+   "hidden": true,
+   "take": true,
+   "at": [
+    600,
+    420,
+    40
+   ]
+  },
+  "daughter": {
+   "in": "spinroom",
+   "at": [
+    440,
+    190,
+    190
+   ]
+  },
+  "wheel": {
+   "in": "spinroom",
+   "at": [
+    130,
+    200,
+    210
+   ]
+  },
+  "thread": {
+   "in": "spinroom",
+   "hidden": true,
+   "take": true,
+   "at": [
+    360,
+    400,
+    70
+   ]
+  },
+  "hans": {
+   "in": "courtyard",
+   "at": [
+    430,
+    220,
+    170
+   ]
+  },
+  "goat": {
+   "in": "courtyard",
+   "hidden": true,
+   "take": true,
+   "at": [
+    610,
+    300,
+    120
+   ]
+  },
+  "crow": {
+   "in": "courtyard",
+   "hidden": true,
+   "take": true,
+   "at": [
+    330,
+    230,
+    70
+   ]
+  },
+  "clog": {
+   "in": "courtyard",
+   "hidden": true,
+   "take": true,
+   "at": [
+    380,
+    410,
+    60
+   ]
+  },
+  "well": {
+   "in": "courtyard",
+   "picture": "well_thing",
+   "at": [
+    130,
+    250,
+    160
+   ]
+  },
+  "beanpatch": {
+   "in": "garden",
+   "at": [
+    300,
+    360,
+    200
+   ]
+  },
+  "beanstalk": {
+   "in": "garden",
+   "visible": {
+    "needs": "beanstalk"
+   },
+   "at": [
+    340,
+    0,
+    400
+   ]
+  },
+  "smith": {
+   "in": "smithy",
+   "at": [
+    420,
+    180,
+    200
+   ]
+  },
+  "rope": {
+   "in": "smithy",
+   "take": true,
+   "at": [
+    140,
+    220,
+    100
+   ]
+  },
+  "lantern": {
+   "in": "smithy",
+   "take": true,
+   "light": true,
+   "at": [
+    680,
+    380,
+    80
+   ]
+  },
+  "seller": {
+   "in": "village",
+   "at": [
+    140,
+    200,
+    180
+   ]
+  },
+  "beans": {
+   "in": "village",
+   "hidden": true,
+   "take": true,
+   "at": [
+    310,
+    410,
+    60
+   ]
+  },
+  "matchgirl": {
+   "in": "village",
+   "at": [
+    600,
+    260,
+    140
+   ]
+  },
+  "oven": {
+   "in": "meadow",
+   "at": [
+    80,
+    220,
+    180
+   ]
+  },
+  "bread": {
+   "in": "meadow",
+   "hidden": true,
+   "take": true,
+   "at": [
+    280,
+    400,
+    70
+   ]
+  },
+  "appletree": {
+   "in": "meadow",
+   "at": [
+    520,
+    60,
+    260
+   ]
+  },
+  "holle": {
+   "in": "holle",
+   "picture": "holle_thing",
+   "at": [
+    140,
+    170,
+    210
+   ]
+  },
+  "featherbed": {
+   "in": "holle",
+   "use_here": true,
+   "at": [
+    460,
+    260,
+    200
+   ]
+  },
+  "gold": {
+   "in": "holle",
+   "hidden": true,
+   "take": true,
+   "at": [
+    400,
+    420,
+    60
+   ]
+  },
+  "signpost": {
+   "in": "forest_edge",
+   "at": [
+    340,
+    200,
+    180
+   ]
+  },
+  "wolf": {
+   "in": "grandma",
+   "at": [
+    380,
+    220,
+    220
+   ]
+  },
+  "witch": {
+   "in": "gingerbread",
+   "at": [
+    520,
+    200,
+    190
+   ]
+  },
+  "cage": {
+   "in": "gingerbread",
+   "at": [
+    120,
+    230,
+    170
+   ]
+  },
+  "dwarfs": {
+   "in": "mine",
+   "at": [
+    30,
+    240,
+    230
+   ]
+  },
+  "coffin": {
+   "in": "mine",
+   "at": [
+    380,
+    210,
+    240
+   ]
+  },
+  "hedge": {
+   "in": "thornhedge",
+   "at": [
+    160,
+    120,
+    480
+   ]
+  },
+  "rumpel": {
+   "in": "clearing",
+   "visible": {
+    "unless": "rumpel_gone"
+   },
+   "at": [
+    330,
+    200,
+    180
+   ]
+  },
+  "rapunzel": {
+   "in": "rapunzel",
+   "picture": "rapunzel_thing",
+   "at": [
+    370,
+    30,
+    120
+   ]
+  },
+  "ball": {
+   "in": "rapunzel_top",
+   "take": true,
+   "at": [
+    520,
+    380,
+    70
+   ]
+  },
+  "whiterabbit": {
+   "in": "rabbit",
+   "at": [
+    520,
+    300,
+    120
+   ]
+  },
+  "bottle": {
+   "in": "hall_of_doors",
+   "take": true,
+   "at": [
+    380,
+    300,
+    70
+   ]
+  },
+  "cards": {
+   "in": "alice_garden",
+   "at": [
+    480,
+    230,
+    180
+   ]
+  },
+  "roses": {
+   "in": "alice_garden",
+   "at": [
+    80,
+    230,
+    220
+   ]
+  },
+  "hatter": {
+   "in": "tea_party",
+   "at": [
+    430,
+    170,
+    200
+   ]
+  },
+  "redcap": {
+   "in": "tea_party",
+   "at": [
+    140,
+    220,
+    160
+   ]
+  },
+  "paint": {
+   "in": "tea_party",
+   "hidden": true,
+   "take": true,
+   "at": [
+    330,
+    330,
+    70
+   ]
+  },
+  "queen": {
+   "in": "croquet",
+   "at": [
+    420,
+    150,
+    220
+   ]
+  },
+  "mirror": {
+   "in": "croquet",
+   "hidden": true,
+   "take": true,
+   "at": [
+    250,
+    260,
+    100
+   ]
+  },
+  "troll": {
+   "in": "bridge",
+   "at": [
+    340,
+    240,
+    200
+   ]
+  },
+  "tinderwitch": {
+   "in": "hollow_tree",
+   "at": [
+    520,
+    200,
+    190
+   ]
+  },
+  "apron": {
+   "in": "hollow_tree",
+   "hidden": true,
+   "take": true,
+   "at": [
+    360,
+    400,
+    80
+   ]
+  },
+  "dog1": {
+   "in": "chamber1",
+   "at": [
+    330,
+    220,
+    200
+   ]
+  },
+  "dog2": {
+   "in": "chamber2",
+   "at": [
+    300,
+    170,
+    250
+   ]
+  },
+  "dog3": {
+   "in": "chamber3",
+   "at": [
+    260,
+    110,
+    320
+   ]
+  },
+  "tinderbox": {
+   "in": "chamber3",
+   "take": "dog3_calm",
+   "stuck": "tinderbox_stuck",
+   "at": [
+    620,
+    380,
+    80
+   ]
+  },
+  "princess": {
+   "in": "copper_castle",
+   "at": [
+    380,
+    180,
+    190
+   ]
+  },
+  "cloudsign": {
+   "in": "cloudtop",
+   "at": [
+    500,
+    220,
+    160
+   ]
+  },
+  "wife": {
+   "in": "giant_gate",
+   "at": [
+    480,
+    170,
+    210
+   ]
+  },
+  "hen": {
+   "in": "giant_kitchen",
+   "at": [
+    520,
+    300,
+    120
+   ]
+  },
+  "giant": {
+   "in": "giant_hall",
+   "at": [
+    40,
+    40,
+    420
+   ]
+  },
+  "goose": {
+   "in": "giant_hall",
+   "at": [
+    560,
+    280,
+    130
+   ]
+  },
+  "duckling": {
+   "in": "harbor",
+   "at": [
+    560,
+    380,
+    90
+   ]
+  },
+  "thumbelina": {
+   "in": "harbor",
+   "at": [
+    200,
+    400,
+    70
+   ]
+  },
+  "mermaid": {
+   "in": "beach",
+   "at": [
+    420,
+    200,
+    210
+   ]
+  },
+  "pearl": {
+   "in": "beach",
+   "hidden": true,
+   "take": true,
+   "at": [
+    330,
+    420,
+    50
+   ]
+  },
+  "harp": {
+   "in": "beach",
+   "hidden": true,
+   "take": true,
+   "at": [
+    650,
+    330,
+    100
+   ]
+  },
+  "seawitch": {
+   "in": "sea_cave",
+   "at": [
+    380,
+    150,
+    240
+   ]
+  },
+  "shell": {
+   "in": "sea_cave",
+   "hidden": true,
+   "take": true,
+   "at": [
+    220,
+    400,
+    70
+   ]
+  },
+  "emperor": {
+   "in": "city",
+   "at": [
+    400,
+    180,
+    200
+   ]
+  },
+  "tailors": {
+   "in": "city",
+   "at": [
+    100,
+    220,
+    200
+   ]
+  },
+  "cloth": {
+   "in": "city",
+   "hidden": true,
+   "take": true,
+   "at": [
+    300,
+    410,
+    70
+   ]
+  },
+  "lamp": {
+   "in": "aladdin_cave",
+   "take": true,
+   "at": [
+    380,
+    360,
+    80
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "king",
+   "voice": "king",
+   "say": "king_look"
+  },
+  {
+   "look": "storybook",
+   "unless": "read_book",
+   "set": "read_book",
+   "say": "book_read",
+   "points": 1
+  },
+  {
+   "look": "cook",
+   "unless": "cake_seen",
+   "set": "cake_seen",
+   "show": "cake",
+   "say": "cook_cake"
+  },
+  {
+   "look": "mattresses",
+   "unless": "pea_seen",
+   "set": "pea_seen",
+   "show": "pea",
+   "say": "pea_found",
+   "points": 3
+  },
+  {
+   "look": "daughter",
+   "needs": "knows_name",
+   "unless": "rumpel_gone",
+   "else": "daughter_sad",
+   "set": "rumpel_gone",
+   "show": "thread",
+   "say": "daughter_name",
+   "points": 5
+  },
+  {
+   "look": "hans",
+   "unless": "hans1",
+   "set": "hans1",
+   "show": "goat",
+   "voice": "hans",
+   "say": "hans_goat",
+   "points": 1
+  },
+  {
+   "look": "hans",
+   "unless": "hans2",
+   "set": "hans2",
+   "show": "crow",
+   "voice": "hans",
+   "say": "hans_crow",
+   "points": 1
+  },
+  {
+   "look": "hans",
+   "unless": "hans3",
+   "set": "hans3",
+   "show": "clog",
+   "voice": "hans",
+   "say": "hans_clog",
+   "points": 1
+  },
+  {
+   "look": "hans",
+   "voice": "hans",
+   "say": "hans_more"
+  },
+  {
+   "use": "rope",
+   "on": "well",
+   "unless": "rope_tied",
+   "set": "rope_tied",
+   "remove": "rope",
+   "say": "rope_tied",
+   "points": 2
+  },
+  {
+   "use": "beans",
+   "on": "beanpatch",
+   "unless": "beanstalk",
+   "set": "beanstalk",
+   "remove": "beans",
+   "say": "beans_grow",
+   "points": 4
+  },
+  {
+   "go": "garden",
+   "needs": "has:mirror",
+   "unless": "through_glass",
+   "set": "through_glass",
+   "say": "glass_home"
+  },
+  {
+   "use": "gold",
+   "on": "seller",
+   "unless": "beans_bought",
+   "set": "beans_bought",
+   "remove": "gold",
+   "show": "beans",
+   "say": "seller_gold",
+   "points": 3
+  },
+  {
+   "use": "thread",
+   "on": "seller",
+   "unless": "beans_bought",
+   "set": "beans_bought",
+   "remove": "thread",
+   "show": "beans",
+   "say": "seller_thread",
+   "points": 3
+  },
+  {
+   "look": "seller",
+   "unless": "beans_bought",
+   "say": "seller_look"
+  },
+  {
+   "use": "bread",
+   "on": "matchgirl",
+   "unless": "girl_warm",
+   "set": "girl_warm",
+   "remove": "bread",
+   "say": "girl_bread",
+   "points": 5
+  },
+  {
+   "look": "oven",
+   "unless": "bread_out",
+   "set": "bread_out",
+   "show": "bread",
+   "say": "oven_bread",
+   "points": 3
+  },
+  {
+   "look": "appletree",
+   "unless": "apples_shaken",
+   "set": "apples_shaken",
+   "say": "apples_fall",
+   "points": 2
+  },
+  {
+   "use": "featherbed",
+   "unless": "beds_shaken",
+   "set": "beds_shaken",
+   "show": "gold",
+   "say": "beds_shaken",
+   "points": 5
+  },
+  {
+   "go": "clearing",
+   "unless": "knows_name",
+   "set": "knows_name",
+   "say": "rumpel_song"
+  },
+  {
+   "use": "cake",
+   "on": "wolf",
+   "unless": "wolf_full",
+   "set": "wolf_full",
+   "remove": "cake",
+   "say": "wolf_cake",
+   "points": 5
+  },
+  {
+   "use": "bone",
+   "on": "witch",
+   "unless": "children_free",
+   "set": "children_free",
+   "remove": "bone",
+   "say": "witch_bone",
+   "points": 5
+  },
+  {
+   "look": "coffin",
+   "unless": "snow_awake",
+   "set": "snow_awake",
+   "say": "snow_wakes",
+   "points": 4
+  },
+  {
+   "look": "hedge",
+   "unless": "hedge_open",
+   "set": "hedge_open",
+   "say": "hedge_opens",
+   "points": 3
+  },
+  {
+   "look": "rapunzel",
+   "unless": "hair_down",
+   "set": "hair_down",
+   "say": "hair_down",
+   "points": 3
+  },
+  {
+   "take": "ball",
+   "say": "ball_taken",
+   "points": 3
+  },
+  {
+   "look": "whiterabbit",
+   "voice": "cat",
+   "say": "rabbit_look"
+  },
+  {
+   "use": "bottle",
+   "unless": "small",
+   "set": "small",
+   "say": "drink_me",
+   "points": 2
+  },
+  {
+   "use": "crow",
+   "on": "hatter",
+   "unless": "paint_given",
+   "set": "paint_given",
+   "remove": "crow",
+   "show": "paint",
+   "say": "hatter_crow",
+   "points": 4
+  },
+  {
+   "look": "redcap",
+   "unless": "redcap_helped",
+   "set": "redcap_helped",
+   "say": "redcap_lost",
+   "points": 2
+  },
+  {
+   "use": "paint",
+   "on": "roses",
+   "unless": "roses_red",
+   "set": "roses_red",
+   "remove": "paint",
+   "say": "roses_painted",
+   "points": 4
+  },
+  {
+   "look": "queen",
+   "needs": "roses_red",
+   "unless": "mirror_given",
+   "else": "queen_angry",
+   "set": "mirror_given",
+   "show": "mirror",
+   "say": "queen_mirror",
+   "points": 6
+  },
+  {
+   "go": "croquet",
+   "unless": "met_queen",
+   "set": "met_queen",
+   "voice": "cat",
+   "say": "cat_queen"
+  },
+  {
+   "use": "goat",
+   "on": "troll",
+   "unless": "troll_gone",
+   "set": "troll_gone",
+   "remove": "goat",
+   "say": "goat_troll",
+   "points": 4
+  },
+  {
+   "look": "tinderwitch",
+   "unless": "apron_given",
+   "set": "apron_given",
+   "show": "apron",
+   "say": "witch_apron",
+   "points": 2
+  },
+  {
+   "use": "apron",
+   "on": "dog1",
+   "unless": "dog1_calm",
+   "set": "dog1_calm",
+   "say": "dog1_calm",
+   "points": 3
+  },
+  {
+   "use": "apron",
+   "on": "dog2",
+   "unless": "dog2_calm",
+   "set": "dog2_calm",
+   "say": "dog2_calm",
+   "points": 3
+  },
+  {
+   "use": "apron",
+   "on": "dog3",
+   "unless": "dog3_calm",
+   "set": "dog3_calm",
+   "say": "dog3_calm",
+   "points": 3
+  },
+  {
+   "take": "tinderbox",
+   "needs": "dog3_calm",
+   "else": "tinderbox_stuck",
+   "say": "tinderbox_taken",
+   "points": 5
+  },
+  {
+   "use": "tinderbox",
+   "on": "princess",
+   "unless": "princess_free",
+   "set": "princess_free",
+   "say": "princess_free",
+   "points": 4
+  },
+  {
+   "go": "bridge",
+   "unless": "met_troll",
+   "set": "met_troll",
+   "voice": "prince",
+   "say": "prince_bridge"
+  },
+  {
+   "look": "wife",
+   "unless": "let_in",
+   "set": "let_in",
+   "say": "wife_lets_in",
+   "points": 3
+  },
+  {
+   "use": "harp",
+   "on": "giant",
+   "unless": "giant_asleep",
+   "set": "giant_asleep",
+   "say": "giant_sleeps",
+   "points": 5
+  },
+  {
+   "take": "goose",
+   "needs": "giant_asleep",
+   "else": "goose_stuck",
+   "voice": "prince",
+   "say": "goose_taken",
+   "points": 7
+  },
+  {
+   "look": "hen",
+   "say": "hen_look"
+  },
+  {
+   "go": "cloudtop",
+   "unless": "met_prince",
+   "set": "met_prince",
+   "voice": "prince",
+   "say": "prince_hello"
+  },
+  {
+   "look": "mermaid",
+   "unless": "pearl_given",
+   "set": "pearl_given",
+   "show": "pearl",
+   "say": "mermaid_pearl",
+   "points": 2
+  },
+  {
+   "look": "tailors",
+   "unless": "cloth_seen",
+   "set": "cloth_seen",
+   "show": "cloth",
+   "say": "tailors_cloth",
+   "points": 2
+  },
+  {
+   "look": "emperor",
+   "unless": "truth_told",
+   "set": "truth_told",
+   "say": "emperor_truth",
+   "points": 4
+  },
+  {
+   "use": "cloth",
+   "on": "seawitch",
+   "unless": "shell_given",
+   "set": "shell_given",
+   "remove": "cloth",
+   "show": "shell",
+   "say": "seawitch_cloth",
+   "points": 3
+  },
+  {
+   "use": "shell",
+   "on": "mermaid",
+   "unless": "harp_given",
+   "set": "harp_given",
+   "remove": "shell",
+   "show": "harp",
+   "say": "mermaid_sings",
+   "points": 5
+  },
+  {
+   "use": "clog",
+   "on": "thumbelina",
+   "unless": "thumbelina_sails",
+   "set": "thumbelina_sails",
+   "remove": "clog",
+   "say": "thumbelina_boat",
+   "points": 4
+  },
+  {
+   "look": "duckling",
+   "unless": "swan_seen",
+   "set": "swan_seen",
+   "say": "duckling_swan",
+   "points": 2
+  },
+  {
+   "use": "lamp",
+   "unless": "genie_freed",
+   "set": "genie_freed",
+   "say": "genie",
+   "points": 5
+  }
+ ],
+ "hints": [
+  {
+   "unless": [
+    "has:goat",
+    "has:lantern",
+    "troll_gone",
+    "has:tinderbox"
+   ],
+   "say": [
+    "hint_start",
+    "hint_treasures"
+   ]
+  },
+  {
+   "unless": [
+    "troll_gone",
+    "has:goat",
+    "has:tinderbox"
+   ],
+   "say": [
+    "hint_goat",
+    "hint_goat_2"
+   ]
+  },
+  {
+   "unless": [
+    "troll_gone",
+    "has:tinderbox"
+   ],
+   "say": [
+    "hint_troll",
+    "hint_troll_2"
+   ]
+  },
+  {
+   "unless": [
+    "has:apron",
+    "has:tinderbox"
+   ],
+   "say": [
+    "hint_witch",
+    "hint_witch_2"
+   ]
+  },
+  {
+   "unless": [
+    "dog3_calm",
+    "has:tinderbox"
+   ],
+   "say": [
+    "hint_dogs",
+    "hint_dogs_2"
+   ]
+  },
+  {
+   "unless": "has:tinderbox",
+   "say": [
+    "hint_tinderbox"
+   ]
+  },
+  {
+   "unless": [
+    "has:lantern",
+    "has:mirror"
+   ],
+   "say": [
+    "hint_dark",
+    "hint_lantern"
+   ]
+  },
+  {
+   "unless": [
+    "has:crow",
+    "paint_given",
+    "has:mirror"
+   ],
+   "say": [
+    "hint_crow",
+    "hint_crow_2"
+   ]
+  },
+  {
+   "unless": [
+    "small",
+    "has:mirror"
+   ],
+   "say": [
+    "hint_rabbit",
+    "hint_bottle"
+   ]
+  },
+  {
+   "unless": [
+    "paint_given",
+    "has:mirror"
+   ],
+   "say": [
+    "hint_hatter",
+    "hint_hatter_2"
+   ]
+  },
+  {
+   "unless": [
+    "roses_red",
+    "has:mirror"
+   ],
+   "say": [
+    "hint_roses",
+    "hint_roses_2"
+   ]
+  },
+  {
+   "unless": "has:mirror",
+   "say": [
+    "hint_queen",
+    "hint_mirror"
+   ]
+  },
+  {
+   "unless": [
+    "rope_tied",
+    "beans_bought"
+   ],
+   "say": [
+    "hint_beans",
+    "hint_rope",
+    "hint_well"
+   ]
+  },
+  {
+   "unless": [
+    "beans_bought",
+    "has:gold",
+    "has:thread"
+   ],
+   "say": [
+    "hint_gold",
+    "hint_holle"
+   ]
+  },
+  {
+   "unless": "beans_bought",
+   "say": [
+    "hint_seller"
+   ]
+  },
+  {
+   "unless": "beanstalk",
+   "say": [
+    "hint_plant",
+    "hint_plant_2"
+   ]
+  },
+  {
+   "unless": [
+    "has:pearl",
+    "harp_given"
+   ],
+   "say": [
+    "hint_giant",
+    "hint_mermaid"
+   ]
+  },
+  {
+   "unless": [
+    "has:cloth",
+    "has:shell",
+    "harp_given"
+   ],
+   "say": [
+    "hint_seawitch",
+    "hint_tailors"
+   ]
+  },
+  {
+   "unless": [
+    "has:shell",
+    "harp_given"
+   ],
+   "say": [
+    "hint_cloth"
+   ]
+  },
+  {
+   "unless": "harp_given",
+   "say": [
+    "hint_shell"
+   ]
+  },
+  {
+   "unless": "let_in",
+   "say": [
+    "hint_wife"
+   ]
+  },
+  {
+   "unless": "giant_asleep",
+   "say": [
+    "hint_harp"
+   ]
+  },
+  {
+   "unless": "has:goose",
+   "say": [
+    "hint_goose"
+   ]
+  },
+  {
+   "say": [
+    "hint_balcony"
+   ]
+  }
+ ],
+ "max_points": 143
+}

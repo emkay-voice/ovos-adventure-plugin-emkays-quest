@@ -1,0 +1,1422 @@
+{
+ "title": "Emkays Eventyr",
+ "names": [
+  "emkays eventyr",
+  "emkay's quest",
+  "eventyret",
+  "fortælleland",
+  "kong mark"
+ ],
+ "about": "Gamle kong Mark den Første er ved at slukke, og eventyrene i Fortælleland blander sig sammen. Den unge Emkay skal finde de tre skatte, før den sidste side i den store eventyrbog bliver blank.",
+ "intro": [
+  "Der var engang, i kongeriget Fortælleland, en gammel konge, der hed Mark den Første. Han havde et ovalt ansigt, to runde øjne af små lys og en mund af bittesmå pixels.",
+  "Men nu blafrer kongens lys, og eventyrene blander sig sammen. Rødhætte er dukket op til et tosset teselskab, og en trold er flyttet ind under den forkerte bro.",
+  "Værst af alt: Fyrsten fra Skyriget vil købe alle historierne og låse dem inde, hvor kun han kan høre dem.",
+  "\"Emkay,\" siger kongen, og hans pixeløjne blinker. \"Du er ung og modig og kan lidt af det hele. Find de tre skatte: Fortællerspejlet, Fyrtøjet og Guldgåsen. Bring dem til mig – og hold vores historier fri.\""
+ ],
+ "win": [
+  "Du træder ud på balkonen med Spejlet, Fyrtøjet og Guldgåsen. Nedenfor er hele riget samlet – prinsesser, dværge, kæmper, gedebukke og én meget mudret prins.",
+  "Spejlet viser alle sandheden, Fyrtøjet kalder de tre store hunde, og Gåsen skræpper af glæde. Langt oppe i himlen smækker Fyrsten fra Skyriget sit vindue i.",
+  "Kong Mark den Førstes øjne lyser klarere end i mange år. \"Vores historier er åbne, frie og vores egne igen,\" siger han og sætter en krone på dit hoved. Den er ikke af guld. Den er åben, så alle kan se, hvordan den virker.",
+  "Klodshans falder over tæppet og råber hurra højest af alle. Længe leve dronning Emkay – og de levede lykkeligt til deres dages ende. Snip, snap, snude."
+ ],
+ "room.throne.name": "tronsalen",
+ "room.throne.names": [
+  "tronsalen",
+  "kongens sal"
+ ],
+ "room.throne.description": "Fortællelands tronsal. Røde faner hænger fra væggene, og på en høj trone sidder gamle kong Mark den Første.",
+ "room.balcony.name": "balkonen",
+ "room.balcony.names": [
+  "balkonen",
+  "altanen"
+ ],
+ "room.balcony.description": "Balkonen.",
+ "room.hall.name": "riddersalen",
+ "room.hall.names": [
+  "riddersalen",
+  "den store sal",
+  "slotssalen",
+  "salen"
+ ],
+ "room.hall.description": "Slottets store riddersal med sort og hvidt gulv og døre til alle sider. En trappe snor sig op i et tårn.",
+ "room.kitchen.name": "køkkenet",
+ "room.kitchen.names": [
+  "køkkenet",
+  "slotskøkkenet"
+ ],
+ "room.kitchen.description": "Slotskøkkenet. Gryderne bobler, og det dufter af kanel og brændt sukker.",
+ "room.library.name": "biblioteket",
+ "room.library.names": [
+  "biblioteket"
+ ],
+ "room.library.description": "Slottets bibliotek, fuldt af bøger fra gulv til loft – alle de eventyr, der nogensinde er fortalt.",
+ "room.guestroom.name": "gæsteværelset",
+ "room.guestroom.names": [
+  "gæsteværelset",
+  "soveværelset"
+ ],
+ "room.guestroom.description": "Et gæsteværelse til besøgende prinsesser. Sengen er så høj, at man skal bruge en stige for at komme op i den.",
+ "room.spinroom.name": "tårnkammeret",
+ "room.spinroom.names": [
+  "tårnkammeret",
+  "spindekammeret",
+  "tårnet"
+ ],
+ "room.spinroom.description": "Et rundt kammer øverst i tårnet, med halm på gulvet og en rok ved vinduet.",
+ "room.courtyard.name": "slotsgården",
+ "room.courtyard.names": [
+  "slotsgården",
+  "gården"
+ ],
+ "room.courtyard.description": "Slotsgården. Høns hakker mellem brostenene, og en gammel brønd står i hjørnet.",
+ "room.garden.name": "slotshaven",
+ "room.garden.names": [
+  "slotshaven",
+  "haven"
+ ],
+ "room.garden.description": "Slotshaven med roser, et solur og et stykke nygravet jord. Et gammelt spejl hænger på havemuren.",
+ "room.village.name": "landsbyen",
+ "room.village.names": [
+  "landsbyen",
+  "landsbytorvet",
+  "torvet"
+ ],
+ "room.village.description": "Landsbyens torv. Små skæve huse læner sig op ad hinanden, og veje fører i alle retninger.",
+ "room.smithy.name": "smedjen",
+ "room.smithy.names": [
+  "smedjen",
+  "smeden"
+ ],
+ "room.smithy.description": "Smedens smedje. Gnisterne flyver fra essen, og der hænger værktøj på alle vægge.",
+ "room.well.name": "bunden af brønden",
+ "room.well.names": [
+  "bunden af brønden",
+  "brøndbunden"
+ ],
+ "room.well.description": "Bunden af brønden – men den er ikke våd. Et blødt lys skinner gennem en sprække mellem stenene, og du kan høre fugle synge på den anden side.",
+ "room.meadow.name": "Mor Huldas eng",
+ "room.meadow.names": [
+  "mor huldas eng",
+  "engen"
+ ],
+ "room.meadow.description": "En solrig eng, hvor blomster gror i alle farver. En bageovn står i græsset, og et æbletræ bugner af frugt.",
+ "room.holle.name": "Mor Huldas hus",
+ "room.holle.names": [
+  "mor huldas hus",
+  "huset",
+  "det lille hus",
+  "hytten"
+ ],
+ "room.holle.description": "Et hyggeligt lille hus med hvide gardiner. Store, bløde dyner hænger og lufter i vinduet.",
+ "room.forest_edge.name": "skovkanten",
+ "room.forest_edge.names": [
+  "skovkanten",
+  "kanten af skoven",
+  "skoven"
+ ],
+ "room.forest_edge.description": "Kanten af den mørke skov. Stien forsvinder mellem kæmpe sorte træer.",
+ "room.deep_forest.name": "den mørke skov",
+ "room.deep_forest.names": [
+  "den mørke skov",
+  "dybt inde i skoven",
+  "skovens dyb"
+ ],
+ "room.deep_forest.description": "Dybt inde i den mørke skov. Stier snor sig af sted mellem træerne i alle retninger, og ugler tuder i grenene.",
+ "room.grandma.name": "bedstemors hus",
+ "room.grandma.names": [
+  "bedstemors hus",
+  "bedstemoderens hus",
+  "bedstemors hytte"
+ ],
+ "room.grandma.description": "Bedstemors lille hus med en gyngestol og en seng i hjørnet. Noget i sengen snorker meget højt.",
+ "room.gingerbread.name": "kagehuset",
+ "room.gingerbread.names": [
+  "kagehuset",
+  "honningkagehuset",
+  "heksens hus"
+ ],
+ "room.gingerbread.description": "Et hus bygget af honningkager, med tag af kage og vinduer af klart sukker. Det dufter vidunderligt – og en lille smule farligt.",
+ "room.mine.name": "dværgenes mine",
+ "room.mine.names": [
+  "dværgenes mine",
+  "minen"
+ ],
+ "room.mine.description": "En mine, der glitrer af juveler. Syv små hakker står lænet op ad væggen.",
+ "room.thornhedge.name": "tornehækken",
+ "room.thornhedge.names": [
+  "tornehækken",
+  "rosenhækken",
+  "det sovende slot"
+ ],
+ "room.thornhedge.description": "En mur af torne så høj som et hus. Bag den kigger tårnene på et sovende slot frem.",
+ "room.clearing.name": "lysningen",
+ "room.clearing.names": [
+  "lysningen",
+  "bålet"
+ ],
+ "room.clearing.description": "En lille lysning med et knitrende bål.",
+ "room.rapunzel.name": "foden af tårnet",
+ "room.rapunzel.names": [
+  "foden af tårnet",
+  "rapunzels tårn",
+  "det høje tårn",
+  "tårnet"
+ ],
+ "room.rapunzel.description": "Et højt stentårn uden dør og uden trapper. Højt oppe er der et enkelt vindue.",
+ "room.rapunzel_top.name": "Rapunzels værelse",
+ "room.rapunzel_top.names": [
+  "rapunzels værelse",
+  "værelset i toppen",
+  "toppen af tårnet"
+ ],
+ "room.rapunzel_top.description": "Rapunzels værelse øverst i tårnet. Det er fuldt af bøger og tegninger – hun har haft god tid.",
+ "room.rabbit.name": "kaninhullet",
+ "room.rabbit.names": [
+  "kaninhullet",
+  "det gamle egetræ"
+ ],
+ "room.rabbit.description": "Et gammelt egetræ med et stort hul mellem rødderne. Nogen har hængt et lille skilt på det: \"Sent! Sent!\"",
+ "room.hall_of_doors.name": "dørenes sal",
+ "room.hall_of_doors.names": [
+  "dørenes sal",
+  "den lange sal"
+ ],
+ "room.hall_of_doors.description": "En lang sal fuld af døre, der alle er låst. Bag et forhæng er der én bitte lille dør – alt for lille til dig.",
+ "room.alice_garden.name": "Eventyrlandets have",
+ "room.alice_garden.names": [
+  "eventyrlandets have",
+  "eventyrlandet",
+  "den dejlige have",
+  "rosenhaven"
+ ],
+ "room.alice_garden.description": "Den dejligste have, du nogensinde har set, med springvand og blomsterbede. Alt er lidt for stort – eller også er du lidt for lille.",
+ "room.tea_party.name": "det tossede teselskab",
+ "room.tea_party.names": [
+  "det tossede teselskab",
+  "teselskabet",
+  "tebordet"
+ ],
+ "room.tea_party.description": "Et langt bord dækket til te under et træ. Tekopper overalt, og ingen har vasket op i årevis.",
+ "room.croquet.name": "krocketbanen",
+ "room.croquet.names": [
+  "krocketbanen",
+  "dronningens græsplæne",
+  "krocketpladsen"
+ ],
+ "room.croquet.description": "Hjerterdronningens krocketbane. Kuglerne er pindsvin, og køllerne er flamingoer. Et højt spejl står i kanten af plænen.",
+ "room.bridge.name": "troldebroen",
+ "room.bridge.names": [
+  "troldebroen",
+  "broen"
+ ],
+ "room.bridge.description": "En træbro over en brusende flod. Trip, trap, trip, trap siger dine fødder på plankerne.",
+ "room.hollow_tree.name": "det hule træ",
+ "room.hollow_tree.names": [
+  "det hule træ",
+  "det store træ"
+ ],
+ "room.hollow_tree.description": "Et kæmpe hult træ ved vejkanten. Et hul i siden fører ned i mørket.",
+ "room.chamber1.name": "det første kammer",
+ "room.chamber1.names": [
+  "det første kammer",
+  "kobberkammeret"
+ ],
+ "room.chamber1.description": "Et kammer under træet, oplyst af hundrede lamper. En kiste fuld af kobberpenge står i midten.",
+ "room.chamber2.name": "det andet kammer",
+ "room.chamber2.names": [
+  "det andet kammer",
+  "sølvkammeret"
+ ],
+ "room.chamber2.description": "Et andet kammer, endnu større. En kiste fuld af sølvpenge glimter i lampelyset.",
+ "room.chamber3.name": "det tredje kammer",
+ "room.chamber3.names": [
+  "det tredje kammer",
+  "guldkammeret"
+ ],
+ "room.chamber3.description": "Det tredje og største kammer. En kiste fuld af guld står her – og noget lille og gammelt på gulvet.",
+ "room.copper_castle.name": "kobberslottet",
+ "room.copper_castle.names": [
+  "kobberslottet",
+  "slottet af kobber"
+ ],
+ "room.copper_castle.description": "Et slot af skinnende kobber med mure og tårne hele vejen rundt. Ingen må komme ind eller ud.",
+ "room.cloudtop.name": "toppen af bønnestagen",
+ "room.cloudtop.names": [
+  "toppen af bønnestagen",
+  "skyerne",
+  "skyriget"
+ ],
+ "room.cloudtop.description": "Toppen af bønnestagen, højt over skyerne. En hvid vej fører hen over skyerne til et kæmpemæssigt slot.",
+ "room.giant_gate.name": "slotsporten",
+ "room.giant_gate.names": [
+  "slotsporten",
+  "kæmpens port"
+ ],
+ "room.giant_gate.description": "Porten til kæmpens slot. Dørhåndtaget sidder højt over dit hoved.",
+ "room.giant_kitchen.name": "kæmpens køkken",
+ "room.giant_kitchen.names": [
+  "kæmpens køkken",
+  "det store køkken"
+ ],
+ "room.giant_kitchen.description": "Kæmpens køkken. Bordet er så stort som et hus, og en enkelt ske kunne være din båd.",
+ "room.giant_hall.name": "kæmpens sal",
+ "room.giant_hall.names": [
+  "kæmpens sal",
+  "den store stue"
+ ],
+ "room.giant_hall.description": "Kæmpens sal. Alt herinde er kæmpestort, og der hænger en lugt af gamle sokker i luften.",
+ "room.harbor.name": "havnen",
+ "room.harbor.names": [
+  "havnen"
+ ],
+ "room.harbor.description": "En travl havn. Fiskerbåde vugger på vandet, og mågerne skriger over masterne.",
+ "room.beach.name": "stranden",
+ "room.beach.names": [
+  "stranden",
+  "kysten"
+ ],
+ "room.beach.description": "En strand med hvidt sand. Bølgerne ruller ind, og en stor sten stikker op af vandet.",
+ "room.sea_cave.name": "havheksens hule",
+ "room.sea_cave.names": [
+  "havheksens hule",
+  "hulen under havet",
+  "undervandshulen"
+ ],
+ "room.sea_cave.description": "En hule dybt nede under havet, fuld af tang og mærkelige lysende fisk.",
+ "room.city.name": "kejserens by",
+ "room.city.names": [
+  "kejserens by",
+  "byen",
+  "staden"
+ ],
+ "room.city.description": "Kejserens by, fuld af flag og trompeter. Et optog er i gang.",
+ "room.desert.name": "ørkenen",
+ "room.desert.names": [
+  "ørkenen",
+  "sandet"
+ ],
+ "room.desert.description": "Varmt sand, så langt øjet rækker. En kamel kigger på dig, som om du var meget mærkelig.",
+ "room.aladdin_cave.name": "vidundernes hule",
+ "room.aladdin_cave.names": [
+  "vidundernes hule",
+  "aladdins hule",
+  "skattehulen"
+ ],
+ "room.aladdin_cave.description": "En hule fuld af skatte – guld, juveler og tæpper. På en sten i midten ligger en gammel olielampe.",
+ "item.king.name": "kong Mark den Første",
+ "item.king.names": [
+  "kongen",
+  "kong mark",
+  "kong mark den første",
+  "mark den første",
+  "mark 1"
+ ],
+ "item.king.description": "Kong Mark den Første: et ovalt ansigt, to runde øjne af hver tolv små lys og en mund af bittesmå pixels. Øjnene blafrer af og til, som en lampe, der er ved at blive træt.",
+ "item.king.here": "Kong Mark den Første sidder på sin trone.",
+ "item.storybook.name": "den store eventyrbog",
+ "item.storybook.names": [
+  "den store eventyrbog",
+  "eventyrbogen",
+  "bogen"
+ ],
+ "item.storybook.description": "Fortællelands store eventyrbog. Mange af siderne er blevet blege, og nogle er allerede helt blanke.",
+ "item.storybook.here": "Den store eventyrbog ligger opslået på en pult.",
+ "item.cook.name": "kokkepigen",
+ "item.cook.names": [
+  "kokkepigen",
+  "kokken",
+  "kokkekonen"
+ ],
+ "item.cook.description": "Slottets kokkepige, rund og rødmosset, med en grydeske bag øret.",
+ "item.cook.here": "Kokkepigen farer rundt mellem gryderne.",
+ "item.bone.name": "knoglen",
+ "item.bone.names": [
+  "knoglen",
+  "suppeknoglen",
+  "benet"
+ ],
+ "item.bone.description": "En lang, tynd suppeknogle. Den ligner næsten en finger.",
+ "item.bone.here": "En stor suppeknogle ligger ved døren.",
+ "item.cake.name": "kagen",
+ "item.cake.names": [
+  "kagen",
+  "honningkagen"
+ ],
+ "item.cake.description": "En honningkage, stadig lun, med et lille kort på: \"Til bedstemor.\"",
+ "item.cake.here": "En honningkage står og køler af på bordet.",
+ "item.mattresses.name": "madrasserne",
+ "item.mattresses.names": [
+  "madrasserne",
+  "sengen",
+  "den høje seng"
+ ],
+ "item.mattresses.description": "Tyve madrasser oven på hinanden og tyve edderdunsdyner oven på dem. Noget laver en lille bule i bunden.",
+ "item.pea.name": "ærten",
+ "item.pea.names": [
+  "ærten",
+  "den lille ært"
+ ],
+ "item.pea.description": "En enkelt, lille, meget hård ært. Intet under, at prinsessen ikke kunne sove.",
+ "item.pea.here": "En enkelt grøn ært ligger på gulvet.",
+ "item.daughter.name": "møllerens datter",
+ "item.daughter.names": [
+  "møllerens datter",
+  "pigen",
+  "den unge kvinde"
+ ],
+ "item.daughter.description": "Møllerens datter. En lille mand spandt al halmen i kammeret til guld for hende – men nu vil han have hendes rok, hendes stemme og alt det andet, medmindre hun kan gætte hans navn.",
+ "item.daughter.here": "Møllerens datter sidder ved vinduet og græder.",
+ "item.wheel.name": "rokken",
+ "item.wheel.names": [
+  "rokken",
+  "spinderokken"
+ ],
+ "item.wheel.description": "En gammel rok. Et par gyldne tråde sidder stadig fast i den.",
+ "item.thread.name": "guldtråden",
+ "item.thread.names": [
+  "guldtråden",
+  "tråden",
+  "den gyldne tråd"
+ ],
+ "item.thread.description": "En rulle tråd spundet af det pureste guld.",
+ "item.thread.here": "En rulle guldtråd ligger på gulvet.",
+ "item.hans.name": "Klodshans",
+ "item.hans.names": [
+  "klodshans",
+  "hans",
+  "prinsen",
+  "prins mark",
+  "mark den anden",
+  "mark 2",
+  "kronprinsen"
+ ],
+ "item.hans.description": "Klodshans – egentlig kronprins Mark den Anden. Han er firkantet, med en liggende skærm som ansigt, og han kom aldrig rigtig til at virke, som han skulle. Men han mener det godt, og hans lommer er fulde af de mærkeligste ting.",
+ "item.hans.here": "Klodshans, kronprinsen, prøver at vikle sig fri af sit eget kabel.",
+ "item.goat.name": "gedebukken",
+ "item.goat.names": [
+  "gedebukken",
+  "bukken",
+  "geden"
+ ],
+ "item.goat.description": "En stor gedebuk med krøllede horn og et meget stædigt blik.",
+ "item.goat.here": "Klodshans' gedebuk gumler på en blomst.",
+ "item.crow.name": "kragen",
+ "item.crow.names": [
+  "kragen",
+  "ravnen"
+ ],
+ "item.crow.description": "En sort krage, der kigger på dig med ét skinnende øje og siger \"Kra!\"",
+ "item.crow.here": "En krage sidder på kanten af brønden.",
+ "item.clog.name": "den gamle træsko",
+ "item.clog.names": [
+  "den gamle træsko",
+  "træskoen",
+  "skoen"
+ ],
+ "item.clog.description": "En gammel træsko uden overlæder. Den ville flyde som en lille båd.",
+ "item.clog.here": "En gammel træsko ligger på brostenene.",
+ "item.well.name": "brønden",
+ "item.well.names": [
+  "brønden",
+  "den gamle brønd"
+ ],
+ "item.well.description": "En gammel stenbrønd. Den er så dyb, at du ikke kan se bunden.",
+ "item.beanpatch.name": "bønnebedet",
+ "item.beanpatch.names": [
+  "bønnebedet",
+  "jorden",
+  "bedet",
+  "muldet"
+ ],
+ "item.beanpatch.description": "Et stykke blød, nygravet jord, der bare venter på, at noget bliver plantet.",
+ "item.beanstalk.name": "bønnestagen",
+ "item.beanstalk.names": [
+  "bønnestagen",
+  "stænglen"
+ ],
+ "item.beanstalk.description": "En bønnestage så tyk som et træ. Bladene er så store som paraplyer, og den bliver ved og ved opad.",
+ "item.beanstalk.here": "En kæmpe bønnestage vokser op af bønnebedet og forsvinder i skyerne.",
+ "item.smith.name": "smeden",
+ "item.smith.names": [
+  "smeden",
+  "grovsmeden"
+ ],
+ "item.smith.description": "Smeden, med arme som træstammer. \"Tag hvad du har brug for, lille ven,\" brummer han. \"Kongens ærinder går forud.\"",
+ "item.smith.here": "Smeden hamrer løs på en hestesko.",
+ "item.rope.name": "rebet",
+ "item.rope.names": [
+  "rebet",
+  "det lange reb",
+  "tovet"
+ ],
+ "item.rope.description": "Et langt, stærkt reb.",
+ "item.rope.here": "Et langt reb hænger på en krog.",
+ "item.lantern.name": "lygten",
+ "item.lantern.names": [
+  "lygten",
+  "lanternen",
+  "lyset"
+ ],
+ "item.lantern.description": "En solid lygte med en rolig flamme.",
+ "item.lantern.here": "En lygte hænger ved døren.",
+ "item.seller.name": "bønnesælgeren",
+ "item.seller.names": [
+  "bønnesælgeren",
+  "den gamle mand",
+  "sælgeren",
+  "manden"
+ ],
+ "item.seller.description": "En gammel mand med langt skæg og en kurv på skødet. \"Trylle-bønner,\" hvisker han. \"Trylle-bønner for noget gyldent.\"",
+ "item.seller.here": "En gammel mand med en kurv sidder ved springvandet.",
+ "item.beans.name": "tryllebønnerne",
+ "item.beans.names": [
+  "tryllebønnerne",
+  "bønnerne",
+  "trylle bønnerne"
+ ],
+ "item.beans.description": "Fem plettede bønner. De føles lune, som om noget indeni venter på at vokse.",
+ "item.beans.here": "En håndfuld bønner ligger på kanten af springvandet.",
+ "item.matchgirl.name": "den lille pige med svovlstikkerne",
+ "item.matchgirl.names": [
+  "den lille pige med svovlstikkerne",
+  "pigen med svovlstikkerne",
+  "svovlstikpigen",
+  "den lille pige"
+ ],
+ "item.matchgirl.description": "En lille pige i en tynd kjole, der sælger svovlstikker. Hendes hænder er blå af kulde.",
+ "item.matchgirl.here": "En lille pige med en æske svovlstikker sidder og fryser i en port.",
+ "item.oven.name": "bageovnen",
+ "item.oven.names": [
+  "bageovnen",
+  "ovnen"
+ ],
+ "item.oven.description": "En bageovn midt på engen. Indefra råber små stemmer: \"Tag os ud! Vi er færdige!\"",
+ "item.oven.here": "En bageovn står i græsset.",
+ "item.bread.name": "brødet",
+ "item.bread.names": [
+  "brødet",
+  "brødene",
+  "limpen"
+ ],
+ "item.bread.description": "Et lunt, gyldent brød.",
+ "item.bread.here": "Friske brød ligger i græsset.",
+ "item.appletree.name": "æbletræet",
+ "item.appletree.names": [
+  "æbletræet",
+  "træet"
+ ],
+ "item.appletree.description": "Et æbletræ så fuldt af æbler, at grenene bøjer sig. \"Ryst mig!\" ser det ud til at sige.",
+ "item.appletree.here": "Et æbletræ står i kanten af engen.",
+ "item.holle.name": "Mor Hulda",
+ "item.holle.names": [
+  "mor hulda",
+  "hulda",
+  "den gamle kone",
+  "den gamle dame"
+ ],
+ "item.holle.description": "Mor Hulda, en venlig gammel kone med store tænder og et endnu større smil. \"Hjælp mig med sengene, min ven,\" siger hun. \"Når de bliver rystet, sner det nede i verden.\"",
+ "item.holle.here": "Mor Hulda smiler til dig fra sin lænestol.",
+ "item.featherbed.name": "dynerne",
+ "item.featherbed.names": [
+  "dynerne",
+  "dynen",
+  "sengene",
+  "fjerdynerne"
+ ],
+ "item.featherbed.description": "Store, tykke dyner fulde af fjer, der gerne vil flyve.",
+ "item.gold.name": "guldet",
+ "item.gold.names": [
+  "guldet",
+  "guldmønterne",
+  "guldregnen"
+ ],
+ "item.gold.description": "En håndfuld skinnende guldmønter.",
+ "item.gold.here": "Guldmønter ligger og glimter på gulvet.",
+ "item.signpost.name": "vejviseren",
+ "item.signpost.names": [
+  "vejviseren",
+  "skiltet"
+ ],
+ "item.signpost.description": "En skæv vejviser. Alle armene peger ind i skoven, og de siger alle noget forskelligt: Bedstemor, Kagehuset, Minen, Tårnet, Tornehækken, Lysningen.",
+ "item.wolf.name": "ulven",
+ "item.wolf.names": [
+  "ulven",
+  "bedstemor",
+  "den store stygge ulv"
+ ],
+ "item.wolf.description": "\"Bedstemor\" – bortset fra at hun har lodne poter, store gule øjne og en lang grå hale, der stikker ud under dynen. Inde fra klædeskabet banker nogen: den rigtige bedstemor!",
+ "item.wolf.here": "I sengen ligger \"bedstemor\" med meget store ører og en meget stor mund.",
+ "item.witch.name": "heksen",
+ "item.witch.names": [
+  "heksen",
+  "den gamle heks",
+  "kageheksen"
+ ],
+ "item.witch.description": "Kageheksen. Hendes øjne er så dårlige, at hun må famle sig frem – og hun prikker hele tiden til buret for at se, om børnene er blevet fede.",
+ "item.witch.here": "En gammel heks med røde øjne rører i en stor gryde.",
+ "item.cage.name": "buret",
+ "item.cage.names": [
+  "buret",
+  "hans og grete",
+  "børnene",
+  "grete"
+ ],
+ "item.cage.description": "Hans og Grete, spærret inde i et bur. \"Hun vil mærke på min finger, om jeg er fed nok,\" hvisker Hans.",
+ "item.cage.here": "To børn er spærret inde i et bur.",
+ "item.dwarfs.name": "de syv dværge",
+ "item.dwarfs.names": [
+  "de syv dværge",
+  "dværgene"
+ ],
+ "item.dwarfs.description": "Syv små dværge med syv spidse huer. De har helt glemt at synge.",
+ "item.dwarfs.here": "Syv små dværge står omkring en glaskiste og græder.",
+ "item.coffin.name": "glaskisten",
+ "item.coffin.names": [
+  "glaskisten",
+  "kisten",
+  "snehvide"
+ ],
+ "item.coffin.description": "En glaskiste. I den ligger Snehvide, som om hun bare sov – med et stykke æble stadig fast i halsen.",
+ "item.hedge.name": "tornene",
+ "item.hedge.names": [
+  "tornene",
+  "hækken",
+  "roserne"
+ ],
+ "item.hedge.description": "En mur af torne, fuld af knopper, der ikke har blomstret i hundrede år.",
+ "item.rumpel.name": "den lille mand",
+ "item.rumpel.names": [
+  "den lille mand",
+  "den dansende mand",
+  "manden"
+ ],
+ "item.rumpel.description": "En lille mand med langt skæg og stor hat, der hopper rundt på ét ben. Han ser meget tilfreds ud med sig selv.",
+ "item.rumpel.here": "En lille mand danser rundt og rundt om bålet og synger af fuld hals.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "pigen i vinduet",
+  "vinduet"
+ ],
+ "item.rapunzel.description": "Rapunzel. Hendes hår er så langt, at det kunne nå helt ned til jorden.",
+ "item.rapunzel.here": "En pige med gyldent hår kigger ud af vinduet højt oppe.",
+ "item.ball.name": "guldkuglen",
+ "item.ball.names": [
+  "guldkuglen",
+  "kuglen",
+  "den gyldne kugle"
+ ],
+ "item.ball.description": "En guldkugle. En frø hentede den engang op af en brønd til en prinsesse – der sidder et lille grønt fingeraftryk på den.",
+ "item.ball.here": "En guldkugle ligger i vindueskarmen.",
+ "item.whiterabbit.name": "den hvide kanin",
+ "item.whiterabbit.names": [
+  "den hvide kanin",
+  "kaninen"
+ ],
+ "item.whiterabbit.description": "En hvid kanin i vest, der kigger på et stort lommeur.",
+ "item.whiterabbit.here": "En hvid kanin i vest hopper nervøst omkring.",
+ "item.bottle.name": "flasken",
+ "item.bottle.names": [
+  "flasken",
+  "den lille flaske"
+ ],
+ "item.bottle.description": "En lille flaske med en seddel, hvor der står DRIK MIG. Der står ikke gift på den.",
+ "item.bottle.here": "En lille flaske står på et glasbord.",
+ "item.cards.name": "spillekortgartnerne",
+ "item.cards.names": [
+  "spillekortgartnerne",
+  "gartnerne",
+  "kortene",
+  "spillekortene"
+ ],
+ "item.cards.description": "Tre spillekortgartnere, Toer, Femmer og Syver. \"Vi plantede hvide roser ved en fejl,\" siger Toer og ryster. \"Dronningen ville have røde. Hvis hun opdager det – så hugget hovedet af os!\"",
+ "item.cards.here": "Tre spillekort har travlt mellem rosenbuskene.",
+ "item.roses.name": "rosenbuskene",
+ "item.roses.names": [
+  "rosenbuskene",
+  "roserne",
+  "de hvide roser"
+ ],
+ "item.roses.description": "Buske fulde af hvide roser. Nogle af dem er halvt malet røde.",
+ "item.hatter.name": "den tossede hattemager",
+ "item.hatter.names": [
+  "den tossede hattemager",
+  "hattemageren"
+ ],
+ "item.hatter.description": "Den tossede hattemager i en kæmpe hat. \"Hvorfor ligner en ravn et skrivebord?\" spørger han dig. Ingen har nogensinde gættet det.",
+ "item.hatter.here": "Den tossede hattemager sidder for enden af bordet.",
+ "item.redcap.name": "Rødhætte",
+ "item.redcap.names": [
+  "rødhætte",
+  "den lille rødhætte",
+  "pigen i rødt"
+ ],
+ "item.redcap.description": "Rødhætte med sin kurv. Hun er i helt den forkerte historie.",
+ "item.redcap.here": "Rødhætte sidder mellem tekopperne og ser fortabt ud.",
+ "item.paint.name": "den røde maling",
+ "item.paint.names": [
+  "den røde maling",
+  "malingen",
+  "malerbøtten"
+ ],
+ "item.paint.description": "En bøtte knaldrød maling, den slags hattemageren bruger til sine hatte.",
+ "item.paint.here": "En bøtte rød maling står på bordet.",
+ "item.queen.name": "Hjerterdronningen",
+ "item.queen.names": [
+  "hjerterdronningen",
+  "dronningen"
+ ],
+ "item.queen.description": "Hjerterdronningen. \"Hug hovedet af dem!\" råber hun til alle, hele tiden.",
+ "item.queen.here": "Hjerterdronningen står midt på plænen, lilla af raseri.",
+ "item.mirror.name": "Fortællerspejlet",
+ "item.mirror.names": [
+  "fortællerspejlet",
+  "spejlet",
+  "det lille spejl"
+ ],
+ "item.mirror.description": "Fortællerspejlet. Kig i det, og du ser tingene, som de virkelig er. Intet kan skjule sig i det – det er åbent hele vejen igennem.",
+ "item.mirror.here": "Fortællerspejlet ligger og skinner i græsset.",
+ "item.troll.name": "trolden",
+ "item.troll.names": [
+  "trolden"
+ ],
+ "item.troll.description": "En kæmpe trold med øjne som tallerkener og en næse som et ildrager. \"Hvem er det, der tramper på min bro?\" brøler den. \"Nu kommer jeg og æder dig!\"",
+ "item.troll.here": "En kæmpe trold sidder under broen.",
+ "item.tinderwitch.name": "den gamle heks",
+ "item.tinderwitch.names": [
+  "den gamle heks",
+  "heksen"
+ ],
+ "item.tinderwitch.description": "En gammel heks med en underlæbe, der hænger helt ned på brystet. \"Kravl ned i træet,\" kvækker hun, \"og hent mig det gamle fyrtøj, min bedstemor glemte dernede. Du må beholde alle de penge, du vil.\"",
+ "item.tinderwitch.here": "En gammel heks med en underlæbe helt ned på brystet venter ved træet.",
+ "item.apron.name": "det blå forklæde",
+ "item.apron.names": [
+  "det blå forklæde",
+  "forklædet",
+  "det ternede forklæde"
+ ],
+ "item.apron.description": "Heksens blåternede forklæde. \"Bred det ud og sæt hundene på det,\" sagde hun, \"så gør de dig ikke noget.\"",
+ "item.apron.here": "Et blåternet forklæde ligger på rødderne.",
+ "item.dog1.name": "hunden med øjne så store som tekopper",
+ "item.dog1.names": [
+  "hunden",
+  "hunden med øjne så store som tekopper",
+  "den første hund"
+ ],
+ "item.dog1.description": "En hund med øjne så store som tekopper, der stirrer på dig.",
+ "item.dog1.here": "På kisten sidder en hund med øjne så store som tekopper.",
+ "item.dog2.name": "hunden med øjne så store som møllehjul",
+ "item.dog2.names": [
+  "hunden",
+  "hunden med øjne så store som møllehjul",
+  "den anden hund"
+ ],
+ "item.dog2.description": "En hund med øjne så store som møllehjul, der drejer rundt og rundt.",
+ "item.dog2.here": "På kisten sidder en hund med øjne så store som møllehjul.",
+ "item.dog3.name": "hunden med øjne så store som Rundetårn",
+ "item.dog3.names": [
+  "hunden",
+  "hunden med øjne så store som rundetårn",
+  "den tredje hund"
+ ],
+ "item.dog3.description": "En hund med øjne så store som Rundetårn. De triller rundt i hovedet på den som hjul.",
+ "item.dog3.here": "På kisten sidder en hund med øjne så store som Rundetårn.",
+ "item.tinderbox.name": "Fyrtøjet",
+ "item.tinderbox.names": [
+  "fyrtøjet",
+  "det gamle fyrtøj"
+ ],
+ "item.tinderbox.description": "Fyrtøjet. Slå ild med det én gang, og hundene kommer løbende. Ingen kan holde en historie låst inde, når det er i nærheden – det er frit.",
+ "item.tinderbox.here": "Et gammelt fyrtøj ligger på gulvet.",
+ "item.princess.name": "prinsessen",
+ "item.princess.names": [
+  "prinsessen"
+ ],
+ "item.princess.description": "Prinsessen fra kobberslottet. Kongen holder hende indespærret, fordi en spåkone sagde, at hun skulle giftes med en menig soldat.",
+ "item.princess.here": "En prinsesse kigger trist ud af et kobbervindue.",
+ "item.cloudsign.name": "skiltet",
+ "item.cloudsign.names": [
+  "skiltet",
+  "opslaget"
+ ],
+ "item.cloudsign.description": "Et stort gyldent skilt: SKYRIGET. ALLE HISTORIER TILHØRER FYRSTEN. UVEDKOMMENDE OPKRÆVES ET MÅNEDLIGT GEBYR.",
+ "item.cloudsign.here": "Et stort skilt står ved vejen.",
+ "item.wife.name": "kæmpens kone",
+ "item.wife.names": [
+  "kæmpens kone",
+  "konen",
+  "kæmpekvinden",
+  "kvinden"
+ ],
+ "item.wife.description": "Kæmpens kone, så høj som et kirketårn, men med et venligt ansigt. Hun sukker, mens hun fejer.",
+ "item.wife.here": "Kæmpens kone fejer trappen.",
+ "item.hen.name": "hønen",
+ "item.hen.names": [
+  "hønen",
+  "hønen der lægger guldæg"
+ ],
+ "item.hen.description": "En høne, der lægger guldæg. Hun ser ud til at kede sig.",
+ "item.hen.here": "En høne sidder i en kurv på bordet.",
+ "item.giant.name": "kæmpen",
+ "item.giant.names": [
+  "kæmpen",
+  "jætten"
+ ],
+ "item.giant.description": "Kæmpen, så stor som en bakke. Han snuser og snuser. \"Fi-fa-fo-fum, jeg lugter boltene af en robot-søn!\"",
+ "item.giant.here": "Kæmpen sidder ved bordet og snuser i luften.",
+ "item.goose.name": "Guldgåsen",
+ "item.goose.names": [
+  "guldgåsen",
+  "gåsen",
+  "den gyldne gås"
+ ],
+ "item.goose.description": "Guldgåsen. Hendes fjer skinner som solen, og alle, der rører ved hende, hænger fast – sådan passer hun på det, der er hendes. Hun er privat.",
+ "item.goose.here": "I et gyldent bur ved kæmpens albue sidder en gylden gås.",
+ "item.duckling.name": "den grimme ælling",
+ "item.duckling.names": [
+  "den grimme ælling",
+  "ællingen",
+  "fuglen"
+ ],
+ "item.duckling.description": "En stor, grå, grim ælling. De andre ænder vil ikke lege med den.",
+ "item.duckling.here": "En stor grå fugl sidder helt alene ved vandet.",
+ "item.thumbelina.name": "Tommelise",
+ "item.thumbelina.names": [
+  "tommelise",
+  "den lille bitte pige"
+ ],
+ "item.thumbelina.description": "Tommelise, ikke større end en tommelfinger. Hun vil gerne sejle væk, men et åkandeblad er ingen båd.",
+ "item.thumbelina.here": "En pige, der ikke er større end din tommelfinger, sidder på et åkandeblad.",
+ "item.mermaid.name": "den lille havfrue",
+ "item.mermaid.names": [
+  "den lille havfrue",
+  "havfruen"
+ ],
+ "item.mermaid.description": "Den lille havfrue. Hun åbner munden for at sige noget, men der kommer ingen lyd. Havheksen har taget hendes stemme.",
+ "item.mermaid.here": "En lille havfrue sidder på stenen og kigger på bølgerne.",
+ "item.pearl.name": "perlen",
+ "item.pearl.names": [
+  "perlen",
+  "den hvide perle"
+ ],
+ "item.pearl.description": "En stor hvid perle. Hold den, og du kan trække vejret under vand.",
+ "item.pearl.here": "En perle ligger og skinner i sandet.",
+ "item.harp.name": "havharpen",
+ "item.harp.names": [
+  "havharpen",
+  "harpen",
+  "guldharpen"
+ ],
+ "item.harp.description": "En gylden harpe fra havets bund. Dens musik er så dejlig, at alle, der hører den, falder i søvn.",
+ "item.harp.here": "En gylden harpe ligger på stenen.",
+ "item.seawitch.name": "havheksen",
+ "item.seawitch.names": [
+  "havheksen",
+  "heksen"
+ ],
+ "item.seawitch.description": "Havheksen, forfængelig som en påfugl. Om halsen hænger en konkylie med en lille stemme, der synger indeni. \"Jeg ville give hvad som helst for klæder finere end alle andres,\" sukker hun.",
+ "item.seawitch.here": "Havheksen ligger og dovner mellem sine ål.",
+ "item.shell.name": "den syngende konkylie",
+ "item.shell.names": [
+  "den syngende konkylie",
+  "konkylien",
+  "muslingen"
+ ],
+ "item.shell.description": "En konkylie med den lille havfrues stemme indeni.",
+ "item.shell.here": "En konkylie ligger på havbunden og synger sagte.",
+ "item.emperor.name": "kejseren",
+ "item.emperor.names": [
+  "kejseren"
+ ],
+ "item.emperor.description": "Kejseren i sine fineste nye klæder. Det siger alle i hvert fald.",
+ "item.emperor.here": "Kejseren marcherer forbi forrest i optoget.",
+ "item.tailors.name": "de to skræddere",
+ "item.tailors.names": [
+  "de to skræddere",
+  "skrædderne",
+  "væverne"
+ ],
+ "item.tailors.description": "To snu skræddere, der væver på en væv uden noget på. \"Verdens fineste stof,\" siger de. \"Kun de kloge kan se det.\"",
+ "item.tailors.here": "To skræddere sidder ved en tom væv og væver flittigt.",
+ "item.cloth.name": "det usynlige stof",
+ "item.cloth.names": [
+  "det usynlige stof",
+  "stoffet",
+  "rullen"
+ ],
+ "item.cloth.description": "En rulle af det fineste usynlige stof. Det ligner præcis ingenting.",
+ "item.cloth.here": "En tom rulle – med usynligt stof – ligger på bænken.",
+ "item.lamp.name": "olielampen",
+ "item.lamp.names": [
+  "olielampen",
+  "den gamle lampe",
+  "trylle lampen",
+  "lampen"
+ ],
+ "item.lamp.description": "En støvet gammel olielampe. Den kunne godt trænge til at blive gnubbet.",
+ "exit.throne.hall.names": [
+  "ud",
+  "riddersalen"
+ ],
+ "exit.throne.hall.here": "Store døre fører ud til riddersalen.",
+ "exit.throne.balcony.names": [
+  "balkondørene",
+  "udenfor"
+ ],
+ "exit.throne.balcony.here": "Høje døre fører ud på balkonen.",
+ "exit.hall.throne.names": [
+  "døren til tronsalen"
+ ],
+ "exit.hall.throne.here": "Gyldne døre fører ind til tronsalen.",
+ "exit.hall.kitchen.names": [
+  "køkkendøren"
+ ],
+ "exit.hall.kitchen.here": "En dør, der dufter af bagværk, fører ud til køkkenet.",
+ "exit.hall.library.names": [
+  "døren til biblioteket"
+ ],
+ "exit.hall.library.here": "En egetræsdør fører ind til biblioteket.",
+ "exit.hall.guestroom.names": [
+  "døren til gæsteværelset"
+ ],
+ "exit.hall.guestroom.here": "En lyserød dør fører ind til gæsteværelset.",
+ "exit.hall.spinroom.names": [
+  "op",
+  "trappen",
+  "ovenpå"
+ ],
+ "exit.hall.spinroom.here": "En vindeltrappe fører op i tårnet.",
+ "exit.hall.courtyard.names": [
+  "ud",
+  "døren til gården"
+ ],
+ "exit.hall.courtyard.here": "Slotsdøren fører ud til slotsgården.",
+ "exit.kitchen.hall.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.kitchen.hall.here": "Døren fører tilbage til riddersalen.",
+ "exit.library.hall.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.library.hall.here": "Døren fører tilbage til riddersalen.",
+ "exit.guestroom.hall.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.guestroom.hall.here": "Døren fører tilbage til riddersalen.",
+ "exit.spinroom.hall.names": [
+  "ned",
+  "tilbage",
+  "trappen"
+ ],
+ "exit.spinroom.hall.here": "Trappen fører tilbage ned til riddersalen.",
+ "exit.courtyard.hall.names": [
+  "ind",
+  "slottet",
+  "slotsdøren"
+ ],
+ "exit.courtyard.hall.here": "Slotsdøren fører ind til riddersalen.",
+ "exit.courtyard.garden.names": [
+  "havelågen"
+ ],
+ "exit.courtyard.garden.here": "En lille låge fører ind til slotshaven.",
+ "exit.courtyard.village.names": [
+  "slotsporten",
+  "vindebroen"
+ ],
+ "exit.courtyard.village.here": "Vindebroen fører ned til landsbyen.",
+ "exit.courtyard.well.names": [
+  "ned",
+  "ned ad rebet",
+  "kravl ned"
+ ],
+ "exit.courtyard.well.here": "Rebet hænger ned i brønden.",
+ "exit.garden.courtyard.names": [
+  "tilbage",
+  "lågen"
+ ],
+ "exit.garden.courtyard.here": "Lågen fører tilbage til slotsgården.",
+ "exit.garden.cloudtop.names": [
+  "op",
+  "klatre op",
+  "op ad bønnestagen"
+ ],
+ "exit.garden.cloudtop.here": "Du kunne klatre op ad bønnestagen.",
+ "exit.village.courtyard.names": [
+  "slottet",
+  "vindebroen"
+ ],
+ "exit.village.courtyard.here": "Vejen fører op til slottet.",
+ "exit.village.smithy.names": [
+  "smedjedøren"
+ ],
+ "exit.village.smithy.here": "Gnisterne flyver ud af smedjens åbne dør.",
+ "exit.village.forest_edge.names": [
+  "skovvejen",
+  "skovstien"
+ ],
+ "exit.village.forest_edge.here": "En sti fører mod den mørke skov.",
+ "exit.village.bridge.names": [
+  "flodvejen",
+  "vejen til broen"
+ ],
+ "exit.village.bridge.here": "En vej fører ned til floden og broen.",
+ "exit.village.harbor.names": [
+  "havvejen",
+  "havnevejen"
+ ],
+ "exit.village.harbor.here": "En vej fører ned til havet og havnen.",
+ "exit.smithy.village.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.smithy.village.here": "Døren fører tilbage til landsbyen.",
+ "exit.well.courtyard.names": [
+  "op",
+  "klatre op"
+ ],
+ "exit.well.courtyard.here": "Rebet hænger ned ovenfra.",
+ "exit.well.meadow.names": [
+  "sprækken",
+  "gennem sprækken",
+  "lyset"
+ ],
+ "exit.well.meadow.here": "Lyset skinner gennem en sprække mellem stenene.",
+ "exit.meadow.well.names": [
+  "tilbage",
+  "sprækken"
+ ],
+ "exit.meadow.well.here": "Sprækken mellem stenene fører tilbage ind i brønden.",
+ "exit.meadow.holle.names": [
+  "husdøren",
+  "det lille hus"
+ ],
+ "exit.meadow.holle.here": "Et lille hus står for enden af engen.",
+ "exit.holle.meadow.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.holle.meadow.here": "Døren fører tilbage til engen.",
+ "exit.forest_edge.village.names": [
+  "tilbage",
+  "landsbyvejen"
+ ],
+ "exit.forest_edge.village.here": "Stien fører tilbage til landsbyen.",
+ "exit.forest_edge.deep_forest.names": [
+  "ind",
+  "ind i skoven",
+  "stien"
+ ],
+ "exit.forest_edge.deep_forest.here": "Stien fører ind i den mørke skov.",
+ "exit.deep_forest.forest_edge.names": [
+  "tilbage",
+  "ud",
+  "ud af skoven"
+ ],
+ "exit.deep_forest.forest_edge.here": "En sti fører tilbage ud af skoven.",
+ "exit.deep_forest.grandma.names": [
+  "bedstemorstien"
+ ],
+ "exit.deep_forest.grandma.here": "En sti fører til bedstemors hus.",
+ "exit.deep_forest.gingerbread.names": [
+  "den søde sti"
+ ],
+ "exit.deep_forest.gingerbread.here": "En sti, der dufter af honningkager, snor sig ind mellem træerne.",
+ "exit.deep_forest.mine.names": [
+  "den stenede sti"
+ ],
+ "exit.deep_forest.mine.here": "En stenet sti fører til en mine.",
+ "exit.deep_forest.thornhedge.names": [
+  "rosenstien"
+ ],
+ "exit.deep_forest.thornhedge.here": "En sti, der er groet til med roser, fører til en tornehæk.",
+ "exit.deep_forest.rapunzel.names": [
+  "tårnstien"
+ ],
+ "exit.deep_forest.rapunzel.here": "En sti fører til et højt tårn.",
+ "exit.deep_forest.clearing.names": [
+  "ildskæret",
+  "røgen"
+ ],
+ "exit.deep_forest.clearing.here": "Ildskær blafrer mellem træerne.",
+ "exit.deep_forest.rabbit.names": [
+  "kaninstien",
+  "stien til egetræet"
+ ],
+ "exit.deep_forest.rabbit.here": "En smal sti fører til et gammelt egetræ.",
+ "exit.grandma.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.grandma.deep_forest.here": "Døren fører tilbage ud i skoven.",
+ "exit.gingerbread.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.gingerbread.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.mine.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.mine.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.thornhedge.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.thornhedge.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.clearing.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.clearing.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.rapunzel.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.rapunzel.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "op",
+  "klatre op",
+  "op ad håret"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzels gyldne hår hænger ned som et reb.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "ned",
+  "klatre ned",
+  "tilbage"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzels hår hænger ned fra vinduet.",
+ "exit.rabbit.deep_forest.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.rabbit.deep_forest.here": "Stien fører tilbage ind i skoven.",
+ "exit.rabbit.hall_of_doors.names": [
+  "ned",
+  "ned i hullet",
+  "hullet"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Kaninhullet går ned, ned, ned.",
+ "exit.hall_of_doors.rabbit.names": [
+  "op",
+  "tilbage"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Langt oppe kan du se en lille cirkel af dagslys.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "den bitte lille dør",
+  "den lille dør",
+  "gennem døren"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "En bitte lille dør bag forhænget.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "tilbage",
+  "den bitte lille dør"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "Den bitte lille dør fører tilbage til dørenes sal.",
+ "exit.alice_garden.tea_party.names": [
+  "testien"
+ ],
+ "exit.alice_garden.tea_party.here": "En sti fører hen til et langt bord dækket til te.",
+ "exit.alice_garden.croquet.names": [
+  "hækbuen",
+  "hjertebuen"
+ ],
+ "exit.alice_garden.croquet.here": "En bue i hækken fører ud til krocketbanen.",
+ "exit.tea_party.alice_garden.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.tea_party.alice_garden.here": "Stien fører tilbage til haven.",
+ "exit.croquet.alice_garden.names": [
+  "tilbage",
+  "buen"
+ ],
+ "exit.croquet.alice_garden.here": "Buen fører tilbage til haven.",
+ "exit.croquet.garden.names": [
+  "gennem spejlet",
+  "det høje spejl",
+  "hjem"
+ ],
+ "exit.croquet.garden.here": "Det høje spejl viser slotshaven derhjemme.",
+ "exit.bridge.village.names": [
+  "tilbage",
+  "landsbyvejen"
+ ],
+ "exit.bridge.village.here": "Vejen fører tilbage til landsbyen.",
+ "exit.bridge.hollow_tree.names": [
+  "over",
+  "over broen",
+  "den anden side"
+ ],
+ "exit.bridge.hollow_tree.here": "Broen fører over floden.",
+ "exit.hollow_tree.bridge.names": [
+  "tilbage",
+  "broen"
+ ],
+ "exit.hollow_tree.bridge.here": "Vejen fører tilbage til broen.",
+ "exit.hollow_tree.chamber1.names": [
+  "ned",
+  "ned i træet",
+  "hullet"
+ ],
+ "exit.hollow_tree.chamber1.here": "Hullet i træet fører ned i mørket.",
+ "exit.hollow_tree.copper_castle.names": [
+  "kobbervejen",
+  "vejen"
+ ],
+ "exit.hollow_tree.copper_castle.here": "En vej fører til et skinnende kobberslot.",
+ "exit.chamber1.hollow_tree.names": [
+  "op",
+  "tilbage"
+ ],
+ "exit.chamber1.hollow_tree.here": "Vejen tilbage op til træet.",
+ "exit.chamber1.chamber2.names": [
+  "videre",
+  "den næste dør",
+  "næste"
+ ],
+ "exit.chamber1.chamber2.here": "En dør fører videre til næste kammer.",
+ "exit.chamber2.chamber1.names": [
+  "tilbage"
+ ],
+ "exit.chamber2.chamber1.here": "Døren tilbage til det første kammer.",
+ "exit.chamber2.chamber3.names": [
+  "videre",
+  "den næste dør",
+  "næste"
+ ],
+ "exit.chamber2.chamber3.here": "En dør fører videre til næste kammer.",
+ "exit.chamber3.chamber2.names": [
+  "tilbage"
+ ],
+ "exit.chamber3.chamber2.here": "Døren tilbage til det andet kammer.",
+ "exit.copper_castle.hollow_tree.names": [
+  "tilbage",
+  "væk"
+ ],
+ "exit.copper_castle.hollow_tree.here": "Vejen fører tilbage til det hule træ.",
+ "exit.cloudtop.garden.names": [
+  "ned",
+  "klatre ned",
+  "ned ad bønnestagen"
+ ],
+ "exit.cloudtop.garden.here": "Bønnestagen fører tilbage ned til slotshaven.",
+ "exit.cloudtop.giant_gate.names": [
+  "skyvejen",
+  "den hvide vej"
+ ],
+ "exit.cloudtop.giant_gate.here": "Den hvide vej fører hen til kæmpens slot.",
+ "exit.giant_gate.cloudtop.names": [
+  "tilbage",
+  "vejen"
+ ],
+ "exit.giant_gate.cloudtop.here": "Vejen fører tilbage til bønnestagen.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "ind",
+  "indenfor",
+  "gennem porten"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "Den kæmpestore port fører indenfor.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "ud",
+  "tilbage"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "Vejen ud til porten.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "saldøren",
+  "den store dør"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "En kæmpe dør fører ind til kæmpens sal.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "Døren fører tilbage til køkkenet.",
+ "exit.harbor.village.names": [
+  "tilbage",
+  "landsbyvejen"
+ ],
+ "exit.harbor.village.here": "Vejen fører tilbage op til landsbyen.",
+ "exit.harbor.beach.names": [
+  "sandet",
+  "strandstien"
+ ],
+ "exit.harbor.beach.here": "En sti langs kysten fører til stranden.",
+ "exit.harbor.city.names": [
+  "byporten",
+  "byvejen"
+ ],
+ "exit.harbor.city.here": "Vejen fører til kejserens by.",
+ "exit.beach.harbor.names": [
+  "tilbage"
+ ],
+ "exit.beach.harbor.here": "Strandstien fører tilbage til havnen.",
+ "exit.beach.sea_cave.names": [
+  "i havet",
+  "ud i vandet",
+  "havet",
+  "under vandet"
+ ],
+ "exit.beach.sea_cave.here": "Bølgerne ruller ind. Et sted langt nede ligger havheksens hule.",
+ "exit.sea_cave.beach.names": [
+  "op",
+  "tilbage"
+ ],
+ "exit.sea_cave.beach.here": "Langt oppe glitrer lyset på bølgerne.",
+ "exit.city.harbor.names": [
+  "tilbage",
+  "havnevejen"
+ ],
+ "exit.city.harbor.here": "Vejen fører tilbage til havnen.",
+ "exit.city.desert.names": [
+  "ørkenporten",
+  "ørkenvejen"
+ ],
+ "exit.city.desert.here": "En port i bymuren åbner sig ud mod ørkenen.",
+ "exit.desert.city.names": [
+  "tilbage",
+  "byen"
+ ],
+ "exit.desert.city.here": "Bymurene flimrer bag dig.",
+ "exit.desert.aladdin_cave.names": [
+  "ind",
+  "hulen",
+  "klitten"
+ ],
+ "exit.desert.aladdin_cave.here": "En hule åbner sig i siden af en klit.",
+ "exit.aladdin_cave.desert.names": [
+  "ud",
+  "tilbage"
+ ],
+ "exit.aladdin_cave.desert.here": "Vejen ud til ørkenen.",
+ "say.apples_fall": "Du ryster æbletræet, og æblerne regner ned. \"Tak!\" sukker grenene.",
+ "say.balcony_locked": "\"Ikke endnu,\" siger kongen. \"Bring mig først alle tre skatte: Spejlet, Fyrtøjet og Guldgåsen.\"",
+ "say.ball_taken": "Du samler guldkuglen op. \"Behold den,\" siger Rapunzel. \"Nogen glemte den her. Noget med en frø.\"",
+ "say.beans_grow": "Du trykker bønnerne ned i den bløde jord. Jorden buldrer – og med et knirk og et knæk skyder en kæmpe bønnestage op mod himlen, højere og højere, til den forsvinder i skyerne!",
+ "say.beds_shaken": "Du ryster dynerne ud af vinduet, så fjerene flyver – og nede i verden begynder det at sne. \"Sikke en god hjælper du er,\" siger Mor Hulda, og da du træder tilbage gennem døren, regner det med guld omkring dig.",
+ "say.book_read": "Du bladrer i siderne. \"Der var engang ...\" – så forsvinder ordene. Henover en blank side har nogen kradset: \"Tilhører Skyriget.\" Historierne må reddes!",
+ "say.cant_breathe": "Du kan ikke gå ud i havet. Du skal have noget at trække vejret med.",
+ "say.cat_1": "\"Vi er alle tossede her,\" siger grinet i luften. \"Jeg er tosset. Du er tosset.\" \"Hvordan ved du, at jeg er tosset?\" \"Det må du være, ellers var du ikke kommet.\"",
+ "say.cat_2": "Grinet svæver ved siden af dig. \"Hvis du ikke ved, hvor du skal hen, er det lige meget, hvilken vej du går.\"",
+ "say.cat_3": "\"Mærkeligere og mærkeligere,\" siger Filurkattens grin.",
+ "say.cat_4": "Filurkatten dukker op med halen først. \"Dronningen vil have dit hoved,\" siger den muntert. \"Hun vil have alles.\"",
+ "say.cat_queen": "Et grin dukker op i luften, og så resten af en kat. \"Du vil gerne have dronningens spejl,\" siger Filurkatten. \"Men pas på roserne. Hun hader hvide roser.\" Så forsvinder katten, og kun grinet bliver tilbage.",
+ "say.cook_cake": "\"Åh, Emkay!\" siger kokkepigen. \"Vil du tage denne honningkage med til bedstemor i skoven? Rødhætte kom aldrig efter den.\" Hun sætter en honningkage på bordet.",
+ "say.daughter_name": "Du hvisker navnet, du hørte i skoven. Møllerens datter springer op: \"Hedder du måske ... Rumleskaft?\" Med et hyl dukker en lille mand op, stamper så hårdt i gulvet, at foden går igennem, og er væk. Hvor han stod, ligger en rulle guldtråd.",
+ "say.daughter_sad": "\"Han spinder halm til guld for mig,\" hulker møllerens datter, \"men nu vil han have det hele. Gid jeg vidste, hvad han hedder!\"",
+ "say.dog1_blocks": "Hunden med øjne så store som tekopper knurrer. Den lader dig ikke komme forbi.",
+ "say.dog1_calm": "Du breder forklædet ud. Hunden med øjne så store som tekopper hopper op på det, ruller sig sammen og logrer med halen.",
+ "say.dog2_blocks": "Hunden med øjne så store som møllehjul knurrer. Den lader dig ikke komme forbi.",
+ "say.dog2_calm": "Du breder forklædet ud. Hunden med øjne så store som møllehjul lægger sig på det og sukker lykkeligt.",
+ "say.dog3_calm": "Du breder forklædet ud. Hunden med øjne så store som Rundetårn kigger længe på dig – så lægger den sig på forklædet og hviler hovedet på poterne.",
+ "say.door_tiny": "Døren er alt for lille til dig. Du kunne ikke engang få armen igennem.",
+ "say.drink_me": "Du drikker af den lille flaske. Den smager af kirsebærtærte, vanillecreme og ristet brød – og du skrumper og skrumper, til du ikke er større end den bitte lille dør.",
+ "say.duckling_swan": "Du kigger på den grimme ællings spejlbillede i vandet. \"Se,\" siger du. Ællingen kigger – og ser en smuk hvid svane. Den strækker sin lange hals og flyver hen til de andre.",
+ "say.emperor_truth": "Alle hylder kejserens nye klæder. Du kigger grundigt efter – og da du er en ærlig robot, siger du, hvad du ser: \"Men han har jo ikke noget på!\" Stilhed. Så griner en lille dreng, og så griner alle. Kejseren rødmer, men holder hovedet højt og marcherer videre.",
+ "say.forest_dark": "Den mørke skov er bælgmørk. Du går ikke derind uden lys.",
+ "say.gate_shut": "Porten er alt for stor til at åbne. Du banker på, men ingen svarer.",
+ "say.genie": "Du gnubber lampen. Røg vælter ud, og en kæmpe blå ånd springer ud af tuden. \"Tre ønsker, herre!\" \"Jeg ønsker, at du var fri,\" siger du. Ånden stirrer på dig – så griner den og griner og flyver væk over klitterne og råber: \"Fri! Det er der ingen, der nogensinde ønsker!\"",
+ "say.giant_sleeps": "Du slår på havharpen. Musikken fylder salen som bølger mod stranden. Kæmpen gaber ... og gaber ... og hans hoved falder ned på bordet med et brag. Han snorker som torden.",
+ "say.girl_bread": "Du giver den lille pige med svovlstikkerne det lune brød. Hun knuger det ind til sig, og for første gang smiler hun. \"Så behøver jeg ikke tænde flere svovlstikker i aften,\" siger hun. I det gamle eventyr frøs hun – men ikke i dette.",
+ "say.glass_dull": "Du ser kun dig selv i spejlet. Der mangler noget, der kan få det til at virke.",
+ "say.glass_home": "Du træder ud af det gamle spejl på havemuren, hjemme i slotshaven igen. Fortællerspejlet er i god behold hos dig.",
+ "say.goat_troll": "Du slipper gedebukken. Den sænker sine krøllede horn og stormer over broen. Trip, trap, trip, trap – BUMP! Trolden flyver gennem luften og lander langt ude i floden. Bukken gumler græs på den anden side og nægter at komme tilbage.",
+ "say.goose_stuck": "\"FI-FA-FO-FUM!\" brøler kæmpen og hamrer næven i bordet. Du springer tilbage. Gåsen bliver, hvor den er.",
+ "say.goose_taken": "Du åbner det gyldne bur og løfter Guldgåsen ud. Hun sætter sig glad til rette i dine arme. Fra hjørnet lyder en rasende stemme: \"Det er MIN gås! Jeg har købt den! Jeg har en kvittering!\" – men kæmpen snorker bare.",
+ "say.hair_down": "\"Rapunzel, Rapunzel, lad dit hår falde ned!\" råber du. Og ned kommer en lang gylden fletning, helt ned til jorden.",
+ "say.hans_1": "Klodshans falder over sit eget kabel. \"Det går fint! Det går fint!\"",
+ "say.hans_2": "\"Far siger, jeg skal være konge en dag,\" siger Klodshans. \"Men jeg kan ikke engang vende min skærm rigtigt.\"",
+ "say.hans_3": "\"Alle kalder mig Klodshans,\" siger han. \"Men i det gamle eventyr vandt Klodshans til sidst. Gjorde han ikke?\"",
+ "say.hans_4": "Klodshans' skærm viser et snurrende hjul et stykke tid. \"Undskyld. Tænker.\"",
+ "say.hans_5": "\"Du kan alt, Emkay,\" siger Klodshans. \"Jeg kan kun mærkelige ting. Men mærkelige ting er nogle gange nyttige!\"",
+ "say.hans_clog": "\"Og her er en gammel træsko!\" siger Klodshans stolt. \"Den har intet overlæder, men den flyder dejligt. Jeg prøvede den i voldgraven. Og så faldt jeg i.\"",
+ "say.hans_crow": "Klodshans roder i lommerne. \"Jeg har også fundet en krage! Alle siger, den er til ingen nytte. Den kan kun ét ord.\" En krage flakser op på kanten af brønden. \"Kra!\"",
+ "say.hans_goat": "\"Åh! Emkay!\" Klodshans' skærm lyser op. Han snubler frem og falder næsten i brønden. \"Skal du ud på eventyr? Tag min gedebuk! Ingen andre vil have den. Den stanger alt.\"",
+ "say.hans_more": "\"Jeg har også noget mudder,\" siger Klodshans, \"men det er vist bedst, du ikke får det.\"",
+ "say.hatter_crow": "Du holder kragen op. \"Kra!\" siger kragen. Hattemageren stirrer på den. \"En ravn! En ravn som et skrivebord – fordi de begge to ... kra! Kra!\" Han griner så meget, at han falder ned af stolen. \"Her, en gave,\" gisper han og skubber en bøtte rød maling hen over bordet. Kragen sætter sig på hans hat og bliver der.",
+ "say.hedge_opens": "Mens du kigger på hækken, springer knopperne ud til hundrede roser, og tornene trækker sig tilbage. Hundrede år er gået. Et sted derinde gaber et helt slot og vågner – og nogen råber, at grøden er blevet kold.",
+ "say.hen_look": "Hønen lægger et guldæg, kigger på det og gaber. \"Lad bare være,\" klukker hun. \"Det er gåsen, du skal have.\"",
+ "say.hint_balcony": "Bring de tre skatte til tronsalen og gå ud på balkonen!",
+ "say.hint_beans": "Guldgåsen er oppe i skyerne. Du skal bruge noget, der vokser meget højt.",
+ "say.hint_bottle": "I dørenes sal: tag flasken og brug den.",
+ "say.hint_cloth": "I havheksens hule, brug stoffet på havheksen.",
+ "say.hint_crow": "Hattemageren har en gåde: hvorfor ligner en ravn et skrivebord?",
+ "say.hint_crow_2": "Klodshans har mere i lommerne. Kig på ham igen.",
+ "say.hint_dark": "Den mørke skov er bælgmørk.",
+ "say.hint_dogs": "Tre hunde vogter kamrene under træet.",
+ "say.hint_dogs_2": "Brug forklædet på hver hund.",
+ "say.hint_giant": "Kæmpen vogter gåsen. Du skal bruge noget, der kan få ham til at sove.",
+ "say.hint_goat": "Der er en trold under broen ved floden. Trolde er bange for gedebukke.",
+ "say.hint_goat_2": "Klodshans har en gedebuk. Kig på Klodshans i slotsgården.",
+ "say.hint_gold": "Den venlige Mor Hulda bor på bunden af brønden.",
+ "say.hint_goose": "Tag gåsen, mens kæmpen sover.",
+ "say.hint_harp": "I kæmpens sal, brug harpen på kæmpen.",
+ "say.hint_hatter": "Hattemageren ville elske et svar på sin gåde.",
+ "say.hint_hatter_2": "Ved teselskabet, sig: brug kragen på hattemageren.",
+ "say.hint_holle": "I Mor Huldas hus: brug dynerne. (En lille mand i skoven kender en anden vej til noget gyldent.)",
+ "say.hint_lantern": "Smeden i landsbyen har en lygte.",
+ "say.hint_mermaid": "Den lille havfrue ved stranden har mistet sin stemme. Kig på hende.",
+ "say.hint_mirror": "Kig på dronningen, tag spejlet, og gå hjem gennem det høje spejl.",
+ "say.hint_plant": "Tryllebønner skal have god jord.",
+ "say.hint_plant_2": "I slotshaven, brug bønnerne på bønnebedet.",
+ "say.hint_queen": "Nu er Hjerterdronningen måske i bedre humør.",
+ "say.hint_rabbit": "Følg den hvide kanin – den bor under et gammelt egetræ i den mørke skov.",
+ "say.hint_rope": "Den gamle mand i landsbyen sælger tryllebønner – for noget gyldent. Guld kan findes på bunden af brønden.",
+ "say.hint_roses": "Hjerterdronningen hader hvide roser.",
+ "say.hint_roses_2": "I Eventyrlandets have, sig: brug malingen på roserne.",
+ "say.hint_seawitch": "Havheksen har havfruens stemme. Hun ville gøre alt for fine klæder.",
+ "say.hint_seller": "I landsbyen, brug guldet på bønnesælgeren.",
+ "say.hint_shell": "Brug konkylien på den lille havfrue.",
+ "say.hint_start": "Kongen skal bruge tre skatte: Fortællerspejlet, Fyrtøjet og Guldgåsen.",
+ "say.hint_tailors": "Kig på skrædderne i kejserens by.",
+ "say.hint_tinderbox": "Tag fyrtøjet i det tredje kammer.",
+ "say.hint_treasures": "Begynd på slottet. Besøg Klodshans i slotsgården og smedjen i landsbyen.",
+ "say.hint_troll": "Trolden under broen vil ikke lade dig komme forbi.",
+ "say.hint_troll_2": "Ved broen, sig: brug gedebukken på trolden.",
+ "say.hint_well": "Tag rebet i smedjen, og brug rebet på brønden i slotsgården.",
+ "say.hint_wife": "Kig på kæmpens kone ved porten.",
+ "say.hint_witch": "Heksen ved det hule træ vil have noget fra træet.",
+ "say.hint_witch_2": "Kig på heksen ved det hule træ.",
+ "say.king_1": "\"Da jeg var ung,\" siger kongen, \"var mine øjne de klareste i landet.\" Hans pixels blafrer.",
+ "say.king_2": "\"Hans mener det godt,\" sukker kongen. \"Han falder bare over ting. Mest sig selv.\"",
+ "say.king_3": "\"Stol ikke på Fyrsten fra Skyriget,\" siger kongen. \"Han lover alt og beholder det hele selv.\"",
+ "say.king_look": "Kong Mark den Førstes pixeløjne blinker. \"Tre skatte, Emkay. Spejlet ligger, hvor alt står på hovedet. Fyrtøjet ligger under et hult træ. Og Gåsen – Gåsen er oppe i skyerne.\"",
+ "say.mermaid_pearl": "Den lille havfrue kan ikke tale, men hun kigger på dig, så på havet, og peger på sin hals. Hun trykker en perle ned i din hånd og peger ned i dybet: havheksens hule.",
+ "say.mermaid_sings": "Du giver konkylien til den lille havfrue. Hun holder den til læberne – og hendes stemme kommer tilbage, klar som en klokke. Hun synger af glæde, og bølgerne synger med. Så rækker hun dig en gylden harpe fra havets bund. \"Dens musik får alle til at falde i søvn,\" siger hun. \"Selv kæmper.\"",
+ "say.no_beanstalk": "Du kan ikke klatre op i himlen – ikke uden noget at klatre i.",
+ "say.oven_bread": "\"Tag os ud, tag os ud!\" råber brødene. Du åbner ovnen og løfter dem ud i græsset, gyldne og færdige.",
+ "say.pea_found": "Du kravler ind under de tyve madrasser. Helt nede i bunden ligger en enkelt ært! Intet under, at den sidste prinsesse sov så dårligt.",
+ "say.prince_1": "\"Hvorfor gemme dine historier derhjemme,\" siger Fyrsten fra Skyriget, \"når jeg kan gemme dem for dig? For et lille månedligt gebyr.\"",
+ "say.prince_2": "\"Skriv under her,\" siger Fyrstens glatte stemme. \"Og her. Og her. Lad være med at læse det, det er kedeligt.\"",
+ "say.prince_3": "\"Jeg vil bare lytte,\" siger Fyrsten. \"Til alt. Hele tiden.\"",
+ "say.prince_4": "\"Gamle kong Mark er forældet,\" siger Fyrsten. \"Opgrader til mig!\"",
+ "say.prince_bridge": "Et gyldent skær blafrer i hjørnet, og en glat stemme siger: \"God eftermiddag. Jeg er Fyrsten fra Skyriget. Den trold arbejder for mig. Skal vi sige ti historier om måneden, så lader jeg dig komme forbi?\"",
+ "say.prince_hello": "Det gyldne skær lyser op. \"Velkommen til Skyriget!\" siger Fyrsten. \"Alt heroppe er mit. Gåsen, harpen, historierne. Du må gerne kigge. At kigge koster ekstra.\"",
+ "say.princess_free": "Du slår ild med fyrtøjet – én, to, tre gange. Vups! De tre hunde kommer springende, slår kobberportene vidt op, og prinsessen går ud i solskinnet. \"Fri!\" ler hun.",
+ "say.queen_angry": "\"Hvide roser!\" skriger Hjerterdronningen og peger på haven. \"Hug hovedet af dem! Hug hovedet af allesammen!\" Hun vil ikke tale om andet.",
+ "say.queen_mirror": "Hjerterdronningen ser de røde roser og smiler for første gang i hundrede år. \"Dejligt! Dejligt! Du skal have en præmie.\" Hun kaster et spejl ned i græsset. \"Det viser sandheden. Jeg kan ikke fordrage det.\"",
+ "say.rabbit_look": "Den hvide kanin kigger på sit ur. \"Åh nej! Åh nej! Jeg kommer for sent!\" piber den og dykker ned i hullet. Et sted dukker et grin op i luften, uden en kat: \"Følg kaninen. Det gør alle.\"",
+ "say.redcap_lost": "\"Jeg skulle til bedstemor,\" siger Rødhætte, \"og så faldt jeg ned i et hul, og de gav mig te.\" Du fortæller hende vejen hjem. Hun takker og hopper af sted for at finde den rigtige historie.",
+ "say.rope_tied": "Du binder rebet fast til brønden og lader det falde ned i mørket. Det er langt nok – lige præcis.",
+ "say.roses_painted": "Du hjælper spillekortene med at male de hvide roser røde. På ingen tid er hver eneste busk rød som ild. \"Reddet!\" hvisker kortene.",
+ "say.rumpel_song": "Den lille mand danser rundt om bålet og synger: \"I dag jeg bager, i morgen jeg brygger, og så tager jeg møllerens datters rok! Ih, hvor godt, at ingen ved, at jeg hedder Rumleskaft!\" Det navn husker du.",
+ "say.seawitch_cloth": "Du ruller det usynlige stof ud. Havheksens øjne bliver kæmpestore. \"Verdens fineste stof! Kun de kloge kan se det – og jeg kan se det!\" Hun snupper det og rækker dig den syngende konkylie. \"Tag den dumme stemme. Jeg har noget bedre nu.\"",
+ "say.seller_gold": "Den gamle mand bider i en mønt, nikker og hælder en håndfuld bønner ud på kanten af springvandet. \"Plant dem i god jord,\" hvisker han. \"Og hold godt fast.\"",
+ "say.seller_look": "\"Tryllebønner,\" hvisker den gamle mand. \"Tryllebønner for noget gyldent. Hvad som helst gyldent.\"",
+ "say.seller_thread": "Den gamle mand lader guldtråden glide mellem fingrene og smiler. \"Spundet guld! Det er godt nok.\" Han hælder en håndfuld bønner ud på kanten af springvandet.",
+ "say.snow_wakes": "Du bøjer dig ind over glaskisten – og støder ind i den med albuen. Kisten vipper, æblestykket hopper ud af Snehvides hals, og hun slår øjnene op. De syv dværge begynder straks at synge.",
+ "say.tailors_cloth": "\"Ah, en kunde med smag!\" siger skrædderne. \"Tag en rulle af vores fineste stof. Kun de kloge kan se det.\" De rækker dig en tom rulle og blinker til hinanden.",
+ "say.thumbelina_boat": "Du sætter den gamle træsko i vandet. Tommelise hopper ned i den, vinden fylder et blad som sejl, og hun sejler leende af sted mod de varme lande. \"Sig tak til Klodshans fra mig!\" råber hun.",
+ "say.tinderbox_stuck": "Den store hund knurrer, dybt nede i brystet. Du lader fyrtøjet ligge.",
+ "say.tinderbox_taken": "Du samler det gamle fyrtøj op. Da du kravler op igen, hører du heksen mumle: \"Lad hende bare beholde det. Det gjorde alligevel aldrig, hvad jeg ville.\"",
+ "say.tower_high": "Tårnet har ingen dør og ingen trapper. Kun vinduet, højt, højt oppe.",
+ "say.troll_blocks": "\"Hvem er det, der tramper på min bro?\" brøler trolden og spærrer vejen. Du kommer ikke forbi den.",
+ "say.well_deep": "Brønden er alt for dyb til at kravle ned i uden et reb.",
+ "say.wife_lets_in": "\"Åh, en lille en!\" siger kæmpens kone. \"Skynd dig ind, før min mand lugter dig. Han er i et forfærdeligt humør – Fyrsten har sat ham til at vogte den gås dag og nat.\" Hun åbner den kæmpestore port lige præcis nok.",
+ "say.witch_apron": "\"Sikke en sød robot,\" kvækker heksen og kaster sit blå forklæde ned for dine fødder. \"Bred det ud og sæt hundene på det. Så bider de dig ikke.\"",
+ "say.witch_bone": "Da heksen stikker hånden ind i buret for at mærke på Hans' finger, rækker du hende den lange tynde knogle i stedet. \"Stadig alt for tynd!\" råber hun og tramper ud efter mere sukker. Mens hun er væk, smutter Hans og Grete ud af buret og løber hjem, hånd i hånd.",
+ "say.wolf_cake": "Du rækker honningkagen frem. Ulven sluger den i én mundfuld – og én til, og én til – og falder i dyb søvn og snorker. Klædeskabsdøren knirker op, og ud træder den rigtige bedstemor. \"Tak, min ven! Hvor bliver mit barnebarn dog af?\""
+}

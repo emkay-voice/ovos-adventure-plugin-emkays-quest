@@ -1,0 +1,1557 @@
+{
+ "title": "Emkay's Quest",
+ "names": [
+  "emkay's quest",
+  "emkays quest",
+  "the quest",
+  "storyland",
+  "king mark"
+ ],
+ "about": "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Young Emkay must find the three treasures before the last page of the great storybook goes blank.",
+ "intro": [
+  "Once upon a time, in the kingdom of Storyland, there lived an old king called Mark the First. He had an oval face, two round eyes of little lights, and a mouth made of tiny pixels.",
+  "But now the king's lights are flickering, and the fairy tales are getting mixed up. Red Riding Hood has turned up at a mad tea party, and a troll has moved under the wrong bridge.",
+  "Worst of all, the Prince of the Cloud Kingdom wants to buy every story and lock it away where only he can hear it.",
+  "\"Emkay,\" says the king, his pixel eyes blinking. \"You are young and brave and can do a little of everything. Find the three treasures: the Storyteller's Mirror, the Tinderbox and the Golden Goose. Bring them to me – and keep our stories free.\""
+ ],
+ "win": [
+  "You step out onto the balcony with the Mirror, the Tinderbox and the Golden Goose. Below, the whole kingdom has gathered – princesses, dwarfs, giants, goats and one very muddy prince.",
+  "The Mirror shows everyone the truth, the Tinderbox calls the three great dogs, and the Goose cackles with joy. Far up in the sky, the Prince of the Cloud Kingdom slams his window shut.",
+  "King Mark the First's eyes glow brighter than they have in years. \"Our stories are open, free and our own again,\" he says, and he places a crown on your head. It isn't made of gold. It is open, so anyone can see how it works.",
+  "Clumsy Hans trips over the carpet and cheers the loudest of all. Long live Queen Emkay – and they all lived happily ever after. The end."
+ ],
+ "room.throne.name": "the throne room",
+ "room.throne.names": [
+  "throne room",
+  "the throne room",
+  "the king's hall"
+ ],
+ "room.throne.description": "The throne room of Storyland. Red banners hang from the walls, and on a tall throne sits old King Mark the First.",
+ "room.balcony.name": "the balcony",
+ "room.balcony.names": [
+  "balcony",
+  "the balcony"
+ ],
+ "room.balcony.description": "The balcony.",
+ "room.hall.name": "the great hall",
+ "room.hall.names": [
+  "great hall",
+  "the great hall",
+  "the castle hall",
+  "hall"
+ ],
+ "room.hall.description": "The castle's great hall, with a black and white floor and doors in every direction. Stairs wind up to a tower.",
+ "room.kitchen.name": "the kitchen",
+ "room.kitchen.names": [
+  "kitchen",
+  "the kitchen",
+  "the castle kitchen"
+ ],
+ "room.kitchen.description": "The castle kitchen. Pots bubble, and it smells of cinnamon and burnt sugar.",
+ "room.library.name": "the library",
+ "room.library.names": [
+  "library",
+  "the library"
+ ],
+ "room.library.description": "The castle library, full of books from the floor to the ceiling – every fairy tale ever told.",
+ "room.guestroom.name": "the guest room",
+ "room.guestroom.names": [
+  "guest room",
+  "the guest room",
+  "the bedroom"
+ ],
+ "room.guestroom.description": "A guest room for visiting princesses. The bed is so tall you would need a ladder to get into it.",
+ "room.spinroom.name": "the tower room",
+ "room.spinroom.names": [
+  "tower room",
+  "the tower room",
+  "the spinning room",
+  "the tower"
+ ],
+ "room.spinroom.description": "A round room at the top of the tower, with straw on the floor and a spinning wheel by the window.",
+ "room.courtyard.name": "the castle courtyard",
+ "room.courtyard.names": [
+  "courtyard",
+  "the courtyard",
+  "the castle courtyard"
+ ],
+ "room.courtyard.description": "The castle courtyard. Chickens peck between the cobbles, and an old well stands in the corner.",
+ "room.garden.name": "the castle garden",
+ "room.garden.names": [
+  "castle garden",
+  "the castle garden",
+  "the garden"
+ ],
+ "room.garden.description": "The castle garden, with roses, a sundial and a patch of freshly dug earth. An old mirror hangs on the garden wall.",
+ "room.village.name": "the village",
+ "room.village.names": [
+  "village",
+  "the village",
+  "the village square"
+ ],
+ "room.village.description": "The village square. Little crooked houses lean against each other, and roads lead off in every direction.",
+ "room.smithy.name": "the smithy",
+ "room.smithy.names": [
+  "smithy",
+  "the smithy",
+  "the forge",
+  "the blacksmith's"
+ ],
+ "room.smithy.description": "The blacksmith's smithy. Sparks fly from the forge, and tools hang on every wall.",
+ "room.well.name": "the bottom of the well",
+ "room.well.names": [
+  "bottom of the well",
+  "the bottom of the well"
+ ],
+ "room.well.description": "The bottom of the well – but it isn't wet. A soft light shines through a gap in the stones, and you can hear birds singing on the other side.",
+ "room.meadow.name": "Mother Holle's meadow",
+ "room.meadow.names": [
+  "mother holle's meadow",
+  "the meadow",
+  "meadow"
+ ],
+ "room.meadow.description": "A sunny meadow where flowers grow in every colour. An oven stands in the grass, and an apple tree is heavy with fruit.",
+ "room.holle.name": "Mother Holle's cottage",
+ "room.holle.names": [
+  "mother holle's cottage",
+  "the cottage",
+  "cottage",
+  "her house"
+ ],
+ "room.holle.description": "A snug little cottage with white curtains. Big fluffy featherbeds are airing at the window.",
+ "room.forest_edge.name": "the edge of the forest",
+ "room.forest_edge.names": [
+  "edge of the forest",
+  "the edge of the forest",
+  "the forest edge",
+  "the forest"
+ ],
+ "room.forest_edge.description": "The edge of the dark forest. The path disappears between huge black trees.",
+ "room.deep_forest.name": "the dark forest",
+ "room.deep_forest.names": [
+  "dark forest",
+  "the dark forest",
+  "deep forest",
+  "the deep forest",
+  "the woods"
+ ],
+ "room.deep_forest.description": "Deep in the dark forest. Paths wind off between the trees in every direction, and owls hoot in the branches.",
+ "room.grandma.name": "Grandmother's cottage",
+ "room.grandma.names": [
+  "grandmother's cottage",
+  "grandma's cottage",
+  "grandma's house",
+  "grandmother's house"
+ ],
+ "room.grandma.description": "Grandmother's little cottage, with a rocking chair and a bed in the corner. Something in the bed is snoring very loudly.",
+ "room.gingerbread.name": "the gingerbread house",
+ "room.gingerbread.names": [
+  "gingerbread house",
+  "the gingerbread house",
+  "the cake house",
+  "the witch's house"
+ ],
+ "room.gingerbread.description": "A house made of gingerbread, with a roof of cake and windows of clear sugar. It smells wonderful – and a little bit dangerous.",
+ "room.mine.name": "the dwarfs' mine",
+ "room.mine.names": [
+  "dwarfs' mine",
+  "the dwarfs' mine",
+  "the mine",
+  "mine"
+ ],
+ "room.mine.description": "A mine glittering with jewels. Seven little pickaxes lean against the wall.",
+ "room.thornhedge.name": "the thorn hedge",
+ "room.thornhedge.names": [
+  "thorn hedge",
+  "the thorn hedge",
+  "the rose hedge",
+  "the sleeping castle"
+ ],
+ "room.thornhedge.description": "A wall of thorns as high as a house. Behind it, the towers of a sleeping castle peek out.",
+ "room.clearing.name": "the clearing",
+ "room.clearing.names": [
+  "clearing",
+  "the clearing",
+  "the fire"
+ ],
+ "room.clearing.description": "A little clearing with a crackling fire.",
+ "room.rapunzel.name": "the foot of the tower",
+ "room.rapunzel.names": [
+  "foot of the tower",
+  "the foot of the tower",
+  "rapunzel's tower",
+  "the tall tower",
+  "the tower",
+  "tower"
+ ],
+ "room.rapunzel.description": "A tall stone tower without a door or stairs. High up there is a single window.",
+ "room.rapunzel_top.name": "Rapunzel's room",
+ "room.rapunzel_top.names": [
+  "rapunzel's room",
+  "the room at the top",
+  "the top of the tower"
+ ],
+ "room.rapunzel_top.description": "Rapunzel's room at the top of the tower. It's full of books and drawings – she has had a lot of time on her hands.",
+ "room.rabbit.name": "the rabbit hole",
+ "room.rabbit.names": [
+  "rabbit hole",
+  "the rabbit hole",
+  "the old oak"
+ ],
+ "room.rabbit.description": "An old oak with a big hole between its roots. Somebody has hung a little sign on it: \"Late! Late!\"",
+ "room.hall_of_doors.name": "the hall of doors",
+ "room.hall_of_doors.names": [
+  "hall of doors",
+  "the hall of doors",
+  "the long hall"
+ ],
+ "room.hall_of_doors.description": "A long hall full of doors, all locked. Behind a curtain there is one tiny door – far too small for you.",
+ "room.alice_garden.name": "Wonderland's garden",
+ "room.alice_garden.names": [
+  "wonderland's garden",
+  "wonderland",
+  "the lovely garden",
+  "the rose garden"
+ ],
+ "room.alice_garden.description": "The loveliest garden you have ever seen, with fountains and flower beds. Everything is a bit too big – or you are a bit too small.",
+ "room.tea_party.name": "the mad tea party",
+ "room.tea_party.names": [
+  "mad tea party",
+  "the mad tea party",
+  "the tea party",
+  "the tea table"
+ ],
+ "room.tea_party.description": "A long table set for tea under a tree. Teacups everywhere, and nobody has washed up for years.",
+ "room.croquet.name": "the croquet lawn",
+ "room.croquet.names": [
+  "croquet lawn",
+  "the croquet lawn",
+  "the queen's lawn",
+  "the croquet ground"
+ ],
+ "room.croquet.description": "The Queen of Hearts' croquet lawn. The balls are hedgehogs and the mallets are flamingos. A tall looking-glass stands at the edge of the lawn.",
+ "room.bridge.name": "the troll bridge",
+ "room.bridge.names": [
+  "troll bridge",
+  "the troll bridge",
+  "the bridge"
+ ],
+ "room.bridge.description": "A wooden bridge over a rushing river. Trip, trap, trip, trap go your feet on the planks.",
+ "room.hollow_tree.name": "the hollow tree",
+ "room.hollow_tree.names": [
+  "hollow tree",
+  "the hollow tree",
+  "the big tree"
+ ],
+ "room.hollow_tree.description": "An enormous hollow tree by the roadside. A hole in its side leads down into the dark.",
+ "room.chamber1.name": "the first chamber",
+ "room.chamber1.names": [
+  "first chamber",
+  "the first chamber",
+  "the copper room"
+ ],
+ "room.chamber1.description": "A chamber under the tree, lit by a hundred lamps. A chest full of copper coins stands in the middle.",
+ "room.chamber2.name": "the second chamber",
+ "room.chamber2.names": [
+  "second chamber",
+  "the second chamber",
+  "the silver room"
+ ],
+ "room.chamber2.description": "A second chamber, even bigger. A chest full of silver coins glitters in the lamplight.",
+ "room.chamber3.name": "the third chamber",
+ "room.chamber3.names": [
+  "third chamber",
+  "the third chamber",
+  "the gold room"
+ ],
+ "room.chamber3.description": "The third and biggest chamber. A chest full of gold stands here – and something small and old on the floor.",
+ "room.copper_castle.name": "the copper castle",
+ "room.copper_castle.names": [
+  "copper castle",
+  "the copper castle",
+  "the castle of copper"
+ ],
+ "room.copper_castle.description": "A castle of shining copper, with walls and towers all around it. Nobody is allowed in or out.",
+ "room.cloudtop.name": "the top of the beanstalk",
+ "room.cloudtop.names": [
+  "top of the beanstalk",
+  "the top of the beanstalk",
+  "the clouds",
+  "the cloud kingdom"
+ ],
+ "room.cloudtop.description": "The top of the beanstalk, high above the clouds. A white road leads across the clouds to an enormous castle.",
+ "room.giant_gate.name": "the castle gate",
+ "room.giant_gate.names": [
+  "castle gate",
+  "the castle gate",
+  "the giant's gate",
+  "the gate"
+ ],
+ "room.giant_gate.description": "The gate of the giant's castle. The door handle is high above your head.",
+ "room.giant_kitchen.name": "the giant's kitchen",
+ "room.giant_kitchen.names": [
+  "giant's kitchen",
+  "the giant's kitchen",
+  "the big kitchen"
+ ],
+ "room.giant_kitchen.description": "The giant's kitchen. The table is as big as a house, and a single spoon would make you a boat.",
+ "room.giant_hall.name": "the giant's hall",
+ "room.giant_hall.names": [
+  "giant's hall",
+  "the giant's hall",
+  "the great room"
+ ],
+ "room.giant_hall.description": "The giant's hall. Everything in here is gigantic, and a smell of old socks hangs in the air.",
+ "room.harbor.name": "the harbour",
+ "room.harbor.names": [
+  "harbour",
+  "the harbour",
+  "harbor",
+  "the harbor",
+  "the port"
+ ],
+ "room.harbor.description": "A busy harbour. Fishing boats bob on the water, and seagulls scream over the masts.",
+ "room.beach.name": "the beach",
+ "room.beach.names": [
+  "beach",
+  "the beach",
+  "the shore"
+ ],
+ "room.beach.description": "A beach of white sand. The waves roll in, and a big rock sticks up out of the water.",
+ "room.sea_cave.name": "the sea witch's cave",
+ "room.sea_cave.names": [
+  "sea witch's cave",
+  "the sea witch's cave",
+  "the cave under the sea",
+  "the underwater cave"
+ ],
+ "room.sea_cave.description": "A cave deep under the sea, full of seaweed and strange glowing fish.",
+ "room.city.name": "the Emperor's city",
+ "room.city.names": [
+  "emperor's city",
+  "the emperor's city",
+  "the city",
+  "the town"
+ ],
+ "room.city.description": "The Emperor's city, all flags and trumpets. A parade is going on.",
+ "room.desert.name": "the desert",
+ "room.desert.names": [
+  "desert",
+  "the desert",
+  "the sand"
+ ],
+ "room.desert.description": "Hot sand as far as the eye can see. A camel looks at you as if you were very strange.",
+ "room.aladdin_cave.name": "the cave of wonders",
+ "room.aladdin_cave.names": [
+  "cave of wonders",
+  "the cave of wonders",
+  "aladdin's cave",
+  "the treasure cave"
+ ],
+ "room.aladdin_cave.description": "A cave full of treasures – gold, jewels and carpets. On a rock in the middle lies an old oil lamp.",
+ "item.king.name": "King Mark the First",
+ "item.king.names": [
+  "king",
+  "the king",
+  "king mark",
+  "king mark the first",
+  "mark the first",
+  "mark 1"
+ ],
+ "item.king.description": "King Mark the First: an oval face, two round eyes made of twelve little lights each, and a mouth of tiny pixels. His eyes flicker now and then, like a lamp that is getting tired.",
+ "item.king.here": "King Mark the First sits on his throne.",
+ "item.storybook.name": "the great storybook",
+ "item.storybook.names": [
+  "great storybook",
+  "the great storybook",
+  "storybook",
+  "the book"
+ ],
+ "item.storybook.description": "The great storybook of Storyland. Many of its pages have gone pale, and some are already blank.",
+ "item.storybook.here": "The great storybook lies open on a stand.",
+ "item.cook.name": "the cook",
+ "item.cook.names": [
+  "cook",
+  "the cook"
+ ],
+ "item.cook.description": "The castle cook, round and rosy, with a wooden spoon behind her ear.",
+ "item.cook.here": "The cook bustles about between the pots.",
+ "item.bone.name": "the bone",
+ "item.bone.names": [
+  "bone",
+  "the bone",
+  "the soup bone"
+ ],
+ "item.bone.description": "A long, thin soup bone. It looks almost like a finger.",
+ "item.bone.here": "A big soup bone lies by the door.",
+ "item.cake.name": "the cake",
+ "item.cake.names": [
+  "cake",
+  "the cake",
+  "the honey cake"
+ ],
+ "item.cake.description": "A honey cake, still warm, with a little card on it: \"For Grandmother.\"",
+ "item.cake.here": "A honey cake cools on the table.",
+ "item.mattresses.name": "the mattresses",
+ "item.mattresses.names": [
+  "mattresses",
+  "the mattresses",
+  "the bed",
+  "the tall bed"
+ ],
+ "item.mattresses.description": "Twenty mattresses on top of each other, and twenty featherbeds on top of them. Something is making a little bump at the bottom.",
+ "item.pea.name": "the pea",
+ "item.pea.names": [
+  "pea",
+  "the pea",
+  "the little pea"
+ ],
+ "item.pea.description": "A single, small, very hard pea. No wonder the princess couldn't sleep.",
+ "item.pea.here": "A single green pea lies on the floor.",
+ "item.daughter.name": "the miller's daughter",
+ "item.daughter.names": [
+  "miller's daughter",
+  "the miller's daughter",
+  "the girl",
+  "the young woman"
+ ],
+ "item.daughter.description": "The miller's daughter. A little man spun all the straw in this room into gold for her – but now he wants her spinning wheel, her voice and everything else, unless she can guess his name.",
+ "item.daughter.here": "The miller's daughter sits by the window, crying.",
+ "item.wheel.name": "the spinning wheel",
+ "item.wheel.names": [
+  "spinning wheel",
+  "the spinning wheel",
+  "the wheel"
+ ],
+ "item.wheel.description": "An old spinning wheel. A few golden threads are still caught in it.",
+ "item.thread.name": "the golden thread",
+ "item.thread.names": [
+  "golden thread",
+  "the golden thread",
+  "the thread",
+  "the gold thread"
+ ],
+ "item.thread.description": "A reel of thread spun from pure gold.",
+ "item.thread.here": "A reel of golden thread lies on the floor.",
+ "item.hans.name": "Clumsy Hans",
+ "item.hans.names": [
+  "clumsy hans",
+  "hans",
+  "the prince",
+  "prince mark",
+  "mark the second",
+  "mark 2",
+  "the crown prince"
+ ],
+ "item.hans.description": "Clumsy Hans – properly, Crown Prince Mark the Second. He is square, with a screen lying on its side for a face, and he never quite worked the way he was supposed to. But he means well, and his pockets are full of the strangest things.",
+ "item.hans.here": "Clumsy Hans, the crown prince, is trying to untangle himself from his own cable.",
+ "item.goat.name": "the billy goat",
+ "item.goat.names": [
+  "billy goat",
+  "the billy goat",
+  "goat",
+  "the goat"
+ ],
+ "item.goat.description": "A big billy goat with curly horns and a very stubborn look.",
+ "item.goat.here": "Clumsy Hans' billy goat is munching a flower.",
+ "item.crow.name": "the crow",
+ "item.crow.names": [
+  "crow",
+  "the crow",
+  "the raven",
+  "raven"
+ ],
+ "item.crow.description": "A black crow that looks at you with one shiny eye and says \"Caw!\"",
+ "item.crow.here": "A crow sits on the edge of the well.",
+ "item.clog.name": "the old clog",
+ "item.clog.names": [
+  "old clog",
+  "the old clog",
+  "clog",
+  "the clog",
+  "the wooden shoe"
+ ],
+ "item.clog.description": "An old wooden clog without a strap. It would float like a little boat.",
+ "item.clog.here": "An old wooden clog lies on the cobbles.",
+ "item.well.name": "the well",
+ "item.well.names": [
+  "well",
+  "the well",
+  "the old well"
+ ],
+ "item.well.description": "An old stone well. It's so deep you can't see the bottom.",
+ "item.beanpatch.name": "the bean patch",
+ "item.beanpatch.names": [
+  "bean patch",
+  "the bean patch",
+  "the earth",
+  "the patch",
+  "the soil"
+ ],
+ "item.beanpatch.description": "A patch of soft, freshly dug earth, just waiting for something to be planted.",
+ "item.beanstalk.name": "the beanstalk",
+ "item.beanstalk.names": [
+  "beanstalk",
+  "the beanstalk",
+  "the stalk"
+ ],
+ "item.beanstalk.description": "A beanstalk as thick as a tree. Its leaves are as big as umbrellas, and it goes up and up and up.",
+ "item.beanstalk.here": "An enormous beanstalk grows up out of the bean patch and disappears into the clouds.",
+ "item.smith.name": "the blacksmith",
+ "item.smith.names": [
+  "blacksmith",
+  "the blacksmith",
+  "smith",
+  "the smith"
+ ],
+ "item.smith.description": "The blacksmith, with arms like tree trunks. \"Take what you need, little one,\" he rumbles. \"The king's errands come first.\"",
+ "item.smith.here": "The blacksmith hammers at a horseshoe.",
+ "item.rope.name": "the rope",
+ "item.rope.names": [
+  "rope",
+  "the rope",
+  "the long rope"
+ ],
+ "item.rope.description": "A long, strong rope.",
+ "item.rope.here": "A long rope hangs on a hook.",
+ "item.lantern.name": "the lantern",
+ "item.lantern.names": [
+  "lantern",
+  "the lantern",
+  "the light"
+ ],
+ "item.lantern.description": "A sturdy lantern with a steady flame.",
+ "item.lantern.here": "A lantern hangs by the door.",
+ "item.seller.name": "the bean seller",
+ "item.seller.names": [
+  "bean seller",
+  "the bean seller",
+  "the old man",
+  "the seller",
+  "the merchant"
+ ],
+ "item.seller.description": "An old man with a long beard and a basket on his knee. \"Magic beans,\" he whispers. \"Magic beans for something golden.\"",
+ "item.seller.here": "An old man with a basket sits by the fountain.",
+ "item.beans.name": "the magic beans",
+ "item.beans.names": [
+  "magic beans",
+  "the magic beans",
+  "beans",
+  "the beans"
+ ],
+ "item.beans.description": "Five speckled beans. They feel warm, as if something inside them is waiting to grow.",
+ "item.beans.here": "A handful of beans lies on the edge of the fountain.",
+ "item.matchgirl.name": "the little match girl",
+ "item.matchgirl.names": [
+  "little match girl",
+  "the little match girl",
+  "the match girl",
+  "the girl"
+ ],
+ "item.matchgirl.description": "A little girl in a thin dress, selling matches. Her hands are blue with cold.",
+ "item.matchgirl.here": "A little girl with a box of matches shivers in a doorway.",
+ "item.oven.name": "the oven",
+ "item.oven.names": [
+  "oven",
+  "the oven",
+  "the bread oven"
+ ],
+ "item.oven.description": "A bread oven in the middle of the meadow. From inside, small voices are calling: \"Take us out! We're done!\"",
+ "item.oven.here": "An oven stands in the grass.",
+ "item.bread.name": "the bread",
+ "item.bread.names": [
+  "bread",
+  "the bread",
+  "the loaf"
+ ],
+ "item.bread.description": "A warm, golden loaf of bread.",
+ "item.bread.here": "Fresh loaves lie on the grass.",
+ "item.appletree.name": "the apple tree",
+ "item.appletree.names": [
+  "apple tree",
+  "the apple tree",
+  "the tree"
+ ],
+ "item.appletree.description": "An apple tree so heavy with apples that its branches are bending. \"Shake me!\" it seems to say.",
+ "item.appletree.here": "An apple tree stands at the edge of the meadow.",
+ "item.holle.name": "Mother Holle",
+ "item.holle.names": [
+  "mother holle",
+  "holle",
+  "the old woman",
+  "the old lady"
+ ],
+ "item.holle.description": "Mother Holle, a kind old woman with big teeth and a bigger smile. \"Help me with the beds, dear,\" she says. \"When they are shaken, it snows down in the world.\"",
+ "item.holle.here": "Mother Holle smiles at you from her armchair.",
+ "item.featherbed.name": "the featherbeds",
+ "item.featherbed.names": [
+  "featherbeds",
+  "the featherbeds",
+  "featherbed",
+  "the featherbed",
+  "the beds",
+  "the duvets"
+ ],
+ "item.featherbed.description": "Big, fat featherbeds, full of feathers that want to fly.",
+ "item.gold.name": "the gold",
+ "item.gold.names": [
+  "gold",
+  "the gold",
+  "the gold coins",
+  "gold coins",
+  "the golden rain"
+ ],
+ "item.gold.description": "A handful of shining gold coins.",
+ "item.gold.here": "Gold coins lie glittering on the floor.",
+ "item.signpost.name": "the signpost",
+ "item.signpost.names": [
+  "signpost",
+  "the signpost",
+  "the sign"
+ ],
+ "item.signpost.description": "A crooked signpost. Every arm points into the forest, and they all say something different: Grandmother, The Gingerbread House, The Mine, The Tower, The Thorn Hedge, The Clearing.",
+ "item.wolf.name": "the wolf",
+ "item.wolf.names": [
+  "wolf",
+  "the wolf",
+  "grandmother",
+  "grandma",
+  "the big bad wolf"
+ ],
+ "item.wolf.description": "\"Grandmother\" – except that she has hairy paws, big yellow eyes and a long grey tail sticking out from under the duvet. From the wardrobe somebody knocks: the real grandmother!",
+ "item.wolf.here": "In the bed lies \"Grandmother\", with very big ears and a very big mouth.",
+ "item.witch.name": "the witch",
+ "item.witch.names": [
+  "witch",
+  "the witch",
+  "the old witch",
+  "the gingerbread witch"
+ ],
+ "item.witch.description": "The gingerbread witch. Her eyes are so bad she has to feel her way about – and she keeps poking at the cage to see if the children are fat yet.",
+ "item.witch.here": "An old witch with red eyes is stirring a big pot.",
+ "item.cage.name": "the cage",
+ "item.cage.names": [
+  "cage",
+  "the cage",
+  "hansel and gretel",
+  "the children",
+  "hansel",
+  "gretel"
+ ],
+ "item.cage.description": "Hansel and Gretel, locked in a cage. \"She wants to feel my finger to see if I'm fat enough,\" whispers Hansel.",
+ "item.cage.here": "Two children are locked in a cage.",
+ "item.dwarfs.name": "the seven dwarfs",
+ "item.dwarfs.names": [
+  "seven dwarfs",
+  "the seven dwarfs",
+  "dwarfs",
+  "the dwarfs",
+  "the dwarves"
+ ],
+ "item.dwarfs.description": "Seven little dwarfs with seven pointed hats. They have forgotten all about singing.",
+ "item.dwarfs.here": "Seven little dwarfs stand around a glass coffin, weeping.",
+ "item.coffin.name": "the glass coffin",
+ "item.coffin.names": [
+  "glass coffin",
+  "the glass coffin",
+  "coffin",
+  "snow white"
+ ],
+ "item.coffin.description": "A glass coffin. Inside lies Snow White, as if she were only sleeping – with a piece of apple still stuck in her throat.",
+ "item.hedge.name": "the thorn hedge",
+ "item.hedge.names": [
+  "thorns",
+  "the thorns",
+  "the hedge",
+  "hedge",
+  "the roses"
+ ],
+ "item.hedge.description": "A wall of thorns, full of buds that haven't bloomed for a hundred years.",
+ "item.rumpel.name": "the little man",
+ "item.rumpel.names": [
+  "little man",
+  "the little man",
+  "the dancing man",
+  "the man"
+ ],
+ "item.rumpel.description": "A little man with a long beard and a big hat, hopping about on one leg. He looks very pleased with himself.",
+ "item.rumpel.here": "A little man is dancing round and round the fire, singing at the top of his voice.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "the girl in the window",
+  "the window"
+ ],
+ "item.rapunzel.description": "Rapunzel. Her hair is so long it would reach all the way to the ground.",
+ "item.rapunzel.here": "A girl with golden hair looks out of the window, high above.",
+ "item.ball.name": "the golden ball",
+ "item.ball.names": [
+  "golden ball",
+  "the golden ball",
+  "ball",
+  "the ball"
+ ],
+ "item.ball.description": "A golden ball. A frog once fetched it up from a well for a princess – it has a little green fingerprint on it.",
+ "item.ball.here": "A golden ball lies on the windowsill.",
+ "item.whiterabbit.name": "the white rabbit",
+ "item.whiterabbit.names": [
+  "white rabbit",
+  "the white rabbit",
+  "the rabbit",
+  "rabbit"
+ ],
+ "item.whiterabbit.description": "A white rabbit in a waistcoat, looking at a big pocket watch.",
+ "item.whiterabbit.here": "A white rabbit in a waistcoat hops about nervously.",
+ "item.bottle.name": "the bottle",
+ "item.bottle.names": [
+  "bottle",
+  "the bottle",
+  "the little bottle"
+ ],
+ "item.bottle.description": "A little bottle with a label that says DRINK ME. It isn't marked poison.",
+ "item.bottle.here": "A little bottle stands on a glass table.",
+ "item.cards.name": "the playing-card gardeners",
+ "item.cards.names": [
+  "playing card gardeners",
+  "the playing card gardeners",
+  "the gardeners",
+  "the cards",
+  "gardeners"
+ ],
+ "item.cards.description": "Three playing-card gardeners, Two, Five and Seven. \"We planted white roses by mistake,\" says Two, shaking. \"The Queen wanted red. If she finds out – off with our heads!\"",
+ "item.cards.here": "Three playing cards are busy among the rose bushes.",
+ "item.roses.name": "the rose bushes",
+ "item.roses.names": [
+  "rose bushes",
+  "the rose bushes",
+  "the roses",
+  "roses",
+  "the white roses"
+ ],
+ "item.roses.description": "Bushes full of white roses. Some of them are half painted red.",
+ "item.hatter.name": "the Mad Hatter",
+ "item.hatter.names": [
+  "mad hatter",
+  "the mad hatter",
+  "the hatter",
+  "hatter"
+ ],
+ "item.hatter.description": "The Mad Hatter, in an enormous hat. \"Why is a raven like a writing desk?\" he asks you. Nobody has ever guessed it.",
+ "item.hatter.here": "The Mad Hatter sits at the end of the table.",
+ "item.redcap.name": "Little Red Riding Hood",
+ "item.redcap.names": [
+  "little red riding hood",
+  "red riding hood",
+  "the girl in red",
+  "riding hood"
+ ],
+ "item.redcap.description": "Little Red Riding Hood, with her basket. She's in completely the wrong story.",
+ "item.redcap.here": "Little Red Riding Hood sits between the teacups, looking lost.",
+ "item.paint.name": "the red paint",
+ "item.paint.names": [
+  "red paint",
+  "the red paint",
+  "paint",
+  "the paint",
+  "the paint pot"
+ ],
+ "item.paint.description": "A pot of bright red paint, the kind the Hatter uses for his hats.",
+ "item.paint.here": "A pot of red paint stands on the table.",
+ "item.queen.name": "the Queen of Hearts",
+ "item.queen.names": [
+  "queen of hearts",
+  "the queen of hearts",
+  "the queen",
+  "queen"
+ ],
+ "item.queen.description": "The Queen of Hearts. \"Off with their heads!\" she shouts at everyone, all the time.",
+ "item.queen.here": "The Queen of Hearts stands in the middle of the lawn, purple with rage.",
+ "item.mirror.name": "the Storyteller's Mirror",
+ "item.mirror.names": [
+  "storyteller's mirror",
+  "the storyteller's mirror",
+  "mirror",
+  "the mirror",
+  "the looking glass mirror"
+ ],
+ "item.mirror.description": "The Storyteller's Mirror. Look into it, and you see things as they really are. Nothing can hide in it – it is open, all the way through.",
+ "item.mirror.here": "The Storyteller's Mirror lies on the grass, gleaming.",
+ "item.troll.name": "the troll",
+ "item.troll.names": [
+  "troll",
+  "the troll"
+ ],
+ "item.troll.description": "A huge troll with eyes like saucers and a nose like a poker. \"Who's that trip-trapping over my bridge?\" it roars. \"I'm coming to gobble you up!\"",
+ "item.troll.here": "A huge troll sits under the bridge.",
+ "item.tinderwitch.name": "the old witch",
+ "item.tinderwitch.names": [
+  "old witch",
+  "the old witch",
+  "witch",
+  "the witch"
+ ],
+ "item.tinderwitch.description": "An old witch with a lower lip that hangs down to her chest. \"Climb down into the tree,\" she croaks, \"and fetch me the old tinderbox my grandmother forgot down there. You can keep all the money you like.\"",
+ "item.tinderwitch.here": "An old witch with a lip hanging down to her chest waits by the tree.",
+ "item.apron.name": "the blue apron",
+ "item.apron.names": [
+  "blue apron",
+  "the blue apron",
+  "apron",
+  "the apron",
+  "the checked apron"
+ ],
+ "item.apron.description": "The witch's blue checked apron. \"Spread it out and set the dogs on it,\" she said, \"and they won't hurt you.\"",
+ "item.apron.here": "A blue checked apron lies on the roots.",
+ "item.dog1.name": "the dog with eyes as big as teacups",
+ "item.dog1.names": [
+  "dog",
+  "the dog",
+  "the dog with eyes as big as teacups",
+  "the first dog"
+ ],
+ "item.dog1.description": "A dog with eyes as big as teacups, staring at you.",
+ "item.dog1.here": "On the chest sits a dog with eyes as big as teacups.",
+ "item.dog2.name": "the dog with eyes as big as millwheels",
+ "item.dog2.names": [
+  "dog",
+  "the dog",
+  "the dog with eyes as big as millwheels",
+  "the second dog"
+ ],
+ "item.dog2.description": "A dog with eyes as big as millwheels, turning round and round.",
+ "item.dog2.here": "On the chest sits a dog with eyes as big as millwheels.",
+ "item.dog3.name": "the dog with eyes as big as round towers",
+ "item.dog3.names": [
+  "dog",
+  "the dog",
+  "the dog with eyes as big as round towers",
+  "the third dog"
+ ],
+ "item.dog3.description": "A dog with eyes as big as the Round Tower in Copenhagen. They roll round in its head like wheels.",
+ "item.dog3.here": "On the chest sits a dog with eyes as big as round towers.",
+ "item.tinderbox.name": "the Tinderbox",
+ "item.tinderbox.names": [
+  "tinderbox",
+  "the tinderbox",
+  "the old tinderbox"
+ ],
+ "item.tinderbox.description": "The Tinderbox. Strike it once, and the dogs come running. Nobody can keep a story locked up while it is around – it is free.",
+ "item.tinderbox.here": "An old tinderbox lies on the floor.",
+ "item.princess.name": "the princess",
+ "item.princess.names": [
+  "princess",
+  "the princess"
+ ],
+ "item.princess.description": "The princess of the copper castle. The king keeps her locked in, because a fortune-teller said she would marry a common soldier.",
+ "item.princess.here": "A princess looks sadly out of a copper window.",
+ "item.cloudsign.name": "the sign",
+ "item.cloudsign.names": [
+  "sign",
+  "the sign",
+  "the notice"
+ ],
+ "item.cloudsign.description": "A big golden sign: THE CLOUD KINGDOM. ALL STORIES ARE THE PROPERTY OF THE PRINCE. TRESPASSERS WILL BE CHARGED A MONTHLY FEE.",
+ "item.cloudsign.here": "A big sign stands by the road.",
+ "item.wife.name": "the giant's wife",
+ "item.wife.names": [
+  "giant's wife",
+  "the giant's wife",
+  "the wife",
+  "the giantess",
+  "the woman"
+ ],
+ "item.wife.description": "The giant's wife, as tall as a church tower but with a kind face. She sighs as she sweeps.",
+ "item.wife.here": "The giant's wife is sweeping the steps.",
+ "item.hen.name": "the hen",
+ "item.hen.names": [
+  "hen",
+  "the hen",
+  "the hen that lays golden eggs"
+ ],
+ "item.hen.description": "A hen that lays golden eggs. She looks bored.",
+ "item.hen.here": "A hen sits in a basket on the table.",
+ "item.giant.name": "the giant",
+ "item.giant.names": [
+  "giant",
+  "the giant"
+ ],
+ "item.giant.description": "The giant, as big as a hill. He sniffs and sniffs. \"Fee-fi-fo-fum, I smell the bolts of a robot son!\"",
+ "item.giant.here": "The giant sits at the table, sniffing the air.",
+ "item.goose.name": "the Golden Goose",
+ "item.goose.names": [
+  "golden goose",
+  "the golden goose",
+  "goose",
+  "the goose"
+ ],
+ "item.goose.description": "The Golden Goose. Her feathers shine like the sun, and everyone who touches her is stuck to her – it is how she keeps what is hers. She's private.",
+ "item.goose.here": "In a golden cage by the giant's elbow sits a golden goose.",
+ "item.duckling.name": "the ugly duckling",
+ "item.duckling.names": [
+  "ugly duckling",
+  "the ugly duckling",
+  "duckling",
+  "the duckling",
+  "the bird"
+ ],
+ "item.duckling.description": "A big, grey, ugly duckling. The other ducks won't play with it.",
+ "item.duckling.here": "A big grey bird sits all alone by the water.",
+ "item.thumbelina.name": "Thumbelina",
+ "item.thumbelina.names": [
+  "thumbelina",
+  "the tiny girl",
+  "the little girl"
+ ],
+ "item.thumbelina.description": "Thumbelina, no bigger than a thumb. She wants to sail away, but a lily pad is no boat.",
+ "item.thumbelina.here": "A girl no bigger than your thumb sits on a lily pad.",
+ "item.mermaid.name": "the little mermaid",
+ "item.mermaid.names": [
+  "little mermaid",
+  "the little mermaid",
+  "mermaid",
+  "the mermaid"
+ ],
+ "item.mermaid.description": "The little mermaid. She opens her mouth to say something, but no sound comes out. The sea witch has taken her voice.",
+ "item.mermaid.here": "A little mermaid sits on the rock, looking at the waves.",
+ "item.pearl.name": "the pearl",
+ "item.pearl.names": [
+  "pearl",
+  "the pearl",
+  "the white pearl"
+ ],
+ "item.pearl.description": "A big white pearl. Hold it, and you can breathe under water.",
+ "item.pearl.here": "A pearl lies glistening on the sand.",
+ "item.harp.name": "the sea harp",
+ "item.harp.names": [
+  "sea harp",
+  "the sea harp",
+  "harp",
+  "the harp",
+  "the golden harp"
+ ],
+ "item.harp.description": "A golden harp from the bottom of the sea. Its music is so lovely that anyone who hears it falls asleep.",
+ "item.harp.here": "A golden harp lies on the rock.",
+ "item.seawitch.name": "the sea witch",
+ "item.seawitch.names": [
+  "sea witch",
+  "the sea witch",
+  "witch",
+  "the witch"
+ ],
+ "item.seawitch.description": "The sea witch, vain as a peacock. Around her neck hangs a shell with a little voice singing inside it. \"I'll give anything for clothes finer than anyone's,\" she sighs.",
+ "item.seawitch.here": "The sea witch lounges among her eels.",
+ "item.shell.name": "the singing shell",
+ "item.shell.names": [
+  "singing shell",
+  "the singing shell",
+  "shell",
+  "the shell"
+ ],
+ "item.shell.description": "A shell with the little mermaid's voice inside it.",
+ "item.shell.here": "A shell lies on the seabed, singing softly.",
+ "item.emperor.name": "the Emperor",
+ "item.emperor.names": [
+  "emperor",
+  "the emperor"
+ ],
+ "item.emperor.description": "The Emperor, wearing his finest new clothes. At least, that's what everyone says.",
+ "item.emperor.here": "The Emperor marches past at the head of the parade.",
+ "item.tailors.name": "the two tailors",
+ "item.tailors.names": [
+  "two tailors",
+  "the two tailors",
+  "the tailors",
+  "tailors",
+  "the weavers"
+ ],
+ "item.tailors.description": "Two sly tailors weaving at a loom with nothing on it. \"The finest cloth in the world,\" they say. \"Only the clever can see it.\"",
+ "item.tailors.here": "Two tailors sit at an empty loom, weaving busily.",
+ "item.cloth.name": "the invisible cloth",
+ "item.cloth.names": [
+  "invisible cloth",
+  "the invisible cloth",
+  "the cloth",
+  "cloth",
+  "the roll"
+ ],
+ "item.cloth.description": "A roll of the finest invisible cloth. It looks exactly like nothing at all.",
+ "item.cloth.here": "An empty roll – of invisible cloth – lies on the bench.",
+ "item.lamp.name": "the oil lamp",
+ "item.lamp.names": [
+  "oil lamp",
+  "the oil lamp",
+  "old lamp",
+  "the old lamp",
+  "the magic lamp",
+  "lamp",
+  "the lamp"
+ ],
+ "item.lamp.description": "A dusty old oil lamp. It could do with a rub.",
+ "exit.throne.hall.names": [
+  "out",
+  "the great hall"
+ ],
+ "exit.throne.hall.here": "Big doors lead out to the great hall.",
+ "exit.throne.balcony.names": [
+  "the balcony doors",
+  "outside"
+ ],
+ "exit.throne.balcony.here": "Tall doors lead out onto the balcony.",
+ "exit.hall.throne.names": [
+  "the throne room doors"
+ ],
+ "exit.hall.throne.here": "Golden doors lead to the throne room.",
+ "exit.hall.kitchen.names": [
+  "the kitchen door"
+ ],
+ "exit.hall.kitchen.here": "A door with a smell of baking leads to the kitchen.",
+ "exit.hall.library.names": [
+  "the library door"
+ ],
+ "exit.hall.library.here": "An oak door leads to the library.",
+ "exit.hall.guestroom.names": [
+  "the guest room door"
+ ],
+ "exit.hall.guestroom.here": "A pink door leads to the guest room.",
+ "exit.hall.spinroom.names": [
+  "up",
+  "the stairs",
+  "upstairs"
+ ],
+ "exit.hall.spinroom.here": "A winding staircase leads up the tower.",
+ "exit.hall.courtyard.names": [
+  "out",
+  "the courtyard door"
+ ],
+ "exit.hall.courtyard.here": "The castle door leads out to the courtyard.",
+ "exit.kitchen.hall.names": [
+  "back",
+  "out"
+ ],
+ "exit.kitchen.hall.here": "The door leads back to the great hall.",
+ "exit.library.hall.names": [
+  "back",
+  "out"
+ ],
+ "exit.library.hall.here": "The door leads back to the great hall.",
+ "exit.guestroom.hall.names": [
+  "back",
+  "out"
+ ],
+ "exit.guestroom.hall.here": "The door leads back to the great hall.",
+ "exit.spinroom.hall.names": [
+  "down",
+  "back",
+  "the stairs"
+ ],
+ "exit.spinroom.hall.here": "The stairs lead back down to the great hall.",
+ "exit.courtyard.hall.names": [
+  "in",
+  "the castle",
+  "the castle door"
+ ],
+ "exit.courtyard.hall.here": "The castle door leads into the great hall.",
+ "exit.courtyard.garden.names": [
+  "the garden gate"
+ ],
+ "exit.courtyard.garden.here": "A little gate leads to the castle garden.",
+ "exit.courtyard.village.names": [
+  "the castle gate",
+  "the drawbridge"
+ ],
+ "exit.courtyard.village.here": "The drawbridge leads down to the village.",
+ "exit.courtyard.well.names": [
+  "down",
+  "down the rope",
+  "climb down"
+ ],
+ "exit.courtyard.well.here": "The rope hangs down into the well.",
+ "exit.garden.courtyard.names": [
+  "back",
+  "the gate"
+ ],
+ "exit.garden.courtyard.here": "The gate leads back to the courtyard.",
+ "exit.garden.cloudtop.names": [
+  "up",
+  "climb up",
+  "up the beanstalk"
+ ],
+ "exit.garden.cloudtop.here": "You could climb up the beanstalk.",
+ "exit.village.courtyard.names": [
+  "the castle",
+  "the drawbridge"
+ ],
+ "exit.village.courtyard.here": "The road leads up to the castle.",
+ "exit.village.smithy.names": [
+  "the smithy door"
+ ],
+ "exit.village.smithy.here": "Sparks fly out of the smithy's open door.",
+ "exit.village.forest_edge.names": [
+  "the forest road",
+  "the forest path"
+ ],
+ "exit.village.forest_edge.here": "A path leads towards the dark forest.",
+ "exit.village.bridge.names": [
+  "the river road",
+  "the bridge road"
+ ],
+ "exit.village.bridge.here": "A road leads down to the river and the bridge.",
+ "exit.village.harbor.names": [
+  "the sea road",
+  "the harbour road",
+  "the harbor road"
+ ],
+ "exit.village.harbor.here": "A road leads down to the sea and the harbour.",
+ "exit.smithy.village.names": [
+  "back",
+  "out"
+ ],
+ "exit.smithy.village.here": "The door leads back to the village.",
+ "exit.well.courtyard.names": [
+  "up",
+  "climb up"
+ ],
+ "exit.well.courtyard.here": "The rope hangs down from above.",
+ "exit.well.meadow.names": [
+  "the gap",
+  "through the gap",
+  "the light"
+ ],
+ "exit.well.meadow.here": "Light shines through a gap in the stones.",
+ "exit.meadow.well.names": [
+  "back",
+  "the gap"
+ ],
+ "exit.meadow.well.here": "The gap in the stones leads back into the well.",
+ "exit.meadow.holle.names": [
+  "the cottage door",
+  "the little house"
+ ],
+ "exit.meadow.holle.here": "A little cottage stands at the end of the meadow.",
+ "exit.holle.meadow.names": [
+  "back",
+  "out"
+ ],
+ "exit.holle.meadow.here": "The door leads back to the meadow.",
+ "exit.forest_edge.village.names": [
+  "back",
+  "the village road"
+ ],
+ "exit.forest_edge.village.here": "The path leads back to the village.",
+ "exit.forest_edge.deep_forest.names": [
+  "in",
+  "into the forest",
+  "the path"
+ ],
+ "exit.forest_edge.deep_forest.here": "The path leads into the dark forest.",
+ "exit.deep_forest.forest_edge.names": [
+  "back",
+  "out",
+  "out of the forest"
+ ],
+ "exit.deep_forest.forest_edge.here": "One path leads back out of the forest.",
+ "exit.deep_forest.grandma.names": [
+  "the grandmother path"
+ ],
+ "exit.deep_forest.grandma.here": "One path leads to Grandmother's cottage.",
+ "exit.deep_forest.gingerbread.names": [
+  "the sweet path"
+ ],
+ "exit.deep_forest.gingerbread.here": "A path that smells of gingerbread winds off between the trees.",
+ "exit.deep_forest.mine.names": [
+  "the stony path"
+ ],
+ "exit.deep_forest.mine.here": "A stony path leads to a mine.",
+ "exit.deep_forest.thornhedge.names": [
+  "the rose path"
+ ],
+ "exit.deep_forest.thornhedge.here": "A path overgrown with roses leads to a thorn hedge.",
+ "exit.deep_forest.rapunzel.names": [
+  "the tower path"
+ ],
+ "exit.deep_forest.rapunzel.here": "A path leads to a tall tower.",
+ "exit.deep_forest.clearing.names": [
+  "the firelight",
+  "the smoke"
+ ],
+ "exit.deep_forest.clearing.here": "Firelight flickers between the trees.",
+ "exit.deep_forest.rabbit.names": [
+  "the rabbit path",
+  "the old oak path"
+ ],
+ "exit.deep_forest.rabbit.here": "A narrow path leads to an old oak.",
+ "exit.grandma.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.grandma.deep_forest.here": "The door leads back into the forest.",
+ "exit.gingerbread.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.gingerbread.deep_forest.here": "The path leads back into the forest.",
+ "exit.mine.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.mine.deep_forest.here": "The path leads back into the forest.",
+ "exit.thornhedge.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.thornhedge.deep_forest.here": "The path leads back into the forest.",
+ "exit.clearing.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.clearing.deep_forest.here": "The path leads back into the forest.",
+ "exit.rapunzel.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.rapunzel.deep_forest.here": "The path leads back into the forest.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "up",
+  "climb up",
+  "up the hair"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzel's golden hair hangs down like a rope.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "down",
+  "climb down",
+  "back"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzel's hair hangs down from the window.",
+ "exit.rabbit.deep_forest.names": [
+  "back",
+  "out"
+ ],
+ "exit.rabbit.deep_forest.here": "The path leads back into the forest.",
+ "exit.rabbit.hall_of_doors.names": [
+  "down",
+  "down the hole",
+  "into the hole",
+  "the hole"
+ ],
+ "exit.rabbit.hall_of_doors.here": "The rabbit hole goes down, down, down.",
+ "exit.hall_of_doors.rabbit.names": [
+  "up",
+  "back"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Far above you can see a little circle of daylight.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "the tiny door",
+  "the little door",
+  "through the door"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "A tiny door behind the curtain.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "back",
+  "the tiny door"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "The tiny door leads back to the hall of doors.",
+ "exit.alice_garden.tea_party.names": [
+  "the tea path"
+ ],
+ "exit.alice_garden.tea_party.here": "A path leads to a long table set for tea.",
+ "exit.alice_garden.croquet.names": [
+  "the hedge arch",
+  "the heart arch"
+ ],
+ "exit.alice_garden.croquet.here": "An arch in the hedge leads to the croquet lawn.",
+ "exit.tea_party.alice_garden.names": [
+  "back",
+  "out"
+ ],
+ "exit.tea_party.alice_garden.here": "The path leads back to the garden.",
+ "exit.croquet.alice_garden.names": [
+  "back",
+  "the arch"
+ ],
+ "exit.croquet.alice_garden.here": "The arch leads back to the garden.",
+ "exit.croquet.garden.names": [
+  "through the looking glass",
+  "the looking glass",
+  "the looking-glass",
+  "home"
+ ],
+ "exit.croquet.garden.here": "The looking-glass shows the castle garden at home.",
+ "exit.bridge.village.names": [
+  "back",
+  "the village road"
+ ],
+ "exit.bridge.village.here": "The road leads back to the village.",
+ "exit.bridge.hollow_tree.names": [
+  "across",
+  "over the bridge",
+  "the other side"
+ ],
+ "exit.bridge.hollow_tree.here": "The bridge leads across the river.",
+ "exit.hollow_tree.bridge.names": [
+  "back",
+  "the bridge"
+ ],
+ "exit.hollow_tree.bridge.here": "The road leads back to the bridge.",
+ "exit.hollow_tree.chamber1.names": [
+  "down",
+  "into the tree",
+  "the hole"
+ ],
+ "exit.hollow_tree.chamber1.here": "The hole in the tree leads down into the dark.",
+ "exit.hollow_tree.copper_castle.names": [
+  "the copper road",
+  "the road"
+ ],
+ "exit.hollow_tree.copper_castle.here": "A road leads to a shining copper castle.",
+ "exit.chamber1.hollow_tree.names": [
+  "up",
+  "back"
+ ],
+ "exit.chamber1.hollow_tree.here": "The way back up to the tree.",
+ "exit.chamber1.chamber2.names": [
+  "onward",
+  "the next door",
+  "next"
+ ],
+ "exit.chamber1.chamber2.here": "A door leads on to the next chamber.",
+ "exit.chamber2.chamber1.names": [
+  "back"
+ ],
+ "exit.chamber2.chamber1.here": "The door back to the first chamber.",
+ "exit.chamber2.chamber3.names": [
+  "onward",
+  "the next door",
+  "next"
+ ],
+ "exit.chamber2.chamber3.here": "A door leads on to the next chamber.",
+ "exit.chamber3.chamber2.names": [
+  "back"
+ ],
+ "exit.chamber3.chamber2.here": "The door back to the second chamber.",
+ "exit.copper_castle.hollow_tree.names": [
+  "back",
+  "away"
+ ],
+ "exit.copper_castle.hollow_tree.here": "The road leads back to the hollow tree.",
+ "exit.cloudtop.garden.names": [
+  "down",
+  "climb down",
+  "down the beanstalk"
+ ],
+ "exit.cloudtop.garden.here": "The beanstalk leads back down to the castle garden.",
+ "exit.cloudtop.giant_gate.names": [
+  "the cloud road",
+  "the white road"
+ ],
+ "exit.cloudtop.giant_gate.here": "The white road leads to the giant's castle.",
+ "exit.giant_gate.cloudtop.names": [
+  "back",
+  "the road"
+ ],
+ "exit.giant_gate.cloudtop.here": "The road leads back to the beanstalk.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "in",
+  "inside",
+  "through the gate"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "The enormous gate leads inside.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "out",
+  "back"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "The way out to the gate.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "the hall door",
+  "the big door"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "A huge door leads to the giant's hall.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "back",
+  "out"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "The door leads back to the kitchen.",
+ "exit.harbor.village.names": [
+  "back",
+  "the village road"
+ ],
+ "exit.harbor.village.here": "The road leads back up to the village.",
+ "exit.harbor.beach.names": [
+  "the sand",
+  "the shore path"
+ ],
+ "exit.harbor.beach.here": "A path leads along the shore to the beach.",
+ "exit.harbor.city.names": [
+  "the city gate",
+  "the city road"
+ ],
+ "exit.harbor.city.here": "The road leads to the Emperor's city.",
+ "exit.beach.harbor.names": [
+  "back"
+ ],
+ "exit.beach.harbor.here": "The shore path leads back to the harbour.",
+ "exit.beach.sea_cave.names": [
+  "into the sea",
+  "into the water",
+  "the sea",
+  "under the water"
+ ],
+ "exit.beach.sea_cave.here": "The waves roll in. Somewhere deep below lies the sea witch's cave.",
+ "exit.sea_cave.beach.names": [
+  "up",
+  "back"
+ ],
+ "exit.sea_cave.beach.here": "Far above, the light glitters on the waves.",
+ "exit.city.harbor.names": [
+  "back",
+  "the harbour road"
+ ],
+ "exit.city.harbor.here": "The road leads back to the harbour.",
+ "exit.city.desert.names": [
+  "the desert gate",
+  "the desert road"
+ ],
+ "exit.city.desert.here": "A gate in the city wall opens onto the desert.",
+ "exit.desert.city.names": [
+  "back",
+  "the city"
+ ],
+ "exit.desert.city.here": "The city walls shimmer behind you.",
+ "exit.desert.aladdin_cave.names": [
+  "in",
+  "the cave",
+  "the dune"
+ ],
+ "exit.desert.aladdin_cave.here": "A cave opens in the side of a dune.",
+ "exit.aladdin_cave.desert.names": [
+  "out",
+  "back"
+ ],
+ "exit.aladdin_cave.desert.here": "The way out to the desert.",
+ "say.apples_fall": "You shake the apple tree, and the apples come tumbling down like rain. \"Thank you!\" sigh the branches.",
+ "say.balcony_locked": "\"Not yet,\" says the king. \"Bring me all three treasures first: the Mirror, the Tinderbox and the Golden Goose.\"",
+ "say.ball_taken": "You pick up the golden ball. \"Keep it,\" says Rapunzel. \"Somebody left it here. Something about a frog.\"",
+ "say.beans_grow": "You push the beans into the soft earth. The ground rumbles – and with a creak and a crack, an enormous beanstalk shoots up into the sky, higher and higher, until it vanishes in the clouds!",
+ "say.beds_shaken": "You shake the featherbeds out of the window, so hard that the feathers fly – and down in the world it begins to snow. \"What a good helper you are,\" says Mother Holle, and as you step back through the door, a shower of gold falls around you.",
+ "say.book_read": "You turn the pages. \"Once upon a time ...\" – then the words fade into nothing. Across one blank page someone has scribbled: \"Property of the Cloud Kingdom.\" The stories must be saved!",
+ "say.cant_breathe": "You can't go into the sea. You need something to breathe with.",
+ "say.cat_1": "\"We're all mad here,\" says the grin in the air. \"I'm mad. You're mad.\" \"How do you know I'm mad?\" \"You must be, or you wouldn't have come.\"",
+ "say.cat_2": "The grin floats beside you. \"If you don't know where you're going, any road will take you there.\"",
+ "say.cat_3": "\"Curiouser and curiouser,\" says the Cheshire Cat's grin.",
+ "say.cat_4": "The Cheshire Cat appears tail first. \"The Queen will have your head,\" it says cheerfully. \"She has everybody's.\"",
+ "say.cat_queen": "A grin appears in the air, and then the rest of a cat. \"You'll want the Queen's mirror,\" says the Cheshire Cat. \"But mind the roses. She hates white roses.\" Then the cat fades, leaving only the grin.",
+ "say.cook_cake": "\"Oh, Emkay!\" says the cook. \"Will you take this honey cake to Grandmother in the forest? Red Riding Hood never came for it.\" She sets a honey cake on the table.",
+ "say.daughter_name": "You whisper the name you heard in the forest. The miller's daughter jumps up: \"Is your name ... Rumpelstiltskin?\" With a howl, a little man appears, stamps his foot so hard it goes through the floor, and is gone. Where he stood lies a reel of golden thread.",
+ "say.daughter_sad": "\"He spins straw into gold for me,\" sobs the miller's daughter, \"but now he wants everything. If only I knew his name!\"",
+ "say.dog1_blocks": "The dog with eyes as big as teacups growls. It won't let you pass.",
+ "say.dog1_calm": "You spread out the apron. The dog with eyes as big as teacups hops onto it, curls up and wags its tail.",
+ "say.dog2_blocks": "The dog with eyes as big as millwheels growls. It won't let you pass.",
+ "say.dog2_calm": "You spread out the apron. The dog with eyes as big as millwheels lies down on it and sighs happily.",
+ "say.dog3_calm": "You spread out the apron. The dog with eyes as big as round towers looks at you for a long time – then it lies down on the apron and puts its head on its paws.",
+ "say.door_tiny": "The door is much too small for you. You couldn't even get your arm through.",
+ "say.drink_me": "You drink from the little bottle. It tastes of cherry tart, custard and toast – and you shrink, and shrink, until you are no bigger than the tiny door.",
+ "say.duckling_swan": "You look at the ugly duckling's reflection in the water. \"Look,\" you say. The duckling looks – and sees a beautiful white swan. It stretches its long neck and flies off to join the others.",
+ "say.emperor_truth": "Everybody cheers the Emperor's new clothes. You look carefully – and, being an honest robot, you say what you see: \"But he hasn't got anything on!\" Silence. Then a little boy laughs, and then everybody laughs. The Emperor blushes, but holds his head high and marches on.",
+ "say.forest_dark": "The dark forest is pitch black. You won't go in there without a light.",
+ "say.gate_shut": "The gate is far too big to open. You knock, but nobody answers.",
+ "say.genie": "You rub the lamp. Smoke pours out, and a huge blue genie bursts from the spout. \"Three wishes, master!\" \"I wish you were free,\" you say. The genie stares at you – then laughs, and laughs, and flies away over the dunes, shouting: \"Free! Nobody ever wishes that!\"",
+ "say.giant_sleeps": "You pluck the sea harp. Its music fills the hall like waves on the shore. The giant yawns ... and yawns ... and his head drops onto the table with a bang. He snores like thunder.",
+ "say.girl_bread": "You give the little match girl the warm bread. She hugs it, and for the first time she smiles. \"I don't need to light any more matches tonight,\" she says. In the old story she froze – but not in this one.",
+ "say.glass_dull": "You only see yourself in the looking-glass. It needs something to make it work.",
+ "say.glass_home": "You step out of the old mirror on the garden wall, back home in the castle garden. The Storyteller's Mirror is safe with you.",
+ "say.goat_troll": "You let go of the billy goat. It lowers its curly horns and charges across the bridge. Trip, trap, trip, trap – BUMP! The troll flies through the air and lands far away in the river. The goat munches the grass on the other side and refuses to come back.",
+ "say.goose_stuck": "\"FEE-FI-FO-FUM!\" roars the giant and slams his fist on the table. You jump back. The goose stays where it is.",
+ "say.goose_taken": "You open the golden cage and lift out the Golden Goose. She settles happily in your arms. From the corner comes a furious voice: \"That's MY goose! I bought it! I have a receipt!\" – but the giant only snores.",
+ "say.hair_down": "\"Rapunzel, Rapunzel, let down your hair!\" you call. And down comes a long golden plait, all the way to the ground.",
+ "say.hans_1": "Clumsy Hans trips over his own cable. \"I'm fine! I'm fine!\"",
+ "say.hans_2": "\"Father says I'll be king one day,\" says Clumsy Hans. \"But I can't even turn my screen the right way up.\"",
+ "say.hans_3": "\"Everybody calls me Clumsy Hans,\" he says. \"But in the old story Clumsy Hans won in the end. Didn't he?\"",
+ "say.hans_4": "Clumsy Hans' screen shows a spinning wheel for a while. \"Sorry. Thinking.\"",
+ "say.hans_5": "\"You can do everything, Emkay,\" says Clumsy Hans. \"I can only do odd things. But odd things are useful sometimes!\"",
+ "say.hans_clog": "\"And here's an old clog!\" says Clumsy Hans proudly. \"It hasn't got a strap, but it floats beautifully. I tested it in the moat. And then I fell in.\"",
+ "say.hans_crow": "Clumsy Hans rummages in his pockets. \"I found a crow too! Everybody says it's useless. It only knows one word.\" A crow flaps onto the edge of the well. \"Caw!\"",
+ "say.hans_goat": "\"Oh! Emkay!\" Clumsy Hans' screen lights up. He stumbles forward and nearly falls into the well. \"Are you going out on an adventure? Take my billy goat! Nobody else wants him. He butts everything.\"",
+ "say.hans_more": "\"I've got some mud too,\" says Clumsy Hans, \"but I think you'd better not have it.\"",
+ "say.hatter_crow": "You hold up the crow. \"Caw!\" says the crow. The Hatter stares at it. \"A raven! A raven like a writing desk – because both of them ... caw! Caw!\" He laughs so hard he falls off his chair. \"Have a present,\" he gasps, and pushes a pot of red paint across the table. The crow settles on his hat and stays.",
+ "say.hedge_opens": "As you look at the hedge, the buds open into a hundred roses, and the thorns draw back. A hundred years have passed. Somewhere inside a whole castle yawns and wakes up – and somebody shouts that the porridge has gone cold.",
+ "say.hen_look": "The hen lays a golden egg, looks at it, and yawns. \"Don't bother,\" she clucks. \"The goose is the one you want.\"",
+ "say.hint_balcony": "Bring the three treasures to the throne room and go out onto the balcony!",
+ "say.hint_beans": "The Golden Goose is up in the clouds. You need something that grows very tall.",
+ "say.hint_bottle": "In the hall of doors, take the bottle and use it.",
+ "say.hint_cloth": "In the sea witch's cave, use the cloth on the sea witch.",
+ "say.hint_crow": "The Mad Hatter has a riddle: why is a raven like a writing desk?",
+ "say.hint_crow_2": "Clumsy Hans has more in his pockets. Look at him again.",
+ "say.hint_dark": "The dark forest is pitch black.",
+ "say.hint_dogs": "Three dogs guard the chambers under the tree.",
+ "say.hint_dogs_2": "Use the apron on each dog.",
+ "say.hint_giant": "The giant guards the goose. You need something to make him sleep.",
+ "say.hint_goat": "There's a troll under the bridge by the river. Trolls are afraid of billy goats.",
+ "say.hint_goat_2": "Clumsy Hans has a billy goat. Look at Clumsy Hans in the courtyard.",
+ "say.hint_gold": "Kind Mother Holle lives at the bottom of the well.",
+ "say.hint_goose": "Take the goose while the giant sleeps.",
+ "say.hint_harp": "In the giant's hall, use the harp on the giant.",
+ "say.hint_hatter": "The Hatter would love an answer to his riddle.",
+ "say.hint_hatter_2": "At the tea party, say: use the crow on the Hatter.",
+ "say.hint_holle": "In Mother Holle's cottage, use the featherbeds. (A little man in the forest knows another way to get something golden.)",
+ "say.hint_lantern": "The blacksmith in the village has a lantern.",
+ "say.hint_mermaid": "The little mermaid by the beach has lost her voice. Look at her.",
+ "say.hint_mirror": "Look at the Queen, take the mirror, and go home through the looking-glass.",
+ "say.hint_plant": "Magic beans need good earth.",
+ "say.hint_plant_2": "In the castle garden, use the beans on the bean patch.",
+ "say.hint_queen": "Now the Queen of Hearts might be in a better mood.",
+ "say.hint_rabbit": "Follow the white rabbit – it lives under an old oak in the dark forest.",
+ "say.hint_rope": "The old man in the village sells magic beans – for something golden. Gold can be found at the bottom of the well.",
+ "say.hint_roses": "The Queen of Hearts hates white roses.",
+ "say.hint_roses_2": "In Wonderland's garden, say: use the paint on the roses.",
+ "say.hint_seawitch": "The sea witch has the mermaid's voice. She would do anything for fine clothes.",
+ "say.hint_seller": "In the village, use the gold on the bean seller.",
+ "say.hint_shell": "Use the shell on the little mermaid.",
+ "say.hint_start": "The king needs three treasures: the Storyteller's Mirror, the Tinderbox and the Golden Goose.",
+ "say.hint_tailors": "Look at the tailors in the Emperor's city.",
+ "say.hint_tinderbox": "Take the tinderbox in the third chamber.",
+ "say.hint_treasures": "Begin in the castle. Visit Clumsy Hans in the courtyard, and the smithy in the village.",
+ "say.hint_troll": "The troll under the bridge won't let you past.",
+ "say.hint_troll_2": "At the bridge, say: use the goat on the troll.",
+ "say.hint_well": "Take the rope from the smithy, and use the rope on the well in the courtyard.",
+ "say.hint_wife": "Look at the giant's wife by the gate.",
+ "say.hint_witch": "The witch by the hollow tree wants something from the tree.",
+ "say.hint_witch_2": "Look at the witch by the hollow tree.",
+ "say.king_1": "\"When I was young,\" says the king, \"my eyes were the brightest in the land.\" His pixels flicker.",
+ "say.king_2": "\"Hans means well,\" sighs the king. \"He just trips over things. Mostly himself.\"",
+ "say.king_3": "\"Don't trust the Prince of the Cloud Kingdom,\" says the king. \"He promises everything and keeps it all for himself.\"",
+ "say.king_look": "King Mark the First's pixel eyes blink. \"Three treasures, Emkay. The Mirror lies where everything is upside down. The Tinderbox lies under a hollow tree. And the Goose – the Goose is up in the clouds.\"",
+ "say.mermaid_pearl": "The little mermaid cannot speak, but she looks at you, then at the sea, and points to her throat. She presses a pearl into your hand and points down into the deep: the sea witch's cave.",
+ "say.mermaid_sings": "You give the shell to the little mermaid. She holds it to her lips – and her voice comes back, clear as a bell. She sings for joy, and the waves sing with her. Then she hands you a golden harp from the bottom of the sea. \"Its music puts anyone to sleep,\" she says. \"Even giants.\"",
+ "say.no_beanstalk": "You can't climb into the sky – not without something to climb.",
+ "say.oven_bread": "\"Take us out, take us out!\" call the loaves. You open the oven and lift them out onto the grass, golden and done.",
+ "say.pea_found": "You crawl under the twenty mattresses. At the very bottom is a single pea! No wonder the last princess slept so badly.",
+ "say.prince_1": "\"Why keep your stories at home,\" says the Prince of the Cloud Kingdom, \"when I can keep them for you? For a small monthly fee.\"",
+ "say.prince_2": "\"Sign here,\" says the Prince's smooth voice. \"And here. And here. Don't read it, it's boring.\"",
+ "say.prince_3": "\"I only want to listen,\" says the Prince. \"To everything. All the time.\"",
+ "say.prince_4": "\"Old King Mark is out of date,\" says the Prince. \"Upgrade to me!\"",
+ "say.prince_bridge": "A golden glow flickers in the corner, and a smooth voice speaks: \"Good afternoon. I am the Prince of the Cloud Kingdom. That troll works for me. Shall we say ten stories a month, and I let you pass?\"",
+ "say.prince_hello": "The golden glow lights up. \"Welcome to the Cloud Kingdom!\" says the Prince. \"Everything up here is mine. The goose, the harp, the stories. You may look. Looking costs extra.\"",
+ "say.princess_free": "You strike the tinderbox – once, twice, three times. Whoosh! The three dogs come bounding, open the copper gates wide, and the princess walks out into the sunshine. \"Free!\" she laughs.",
+ "say.queen_angry": "\"White roses!\" screams the Queen of Hearts, pointing at the garden. \"Off with their heads! Off with everybody's heads!\" She won't talk about anything else.",
+ "say.queen_mirror": "The Queen of Hearts sees the red roses and smiles for the first time in a hundred years. \"Lovely! Lovely! You may have a prize.\" She throws a mirror onto the grass. \"It shows the truth. I can't stand it.\"",
+ "say.rabbit_look": "The white rabbit looks at its watch. \"Oh dear! Oh dear! I shall be late!\" it squeaks, and dives into the hole. Somewhere a grin appears in the air, without a cat: \"Follow the rabbit. Everybody does.\"",
+ "say.redcap_lost": "\"I was going to Grandmother's,\" says Little Red Riding Hood, \"and then I fell down a hole and they gave me tea.\" You tell her the way home. She thanks you and skips off to find the right story.",
+ "say.rope_tied": "You tie the rope to the well and let it fall into the dark. It's long enough – just.",
+ "say.roses_painted": "You help the playing cards paint the white roses red. In no time, every bush is red as fire. \"Saved!\" whisper the cards.",
+ "say.rumpel_song": "The little man dances round the fire, singing: \"Today I bake, tomorrow I brew, and then the miller's daughter's spinning wheel I take! Oh, how good that nobody knows that Rumpelstiltskin is my name!\" You remember that name.",
+ "say.seawitch_cloth": "You unroll the invisible cloth. The sea witch's eyes grow huge. \"The finest cloth in the world! Only the clever can see it – and I can see it!\" She snatches it and hands you the singing shell. \"Take that silly voice. I have something better now.\"",
+ "say.seller_gold": "The old man bites a coin, nods and pours a handful of beans onto the edge of the fountain. \"Plant them in good earth,\" he whispers. \"And hold on tight.\"",
+ "say.seller_look": "\"Magic beans,\" whispers the old man. \"Magic beans for something golden. Anything golden.\"",
+ "say.seller_thread": "The old man runs the golden thread through his fingers and smiles. \"Spun gold! That will do.\" He pours a handful of beans onto the edge of the fountain.",
+ "say.snow_wakes": "You bend over the glass coffin – and bump into it with your elbow. The coffin wobbles, the piece of apple pops out of Snow White's throat, and she opens her eyes. The seven dwarfs start singing at once.",
+ "say.tailors_cloth": "\"Ah, a customer of taste!\" say the tailors. \"Take a roll of our finest cloth. Only the clever can see it.\" They hand you an empty roll and wink at each other.",
+ "say.thumbelina_boat": "You put the old clog in the water. Thumbelina jumps in, the crow-black wind fills a leaf for a sail, and she sails away laughing, out towards the warm countries. \"Thank Clumsy Hans for me!\" she calls.",
+ "say.tinderbox_stuck": "The big dog growls, deep down in its chest. You leave the tinderbox where it is.",
+ "say.tinderbox_taken": "You pick up the old tinderbox. As you climb back up, you hear the witch muttering: \"Let her keep it. It never did what I wanted anyway.\"",
+ "say.tower_high": "The tower has no door and no stairs. Only the window, high, high above.",
+ "say.troll_blocks": "\"Who's that trip-trapping over my bridge?\" roars the troll and blocks the way. You won't get past it.",
+ "say.well_deep": "The well is far too deep to climb down without a rope.",
+ "say.wife_lets_in": "\"Oh, a little one!\" says the giant's wife. \"Quick, come in before my husband smells you. He's in a terrible mood – the Prince has made him guard that goose day and night.\" She opens the enormous gate just wide enough.",
+ "say.witch_apron": "\"There's a good robot,\" croaks the witch, and throws her blue apron down at your feet. \"Spread it out and put the dogs on it. Then they won't bite you.\"",
+ "say.witch_bone": "When the witch reaches into the cage to feel Hansel's finger, you hold out the long thin bone instead. \"Still far too thin!\" she cries, and stomps off to fetch more sugar. While she's gone, Hansel and Gretel slip out of the cage and run home, hand in hand.",
+ "say.wolf_cake": "You hold out the honey cake. The wolf gobbles it up in one bite – and another, and another – and falls fast asleep, snoring. The wardrobe door creaks open, and out steps the real grandmother. \"Thank you, dear! Now, where is that granddaughter of mine?\""
+}

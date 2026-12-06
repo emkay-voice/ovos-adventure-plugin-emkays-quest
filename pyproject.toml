@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-adventure-plugin-emkays-quest"
+version = "0.1.0a1"
+description = "Emkay's Quest: a big fairy-tale voice adventure for ovos-skill-adventure - help old King Mark the First keep Storyland's stories free, with Clumsy Hans, Rumpelstiltskin, Rapunzel, the tinderbox dogs, the beanstalk and Wonderland. Made for Emkay."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "adventure", "interactive-fiction", "game", "fairy-tale", "king-mark", "mark-1", "mark-ii", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-skill-adventure>=0.1.0a3"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest"
+Issues = "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png"
+
+[project.entry-points."ovos.adventure"]
+emkays-quest = "ovos_adventure_plugin_emkays_quest:folder"
+
+[tool.setuptools]
+packages = ["ovos_adventure_plugin_emkays_quest"]
+
+[tool.setuptools.package-dir]
+ovos_adventure_plugin_emkays_quest = ""
+
+[tool.setuptools.package-data]
+ovos_adventure_plugin_emkays_quest = ["adventure.json", "locale/**/*", "pictures/*.svg", "*.png", "*.svg"]
