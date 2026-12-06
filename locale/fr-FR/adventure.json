@@ -1,0 +1,1663 @@
+{
+ "title": "La Quête d'Emkay",
+ "names": [
+  "la quête d'emkay",
+  "quête d'emkay",
+  "emkay's quest",
+  "l'aventure des contes",
+  "le pays des contes",
+  "roi mark"
+ ],
+ "about": "Le vieux roi Mark Premier s'éteint peu à peu, et les contes du Pays des Contes s'emmêlent. La jeune Emkay doit trouver les trois trésors avant que la dernière page du grand livre de contes soit blanche.",
+ "intro": [
+  "Il était une fois, au royaume du Pays des Contes, un vieux roi nommé Mark Premier. Il avait un visage ovale, deux yeux ronds faits de petites lampes et une bouche de minuscules pixels.",
+  "Mais à présent, les lampes du roi clignotent, et les contes s'emmêlent. Le Petit Chaperon rouge s'est retrouvé à un thé chez les fous, et un troll s'est installé sous le mauvais pont.",
+  "Pire que tout : le Prince du Royaume des Nuages veut acheter toutes les histoires et les enfermer là où lui seul pourra les entendre.",
+  "« Emkay, » dit le roi, et ses yeux de pixels clignent. « Tu es jeune et courageuse, et tu sais un peu tout faire. Trouve les trois trésors : le Miroir du Conteur, le Briquet et l'Oie d'Or. Rapporte-les-moi – et garde nos histoires libres. »"
+ ],
+ "win": [
+  "Tu sors sur le balcon avec le Miroir, le Briquet et l'Oie d'Or. En bas, tout le royaume est rassemblé – princesses, nains, géants, boucs et un prince très boueux.",
+  "Le Miroir montre la vérité à tous, le Briquet appelle les trois grands chiens, et l'Oie cacarde de joie. Tout là-haut, le Prince du Royaume des Nuages claque sa fenêtre.",
+  "Les yeux du roi Mark Premier brillent plus fort que depuis des années. « Nos histoires sont de nouveau ouvertes, libres et à nous, » dit-il, et il pose une couronne sur ta tête. Elle n'est pas en or. Elle est ouverte, pour que chacun voie comment elle fonctionne.",
+  "Jean le Maladroit trébuche sur le tapis et applaudit plus fort que tout le monde. Vive la reine Emkay – et ils vécurent heureux pour toujours."
+ ],
+ "room.throne.name": "la salle du trône",
+ "room.throne.names": [
+  "salle du trône",
+  "la salle du trône",
+  "le trône",
+  "trône"
+ ],
+ "room.throne.description": "La salle du trône du Pays des Contes. Des bannières rouges pendent aux murs, et sur un haut trône est assis le vieux roi Mark Premier.",
+ "room.balcony.name": "le balcon",
+ "room.balcony.names": [
+  "balcon",
+  "le balcon"
+ ],
+ "room.balcony.description": "Le balcon.",
+ "room.hall.name": "la grande salle",
+ "room.hall.names": [
+  "grande salle",
+  "la grande salle",
+  "salle des chevaliers",
+  "la salle des chevaliers"
+ ],
+ "room.hall.description": "La grande salle du château, avec un sol noir et blanc et des portes de tous côtés. Un escalier tourne vers le haut d'une tour.",
+ "room.kitchen.name": "la cuisine",
+ "room.kitchen.names": [
+  "cuisine",
+  "la cuisine"
+ ],
+ "room.kitchen.description": "La cuisine du château. Les casseroles mijotent, et ça sent la cannelle et le sucre brûlé.",
+ "room.library.name": "la bibliothèque",
+ "room.library.names": [
+  "bibliothèque",
+  "la bibliothèque"
+ ],
+ "room.library.description": "La bibliothèque du château, remplie de livres du sol au plafond – chaque conte jamais raconté.",
+ "room.guestroom.name": "la chambre d'amis",
+ "room.guestroom.names": [
+  "chambre d'amis",
+  "la chambre d'amis",
+  "chambre",
+  "la chambre"
+ ],
+ "room.guestroom.description": "Une chambre d'amis pour les princesses en visite. Le lit est si haut qu'il faut une échelle pour y monter.",
+ "room.spinroom.name": "la chambre de la tour",
+ "room.spinroom.names": [
+  "chambre de la tour",
+  "la chambre de la tour",
+  "salle du rouet",
+  "la tour",
+  "tour"
+ ],
+ "room.spinroom.description": "Une pièce ronde en haut de la tour, avec de la paille par terre et un rouet près de la fenêtre.",
+ "room.courtyard.name": "la cour",
+ "room.courtyard.names": [
+  "cour",
+  "la cour",
+  "la cour du château",
+  "cour du château"
+ ],
+ "room.courtyard.description": "La cour du château. Des poules picorent entre les pavés, et dans un coin se trouve un vieux puits.",
+ "room.garden.name": "le jardin du château",
+ "room.garden.names": [
+  "jardin du château",
+  "le jardin du château",
+  "jardin",
+  "le jardin"
+ ],
+ "room.garden.description": "Le jardin du château, avec des roses, un cadran solaire et un carré de terre fraîchement bêchée. Un vieux miroir est accroché au mur du jardin.",
+ "room.village.name": "le village",
+ "room.village.names": [
+  "village",
+  "le village",
+  "la place du village",
+  "place du village"
+ ],
+ "room.village.description": "La place du village. De petites maisons tordues s'appuient les unes contre les autres, et des routes partent dans tous les sens.",
+ "room.smithy.name": "la forge",
+ "room.smithy.names": [
+  "forge",
+  "la forge"
+ ],
+ "room.smithy.description": "La forge du forgeron. Des étincelles jaillissent du feu, et des outils pendent à chaque mur.",
+ "room.well.name": "le fond du puits",
+ "room.well.names": [
+  "fond du puits",
+  "le fond du puits"
+ ],
+ "room.well.description": "Le fond du puits – mais il n'est pas mouillé. Une douce lumière filtre par une fente entre les pierres, et de l'autre côté, des oiseaux chantent.",
+ "room.meadow.name": "le pré de Dame Holle",
+ "room.meadow.names": [
+  "pré de dame holle",
+  "le pré de dame holle",
+  "pré",
+  "le pré"
+ ],
+ "room.meadow.description": "Un pré ensoleillé où poussent des fleurs de toutes les couleurs. Un four à pain se dresse dans l'herbe, et un pommier croule sous les fruits.",
+ "room.holle.name": "la maisonnette de Dame Holle",
+ "room.holle.names": [
+  "maisonnette de dame holle",
+  "la maisonnette de dame holle",
+  "maisonnette",
+  "la maisonnette"
+ ],
+ "room.holle.description": "Une maisonnette douillette aux rideaux blancs. De gros édredons épais prennent l'air à la fenêtre.",
+ "room.forest_edge.name": "l'orée du bois",
+ "room.forest_edge.names": [
+  "orée du bois",
+  "l'orée du bois",
+  "le bois",
+  "bois"
+ ],
+ "room.forest_edge.description": "L'orée du bois sombre. Le sentier disparaît entre d'immenses arbres noirs.",
+ "room.deep_forest.name": "le bois sombre",
+ "room.deep_forest.names": [
+  "bois sombre",
+  "le bois sombre",
+  "forêt profonde",
+  "la forêt profonde"
+ ],
+ "room.deep_forest.description": "Au plus profond du bois sombre. Des sentiers serpentent dans tous les sens entre les arbres, et des hiboux hululent dans les branches.",
+ "room.grandma.name": "la maison de grand-mère",
+ "room.grandma.names": [
+  "maison de grand mère",
+  "la maison de grand mère",
+  "chez grand mère"
+ ],
+ "room.grandma.description": "La maison de grand-mère, avec un fauteuil à bascule et un lit dans le coin. Quelque chose dans le lit ronfle très fort.",
+ "room.gingerbread.name": "la maison en pain d'épice",
+ "room.gingerbread.names": [
+  "maison en pain d'épice",
+  "la maison en pain d'épice",
+  "maison de la sorcière",
+  "la maison de la sorcière"
+ ],
+ "room.gingerbread.description": "Une maison en pain d'épice, avec un toit en gâteau et des fenêtres en sucre transparent. Ça sent délicieusement bon – et un peu dangereux.",
+ "room.mine.name": "la mine des nains",
+ "room.mine.names": [
+  "mine des nains",
+  "la mine des nains",
+  "mine",
+  "la mine"
+ ],
+ "room.mine.description": "Une mine pleine de pierres précieuses scintillantes. Sept petites pioches sont appuyées contre le mur.",
+ "room.thornhedge.name": "la haie d'épines",
+ "room.thornhedge.names": [
+  "haie d'épines",
+  "la haie d'épines",
+  "le château endormi",
+  "château endormi"
+ ],
+ "room.thornhedge.description": "Un mur d'épines haut comme une maison. Derrière, on aperçoit les tours d'un château endormi.",
+ "room.clearing.name": "la clairière",
+ "room.clearing.names": [
+  "clairière",
+  "la clairière",
+  "le feu",
+  "feu"
+ ],
+ "room.clearing.description": "Une petite clairière avec un feu qui crépite.",
+ "room.rapunzel.name": "le pied de la tour",
+ "room.rapunzel.names": [
+  "pied de la tour",
+  "le pied de la tour",
+  "tour de raiponce",
+  "la tour de raiponce",
+  "la haute tour",
+  "haute tour"
+ ],
+ "room.rapunzel.description": "Une haute tour de pierre sans porte ni escalier. Tout en haut, il n'y a qu'une seule fenêtre.",
+ "room.rapunzel_top.name": "la chambre de Raiponce",
+ "room.rapunzel_top.names": [
+  "chambre de raiponce",
+  "la chambre de raiponce",
+  "le haut de la tour",
+  "haut de la tour"
+ ],
+ "room.rapunzel_top.description": "La chambre de Raiponce en haut de la tour. Elle est pleine de livres et de dessins – elle a eu beaucoup de temps.",
+ "room.rabbit.name": "le terrier du lapin",
+ "room.rabbit.names": [
+  "terrier du lapin",
+  "le terrier du lapin",
+  "terrier",
+  "le terrier",
+  "le vieux chêne",
+  "vieux chêne"
+ ],
+ "room.rabbit.description": "Un vieux chêne avec un grand trou entre ses racines. Quelqu'un y a accroché un panneau : « En retard ! En retard ! »",
+ "room.hall_of_doors.name": "la salle des portes",
+ "room.hall_of_doors.names": [
+  "salle des portes",
+  "la salle des portes",
+  "le long couloir",
+  "long couloir"
+ ],
+ "room.hall_of_doors.description": "Un long couloir plein de portes, toutes fermées à clé. Derrière un rideau se cache une toute petite porte – bien trop petite pour toi.",
+ "room.alice_garden.name": "le jardin des merveilles",
+ "room.alice_garden.names": [
+  "jardin des merveilles",
+  "le jardin des merveilles",
+  "pays des merveilles",
+  "la roseraie",
+  "roseraie"
+ ],
+ "room.alice_garden.description": "Le plus beau jardin que tu aies jamais vu, avec des fontaines et des parterres de fleurs. Tout est un peu trop grand – ou tu es un peu trop petite.",
+ "room.tea_party.name": "le thé des fous",
+ "room.tea_party.names": [
+  "thé des fous",
+  "le thé des fous",
+  "la table du thé",
+  "table du thé"
+ ],
+ "room.tea_party.description": "Une longue table sous un arbre, dressée pour le thé. Il y a des tasses partout, et personne n'a fait la vaisselle depuis des années.",
+ "room.croquet.name": "le terrain de croquet",
+ "room.croquet.names": [
+  "terrain de croquet",
+  "le terrain de croquet",
+  "croquet",
+  "la pelouse de la reine",
+  "pelouse de la reine"
+ ],
+ "room.croquet.description": "Le terrain de croquet de la Reine de Cœur. Les boules sont des hérissons et les maillets des flamants roses. Un grand miroir se dresse au bord de la pelouse.",
+ "room.bridge.name": "le pont du troll",
+ "room.bridge.names": [
+  "pont du troll",
+  "le pont du troll",
+  "pont",
+  "le pont"
+ ],
+ "room.bridge.description": "Un pont de bois au-dessus d'une rivière tumultueuse. Trip, trap, trip, trap font tes pieds sur les planches.",
+ "room.hollow_tree.name": "l'arbre creux",
+ "room.hollow_tree.names": [
+  "arbre creux",
+  "l'arbre creux",
+  "le grand arbre",
+  "grand arbre"
+ ],
+ "room.hollow_tree.description": "Un immense arbre creux au bord de la route. Un trou dans son flanc descend dans l'obscurité.",
+ "room.chamber1.name": "la première salle",
+ "room.chamber1.names": [
+  "première salle",
+  "la première salle",
+  "salle de cuivre"
+ ],
+ "room.chamber1.description": "Une salle sous l'arbre, éclairée par cent lampes. Au milieu se trouve un coffre plein de pièces de cuivre.",
+ "room.chamber2.name": "la deuxième salle",
+ "room.chamber2.names": [
+  "deuxième salle",
+  "la deuxième salle",
+  "salle d'argent"
+ ],
+ "room.chamber2.description": "Une deuxième salle, encore plus grande. Un coffre plein de pièces d'argent brille à la lumière des lampes.",
+ "room.chamber3.name": "la troisième salle",
+ "room.chamber3.names": [
+  "troisième salle",
+  "la troisième salle",
+  "salle d'or"
+ ],
+ "room.chamber3.description": "La troisième et plus grande salle. Ici se trouve un coffre plein d'or – et quelque chose de petit et de vieux traîne par terre.",
+ "room.copper_castle.name": "le château de cuivre",
+ "room.copper_castle.names": [
+  "château de cuivre",
+  "le château de cuivre"
+ ],
+ "room.copper_castle.description": "Un château de cuivre étincelant, entouré de murs et de tours. Personne ne peut y entrer ni en sortir.",
+ "room.cloudtop.name": "le haut du haricot",
+ "room.cloudtop.names": [
+  "haut du haricot",
+  "le haut du haricot",
+  "les nuages",
+  "le royaume des nuages",
+  "nuages",
+  "royaume des nuages"
+ ],
+ "room.cloudtop.description": "Le sommet du haricot magique, bien au-dessus des nuages. Une route blanche traverse les nuages jusqu'à un château gigantesque.",
+ "room.giant_gate.name": "la porte du château",
+ "room.giant_gate.names": [
+  "porte du château",
+  "la porte du château",
+  "porte du géant"
+ ],
+ "room.giant_gate.description": "La porte du château du géant. La poignée est bien au-dessus de ta tête.",
+ "room.giant_kitchen.name": "la cuisine du géant",
+ "room.giant_kitchen.names": [
+  "cuisine du géant",
+  "la cuisine du géant",
+  "la grande cuisine",
+  "grande cuisine"
+ ],
+ "room.giant_kitchen.description": "La cuisine du géant. La table est grande comme une maison, et une seule cuillère pourrait te servir de bateau.",
+ "room.giant_hall.name": "la salle du géant",
+ "room.giant_hall.names": [
+  "salle du géant",
+  "la salle du géant",
+  "la grande pièce",
+  "grande pièce"
+ ],
+ "room.giant_hall.description": "La salle du géant. Tout ici est gigantesque, et ça sent les vieilles chaussettes.",
+ "room.harbor.name": "le port",
+ "room.harbor.names": [
+  "port",
+  "le port"
+ ],
+ "room.harbor.description": "Un port animé. Des bateaux de pêche se balancent sur l'eau, et des mouettes crient au-dessus des mâts.",
+ "room.beach.name": "la plage",
+ "room.beach.names": [
+  "plage",
+  "la plage",
+  "la côte",
+  "côte"
+ ],
+ "room.beach.description": "Une plage de sable blanc. Les vagues déferlent, et un grand rocher sort de l'eau.",
+ "room.sea_cave.name": "la grotte de la sorcière des mers",
+ "room.sea_cave.names": [
+  "grotte de la sorcière des mers",
+  "la grotte de la sorcière des mers",
+  "la grotte sous marine",
+  "grotte sous marine"
+ ],
+ "room.sea_cave.description": "Une grotte au fond de la mer, pleine d'algues et d'étranges poissons lumineux.",
+ "room.city.name": "la ville de l'empereur",
+ "room.city.names": [
+  "ville de l'empereur",
+  "la ville de l'empereur",
+  "ville",
+  "la ville"
+ ],
+ "room.city.description": "La ville de l'empereur, pleine de drapeaux et de trompettes. Un défilé est en cours.",
+ "room.desert.name": "le désert",
+ "room.desert.names": [
+  "désert",
+  "le désert",
+  "le sable",
+  "sable"
+ ],
+ "room.desert.description": "Du sable brûlant à perte de vue. Un chameau te regarde comme si c'était toi la bizarre.",
+ "room.aladdin_cave.name": "la caverne des merveilles",
+ "room.aladdin_cave.names": [
+  "caverne des merveilles",
+  "la caverne des merveilles",
+  "caverne d'aladin",
+  "caverne",
+  "la caverne"
+ ],
+ "room.aladdin_cave.description": "Une caverne pleine de trésors – or, pierres précieuses et tapis. Sur un rocher au milieu repose une vieille lampe à huile.",
+ "item.king.name": "le roi Mark Premier",
+ "item.king.names": [
+  "roi",
+  "le roi",
+  "roi mark",
+  "mark premier",
+  "mark 1"
+ ],
+ "item.king.description": "Le roi Mark Premier : un visage ovale, deux yeux ronds de douze petites lampes chacun et une bouche de minuscules pixels. Ses yeux clignotent parfois, comme une lampe qui fatigue.",
+ "item.king.here": "Le roi Mark Premier est assis sur son trône.",
+ "item.storybook.name": "le grand livre de contes",
+ "item.storybook.names": [
+  "grand livre de contes",
+  "le grand livre de contes",
+  "livre de contes",
+  "le livre de contes",
+  "livre",
+  "le livre"
+ ],
+ "item.storybook.description": "Le grand livre de contes du Pays des Contes. Beaucoup de pages sont pâlies, et certaines sont déjà toutes blanches.",
+ "item.storybook.here": "Le grand livre de contes est ouvert sur un pupitre.",
+ "item.cook.name": "la cuisinière",
+ "item.cook.names": [
+  "cuisinière",
+  "la cuisinière"
+ ],
+ "item.cook.description": "La cuisinière du château, ronde et rose, une louche derrière l'oreille.",
+ "item.cook.here": "La cuisinière trottine entre les casseroles.",
+ "item.bone.name": "l'os",
+ "item.bone.names": [
+  "os",
+  "l'os",
+  "os à soupe",
+  "l'os à soupe"
+ ],
+ "item.bone.description": "Un os à soupe long et fin. On dirait presque un doigt.",
+ "item.bone.here": "Un gros os à soupe traîne près de la porte.",
+ "item.cake.name": "le gâteau",
+ "item.cake.names": [
+  "gâteau",
+  "le gâteau",
+  "gâteau au miel",
+  "le gâteau au miel"
+ ],
+ "item.cake.description": "Un gâteau au miel encore tiède, avec une étiquette : « Pour grand-mère. »",
+ "item.cake.here": "Un gâteau au miel refroidit sur la table.",
+ "item.mattresses.name": "les matelas",
+ "item.mattresses.names": [
+  "matelas",
+  "les matelas",
+  "lit",
+  "le lit",
+  "le haut lit",
+  "haut lit"
+ ],
+ "item.mattresses.description": "Vingt matelas empilés et vingt édredons de duvet par-dessus. Quelque chose fait une petite bosse tout en bas.",
+ "item.pea.name": "le petit pois",
+ "item.pea.names": [
+  "petit pois",
+  "le petit pois",
+  "pois",
+  "le pois"
+ ],
+ "item.pea.description": "Un tout petit pois, très dur. Pas étonnant que la princesse n'ait pas pu dormir.",
+ "item.pea.here": "Un petit pois vert traîne par terre.",
+ "item.daughter.name": "la fille du meunier",
+ "item.daughter.names": [
+  "fille du meunier",
+  "la fille du meunier",
+  "la jeune fille",
+  "jeune fille"
+ ],
+ "item.daughter.description": "La fille du meunier. Un petit bonhomme a filé toute la paille de la pièce en or pour elle – mais maintenant il veut son rouet, sa voix et tout le reste, à moins qu'elle ne devine son nom.",
+ "item.daughter.here": "La fille du meunier pleure près de la fenêtre.",
+ "item.wheel.name": "le rouet",
+ "item.wheel.names": [
+  "rouet",
+  "le rouet"
+ ],
+ "item.wheel.description": "Un vieux rouet. Quelques fils d'or y pendent encore.",
+ "item.thread.name": "le fil d'or",
+ "item.thread.names": [
+  "fil d'or",
+  "le fil d'or",
+  "fil",
+  "le fil",
+  "la bobine",
+  "bobine"
+ ],
+ "item.thread.description": "Une bobine de fil filé en or pur.",
+ "item.thread.here": "Une bobine de fil d'or traîne par terre.",
+ "item.hans.name": "Jean le Maladroit",
+ "item.hans.names": [
+  "jean le maladroit",
+  "jean",
+  "le prince",
+  "prince mark",
+  "mark deux",
+  "mark 2",
+  "le prince héritier",
+  "prince",
+  "prince héritier"
+ ],
+ "item.hans.description": "Jean le Maladroit – en vérité le prince héritier Mark Deux. Il est carré, avec un écran couché en guise de visage, et il n'a jamais tout à fait fonctionné comme il fallait. Mais il est plein de bonne volonté, et ses poches débordent des choses les plus étranges.",
+ "item.hans.here": "Jean le Maladroit, le prince héritier, essaie de se démêler de son propre câble.",
+ "item.goat.name": "le bouc",
+ "item.goat.names": [
+  "bouc",
+  "le bouc",
+  "chèvre",
+  "la chèvre"
+ ],
+ "item.goat.description": "Un grand bouc aux cornes recourbées et au regard très têtu.",
+ "item.goat.here": "Le bouc de Jean grignote une fleur.",
+ "item.crow.name": "le corbeau",
+ "item.crow.names": [
+  "corbeau",
+  "le corbeau",
+  "corneille",
+  "la corneille"
+ ],
+ "item.crow.description": "Un corbeau noir qui te fixe d'un œil brillant et dit « Croa ! »",
+ "item.crow.here": "Un corbeau est perché sur la margelle du puits.",
+ "item.clog.name": "le vieux sabot",
+ "item.clog.names": [
+  "vieux sabot",
+  "le vieux sabot",
+  "sabot",
+  "le sabot"
+ ],
+ "item.clog.description": "Un vieux sabot de bois. Il flotterait comme un petit bateau.",
+ "item.clog.here": "Un vieux sabot traîne sur les pavés.",
+ "item.well.name": "le puits",
+ "item.well.names": [
+  "puits",
+  "le puits",
+  "le vieux puits",
+  "vieux puits"
+ ],
+ "item.well.description": "Un vieux puits de pierre. Il est si profond qu'on n'en voit pas le fond.",
+ "item.beanpatch.name": "le carré de terre",
+ "item.beanpatch.names": [
+  "carré de terre",
+  "le carré de terre",
+  "terre",
+  "la terre",
+  "potager",
+  "le potager"
+ ],
+ "item.beanpatch.description": "Un carré de terre meuble fraîchement bêchée, qui n'attend qu'une chose : qu'on y plante quelque chose.",
+ "item.beanstalk.name": "le haricot géant",
+ "item.beanstalk.names": [
+  "haricot géant",
+  "le haricot géant",
+  "tige",
+  "la tige",
+  "haricot magique",
+  "le haricot magique"
+ ],
+ "item.beanstalk.description": "Une tige de haricot aussi épaisse qu'un arbre. Les feuilles sont grandes comme des parapluies, et elle monte, monte, monte.",
+ "item.beanstalk.here": "Un haricot géant pousse du carré de terre et disparaît dans les nuages.",
+ "item.smith.name": "le forgeron",
+ "item.smith.names": [
+  "forgeron",
+  "le forgeron"
+ ],
+ "item.smith.description": "Le forgeron, aux bras comme des troncs d'arbre. « Prends ce qu'il te faut, petite, » grogne-t-il. « Les missions du roi passent avant tout. »",
+ "item.smith.here": "Le forgeron martèle un fer à cheval.",
+ "item.rope.name": "la corde",
+ "item.rope.names": [
+  "corde",
+  "la corde",
+  "la longue corde",
+  "longue corde"
+ ],
+ "item.rope.description": "Une longue corde solide.",
+ "item.rope.here": "Une longue corde pend à un crochet.",
+ "item.lantern.name": "la lanterne",
+ "item.lantern.names": [
+  "lanterne",
+  "la lanterne",
+  "la lumière",
+  "lumière"
+ ],
+ "item.lantern.description": "Une lanterne robuste à la flamme tranquille.",
+ "item.lantern.here": "Une lanterne pend près de la porte.",
+ "item.seller.name": "le vendeur de haricots",
+ "item.seller.names": [
+  "vendeur de haricots",
+  "le vendeur de haricots",
+  "vieil homme",
+  "le vieil homme",
+  "vendeur",
+  "le vendeur"
+ ],
+ "item.seller.description": "Un vieil homme à longue barbe, un panier sur les genoux. « Haricots magiques, » chuchote-t-il. « Haricots magiques contre quelque chose en or. »",
+ "item.seller.here": "Un vieil homme avec un panier est assis près de la fontaine.",
+ "item.beans.name": "les haricots magiques",
+ "item.beans.names": [
+  "haricots magiques",
+  "les haricots magiques",
+  "haricots",
+  "les haricots"
+ ],
+ "item.beans.description": "Cinq haricots tachetés. Ils sont tièdes, comme si quelque chose à l'intérieur attendait de pousser.",
+ "item.beans.here": "Une poignée de haricots repose sur le bord de la fontaine.",
+ "item.matchgirl.name": "la petite fille aux allumettes",
+ "item.matchgirl.names": [
+  "petite fille aux allumettes",
+  "la petite fille aux allumettes",
+  "fille aux allumettes",
+  "la fille aux allumettes",
+  "la petite fille",
+  "petite fille"
+ ],
+ "item.matchgirl.description": "Une petite fille en robe légère qui vend des allumettes. Ses mains sont bleues de froid.",
+ "item.matchgirl.here": "Une petite fille avec une boîte d'allumettes grelotte sous un porche.",
+ "item.oven.name": "le four à pain",
+ "item.oven.names": [
+  "four à pain",
+  "le four à pain",
+  "four",
+  "le four"
+ ],
+ "item.oven.description": "Un four à pain au milieu du pré. De l'intérieur, de petites voix crient : « Sors-nous de là ! Nous sommes cuits ! »",
+ "item.oven.here": "Un four à pain se dresse dans l'herbe.",
+ "item.bread.name": "le pain",
+ "item.bread.names": [
+  "pain",
+  "le pain",
+  "les pains",
+  "pains"
+ ],
+ "item.bread.description": "Un pain chaud et doré.",
+ "item.bread.here": "Des pains tout frais reposent dans l'herbe.",
+ "item.appletree.name": "le pommier",
+ "item.appletree.names": [
+  "pommier",
+  "le pommier",
+  "arbre",
+  "l'arbre"
+ ],
+ "item.appletree.description": "Un pommier si chargé de pommes que ses branches ploient. « Secoue-moi ! » semble-t-il dire.",
+ "item.appletree.here": "Au bord du pré se dresse un pommier.",
+ "item.holle.name": "Dame Holle",
+ "item.holle.names": [
+  "dame holle",
+  "holle",
+  "la vieille femme",
+  "vieille femme"
+ ],
+ "item.holle.description": "Dame Holle, une gentille vieille femme aux grandes dents et au sourire encore plus grand. « Aide-moi avec les lits, mon enfant, » dit-elle. « Quand on les secoue, il neige en bas dans le monde. »",
+ "item.holle.here": "Dame Holle te sourit depuis son fauteuil.",
+ "item.featherbed.name": "les édredons",
+ "item.featherbed.names": [
+  "édredons",
+  "les édredons",
+  "édredon",
+  "l'édredon",
+  "les lits de plumes",
+  "lits de plumes"
+ ],
+ "item.featherbed.description": "De gros édredons épais pleins de plumes qui ne demandent qu'à voler.",
+ "item.gold.name": "l'or",
+ "item.gold.names": [
+  "or",
+  "l'or",
+  "pièces d'or",
+  "les pièces d'or",
+  "pluie d'or"
+ ],
+ "item.gold.description": "Une poignée de pièces d'or étincelantes.",
+ "item.gold.here": "Des pièces d'or brillent par terre.",
+ "item.signpost.name": "le poteau indicateur",
+ "item.signpost.names": [
+  "poteau indicateur",
+  "le poteau indicateur",
+  "panneau",
+  "le panneau"
+ ],
+ "item.signpost.description": "Un poteau indicateur tordu. Chaque bras pointe vers le bois, et chacun dit autre chose : Grand-mère, Pain d'épice, Mine, Tour, Haie d'épines, Clairière.",
+ "item.wolf.name": "le loup",
+ "item.wolf.names": [
+  "loup",
+  "le loup",
+  "grand mère",
+  "mamie",
+  "le grand méchant loup",
+  "grand méchant loup"
+ ],
+ "item.wolf.description": "« Grand-mère » – sauf qu'elle a des pattes poilues, de grands yeux jaunes et une longue queue grise qui dépasse de l'édredon. Dans l'armoire, quelqu'un frappe : la vraie grand-mère !",
+ "item.wolf.here": "Dans le lit est couchée « grand-mère », avec de très grandes oreilles et une très grande bouche.",
+ "item.witch.name": "la sorcière",
+ "item.witch.names": [
+  "sorcière",
+  "la sorcière",
+  "vieille sorcière",
+  "la vieille sorcière"
+ ],
+ "item.witch.description": "La sorcière du pain d'épice. Ses yeux sont si mauvais qu'elle doit avancer à tâtons – et elle tâte sans cesse dans la cage pour voir si les enfants sont assez gras.",
+ "item.witch.here": "Une vieille sorcière aux yeux rouges remue un grand chaudron.",
+ "item.cage.name": "la cage",
+ "item.cage.names": [
+  "cage",
+  "la cage",
+  "hansel et gretel",
+  "les enfants",
+  "gretel",
+  "enfants"
+ ],
+ "item.cage.description": "Hansel et Gretel, enfermés dans une cage. « Elle veut tâter mon doigt pour voir si je suis assez gras, » chuchote Hansel.",
+ "item.cage.here": "Deux enfants sont enfermés dans une cage.",
+ "item.dwarfs.name": "les sept nains",
+ "item.dwarfs.names": [
+  "sept nains",
+  "les sept nains",
+  "nains",
+  "les nains"
+ ],
+ "item.dwarfs.description": "Sept petits nains avec sept bonnets pointus. Ils ont complètement oublié comment chanter.",
+ "item.dwarfs.here": "Sept petits nains pleurent autour d'un cercueil de verre.",
+ "item.coffin.name": "le cercueil de verre",
+ "item.coffin.names": [
+  "cercueil de verre",
+  "le cercueil de verre",
+  "cercueil",
+  "le cercueil",
+  "blanche neige"
+ ],
+ "item.coffin.description": "Un cercueil de verre. Blanche-Neige y repose, comme si elle dormait – un morceau de pomme encore coincé dans la gorge.",
+ "item.hedge.name": "les épines",
+ "item.hedge.names": [
+  "épines",
+  "les épines",
+  "haie",
+  "la haie",
+  "les roses",
+  "roses"
+ ],
+ "item.hedge.description": "Un mur d'épines couvert de boutons qui n'ont pas fleuri depuis cent ans.",
+ "item.rumpel.name": "le petit bonhomme",
+ "item.rumpel.names": [
+  "petit bonhomme",
+  "le petit bonhomme",
+  "bonhomme",
+  "le bonhomme",
+  "l'homme qui danse",
+  "homme qui danse"
+ ],
+ "item.rumpel.description": "Un petit bonhomme à longue barbe et grand chapeau, qui sautille sur une jambe. Il a l'air très content de lui.",
+ "item.rumpel.here": "Un petit bonhomme danse autour du feu en chantant à tue-tête.",
+ "item.rapunzel.name": "Raiponce",
+ "item.rapunzel.names": [
+  "raiponce",
+  "la fille à la fenêtre",
+  "la fenêtre",
+  "fille à la fenêtre",
+  "fenêtre"
+ ],
+ "item.rapunzel.description": "Raiponce. Ses cheveux sont si longs qu'ils toucheraient le sol.",
+ "item.rapunzel.here": "Une jeune fille aux cheveux d'or regarde par la fenêtre, tout là-haut.",
+ "item.ball.name": "la balle d'or",
+ "item.ball.names": [
+  "balle d'or",
+  "la balle d'or",
+  "balle",
+  "la balle"
+ ],
+ "item.ball.description": "Une balle d'or. Une grenouille l'a un jour repêchée dans un puits pour une princesse – il y a une petite empreinte verte dessus.",
+ "item.ball.here": "Une balle d'or est posée sur le rebord de la fenêtre.",
+ "item.whiterabbit.name": "le lapin blanc",
+ "item.whiterabbit.names": [
+  "lapin blanc",
+  "le lapin blanc",
+  "lapin",
+  "le lapin"
+ ],
+ "item.whiterabbit.description": "Un lapin blanc en gilet qui regarde une grosse montre de gousset.",
+ "item.whiterabbit.here": "Un lapin blanc en gilet sautille nerveusement.",
+ "item.bottle.name": "le flacon",
+ "item.bottle.names": [
+  "flacon",
+  "le flacon",
+  "bouteille",
+  "la bouteille"
+ ],
+ "item.bottle.description": "Un petit flacon avec une étiquette où il est écrit BOIS-MOI. Il n'est pas marqué poison.",
+ "item.bottle.here": "Un petit flacon est posé sur une table de verre.",
+ "item.cards.name": "les cartes jardinières",
+ "item.cards.names": [
+  "cartes jardinières",
+  "les cartes jardinières",
+  "jardiniers",
+  "les jardiniers",
+  "cartes",
+  "les cartes"
+ ],
+ "item.cards.description": "Trois cartes jardinières, Deux, Cinq et Sept. « Nous avons planté des roses blanches par erreur, » dit Deux en tremblant. « La reine voulait des rouges. Si elle s'en aperçoit – qu'on nous coupe la tête ! »",
+ "item.cards.here": "Trois cartes à jouer s'affairent entre les rosiers.",
+ "item.roses.name": "les rosiers",
+ "item.roses.names": [
+  "rosiers",
+  "les rosiers",
+  "roses blanches",
+  "les roses blanches"
+ ],
+ "item.roses.description": "Des rosiers couverts de roses blanches. Certaines sont à moitié peintes en rouge.",
+ "item.hatter.name": "le Chapelier",
+ "item.hatter.names": [
+  "chapelier",
+  "le chapelier",
+  "chapelier fou",
+  "le chapelier fou"
+ ],
+ "item.hatter.description": "Le Chapelier fou, avec un chapeau énorme. « Pourquoi un corbeau ressemble-t-il à un bureau ? » te demande-t-il. Personne n'a jamais trouvé.",
+ "item.hatter.here": "Le Chapelier est assis au bout de la table.",
+ "item.redcap.name": "le Petit Chaperon rouge",
+ "item.redcap.names": [
+  "petit chaperon rouge",
+  "le petit chaperon rouge",
+  "chaperon rouge",
+  "le chaperon rouge"
+ ],
+ "item.redcap.description": "Le Petit Chaperon rouge avec son panier. Elle s'est trompée d'histoire.",
+ "item.redcap.here": "Le Petit Chaperon rouge est assise entre les tasses, l'air perdu.",
+ "item.paint.name": "la peinture rouge",
+ "item.paint.names": [
+  "peinture rouge",
+  "la peinture rouge",
+  "peinture",
+  "la peinture",
+  "pot de peinture",
+  "le pot de peinture"
+ ],
+ "item.paint.description": "Un pot de peinture rouge vif, celle que le Chapelier utilise pour ses chapeaux.",
+ "item.paint.here": "Un pot de peinture rouge est posé sur la table.",
+ "item.queen.name": "la Reine de Cœur",
+ "item.queen.names": [
+  "reine de cœur",
+  "la reine de cœur",
+  "reine de coeur",
+  "reine",
+  "la reine"
+ ],
+ "item.queen.description": "La Reine de Cœur. « Qu'on leur coupe la tête ! » hurle-t-elle à tout le monde, tout le temps.",
+ "item.queen.here": "La Reine de Cœur se tient au milieu de la pelouse, violette de colère.",
+ "item.mirror.name": "le Miroir du Conteur",
+ "item.mirror.names": [
+  "miroir du conteur",
+  "le miroir du conteur",
+  "miroir",
+  "le miroir"
+ ],
+ "item.mirror.description": "Le Miroir du Conteur. Regarde dedans, et tu vois les choses telles qu'elles sont vraiment. Rien ne peut s'y cacher – il est ouvert, de part en part.",
+ "item.mirror.here": "Le Miroir du Conteur brille dans l'herbe.",
+ "item.troll.name": "le troll",
+ "item.troll.names": [
+  "troll",
+  "le troll"
+ ],
+ "item.troll.description": "Un troll gigantesque aux yeux comme des soucoupes et au nez comme un tisonnier. « Qui trotte sur mon pont ? » rugit-il. « Je vais te manger ! »",
+ "item.troll.here": "Un troll gigantesque est assis sous le pont.",
+ "item.tinderwitch.name": "la vieille sorcière",
+ "item.tinderwitch.names": [
+  "vieille sorcière",
+  "la vieille sorcière",
+  "sorcière",
+  "la sorcière"
+ ],
+ "item.tinderwitch.description": "Une vieille sorcière dont la lèvre inférieure pend jusqu'à la poitrine. « Grimpe dans l'arbre, » grince-t-elle, « et rapporte le vieux briquet que ma grand-mère a oublié en bas. Tu peux garder autant d'argent que tu veux. »",
+ "item.tinderwitch.here": "Une vieille sorcière dont la lèvre pend jusqu'à la poitrine attend près de l'arbre.",
+ "item.apron.name": "le tablier bleu",
+ "item.apron.names": [
+  "tablier bleu",
+  "le tablier bleu",
+  "tablier",
+  "le tablier"
+ ],
+ "item.apron.description": "Le tablier à carreaux bleus de la sorcière. « Étends-le et pose les chiens dessus, » a-t-elle dit, « et ils ne te feront rien. »",
+ "item.apron.here": "Un tablier à carreaux bleus est posé sur les racines.",
+ "item.dog1.name": "le chien aux yeux grands comme des tasses à thé",
+ "item.dog1.names": [
+  "chien",
+  "le chien",
+  "chien aux yeux grands comme des tasses à thé",
+  "le premier chien",
+  "premier chien"
+ ],
+ "item.dog1.description": "Un chien aux yeux grands comme des tasses à thé, qui te fixe.",
+ "item.dog1.here": "Sur le coffre est assis un chien aux yeux grands comme des tasses à thé.",
+ "item.dog2.name": "le chien aux yeux grands comme des meules",
+ "item.dog2.names": [
+  "chien",
+  "le chien",
+  "chien aux yeux grands comme des meules",
+  "le deuxième chien",
+  "deuxième chien"
+ ],
+ "item.dog2.description": "Un chien aux yeux grands comme des meules de moulin, qui tournent et tournent.",
+ "item.dog2.here": "Sur le coffre est assis un chien aux yeux grands comme des meules de moulin.",
+ "item.dog3.name": "le chien aux yeux grands comme la Tour Ronde",
+ "item.dog3.names": [
+  "chien",
+  "le chien",
+  "chien aux yeux grands comme la tour ronde",
+  "le troisième chien",
+  "troisième chien"
+ ],
+ "item.dog3.description": "Un chien aux yeux grands comme la Tour Ronde de Copenhague. Ils roulent dans sa tête comme des roues.",
+ "item.dog3.here": "Sur le coffre est assis un chien aux yeux grands comme la Tour Ronde.",
+ "item.tinderbox.name": "le Briquet",
+ "item.tinderbox.names": [
+  "briquet",
+  "le briquet",
+  "vieux briquet",
+  "le vieux briquet"
+ ],
+ "item.tinderbox.description": "Le Briquet. Bats le briquet une fois, et les chiens accourent. Personne ne peut enfermer une histoire quand il est là – il est libre.",
+ "item.tinderbox.here": "Un vieux briquet traîne par terre.",
+ "item.princess.name": "la princesse",
+ "item.princess.names": [
+  "princesse",
+  "la princesse"
+ ],
+ "item.princess.description": "La princesse du château de cuivre. Le roi la garde enfermée, car une diseuse de bonne aventure a dit qu'elle épouserait un simple soldat.",
+ "item.princess.here": "Une princesse regarde tristement par une fenêtre de cuivre.",
+ "item.cloudsign.name": "l'écriteau",
+ "item.cloudsign.names": [
+  "écriteau",
+  "l'écriteau",
+  "pancarte",
+  "la pancarte"
+ ],
+ "item.cloudsign.description": "Un grand écriteau doré : LE ROYAUME DES NUAGES. TOUTES LES HISTOIRES APPARTIENNENT AU PRINCE. LES PERSONNES NON AUTORISÉES PAIENT UN ABONNEMENT MENSUEL.",
+ "item.cloudsign.here": "Un grand écriteau se dresse au bord de la route.",
+ "item.wife.name": "la femme du géant",
+ "item.wife.names": [
+  "femme du géant",
+  "la femme du géant",
+  "géante",
+  "la géante",
+  "la femme",
+  "femme"
+ ],
+ "item.wife.description": "La femme du géant, haute comme un clocher, mais avec un visage bienveillant. Elle soupire en balayant.",
+ "item.wife.here": "La femme du géant balaie les marches.",
+ "item.hen.name": "la poule",
+ "item.hen.names": [
+  "poule",
+  "la poule",
+  "poule aux œufs d'or",
+  "la poule aux œufs d'or"
+ ],
+ "item.hen.description": "Une poule qui pond des œufs d'or. Elle a l'air de s'ennuyer.",
+ "item.hen.here": "Une poule est installée dans un panier sur la table.",
+ "item.giant.name": "le géant",
+ "item.giant.names": [
+  "géant",
+  "le géant",
+  "au géant"
+ ],
+ "item.giant.description": "Le géant, grand comme une colline. Il renifle et renifle. « Hum-hum-hum, je sens la chair d'un petit robot ! »",
+ "item.giant.here": "Le géant est assis à table et renifle l'air.",
+ "item.goose.name": "l'Oie d'Or",
+ "item.goose.names": [
+  "oie d'or",
+  "l'oie d'or",
+  "oie",
+  "l'oie"
+ ],
+ "item.goose.description": "L'Oie d'Or. Ses plumes brillent comme le soleil, et quiconque la touche reste collé à elle – c'est ainsi qu'elle garde ce qui est à elle. Elle est privée.",
+ "item.goose.here": "Dans une cage dorée près du coude du géant se trouve une oie d'or.",
+ "item.duckling.name": "le vilain petit canard",
+ "item.duckling.names": [
+  "vilain petit canard",
+  "le vilain petit canard",
+  "petit canard",
+  "le petit canard",
+  "l'oiseau",
+  "oiseau"
+ ],
+ "item.duckling.description": "Un grand vilain petit canard gris. Les autres canards ne veulent pas jouer avec lui.",
+ "item.duckling.here": "Un grand oiseau gris est assis tout seul au bord de l'eau.",
+ "item.thumbelina.name": "la Petite Poucette",
+ "item.thumbelina.names": [
+  "petite poucette",
+  "la petite poucette",
+  "poucette",
+  "la toute petite fille",
+  "toute petite fille"
+ ],
+ "item.thumbelina.description": "La Petite Poucette, pas plus grande qu'un pouce. Elle voudrait partir en bateau, mais une feuille de nénuphar n'est pas un bateau.",
+ "item.thumbelina.here": "Une fillette pas plus grande que ton pouce est assise sur une feuille de nénuphar.",
+ "item.mermaid.name": "la petite sirène",
+ "item.mermaid.names": [
+  "petite sirène",
+  "la petite sirène",
+  "sirène",
+  "la sirène"
+ ],
+ "item.mermaid.description": "La petite sirène. Elle ouvre la bouche pour parler, mais aucun son n'en sort. La sorcière des mers lui a pris sa voix.",
+ "item.mermaid.here": "Une petite sirène est assise sur le rocher et regarde les vagues.",
+ "item.pearl.name": "la perle",
+ "item.pearl.names": [
+  "perle",
+  "la perle",
+  "la perle blanche",
+  "perle blanche"
+ ],
+ "item.pearl.description": "Une grosse perle blanche. Quand tu la tiens, tu peux respirer sous l'eau.",
+ "item.pearl.here": "Une perle brille dans le sable.",
+ "item.harp.name": "la harpe des mers",
+ "item.harp.names": [
+  "harpe des mers",
+  "la harpe des mers",
+  "harpe",
+  "la harpe",
+  "harpe d'or"
+ ],
+ "item.harp.description": "Une harpe d'or venue du fond de la mer. Sa musique est si belle que quiconque l'entend s'endort.",
+ "item.harp.here": "Une harpe d'or repose sur le rocher.",
+ "item.seawitch.name": "la sorcière des mers",
+ "item.seawitch.names": [
+  "sorcière des mers",
+  "la sorcière des mers",
+  "sorcière",
+  "la sorcière"
+ ],
+ "item.seawitch.description": "La sorcière des mers, vaniteuse comme un paon. À son cou pend un coquillage où chante une petite voix. « Je donnerais tout pour des habits plus beaux que ceux de tout le monde, » soupire-t-elle.",
+ "item.seawitch.here": "La sorcière des mers se prélasse parmi ses anguilles.",
+ "item.shell.name": "le coquillage chantant",
+ "item.shell.names": [
+  "coquillage chantant",
+  "le coquillage chantant",
+  "coquillage",
+  "le coquillage"
+ ],
+ "item.shell.description": "Un coquillage qui contient la voix de la petite sirène.",
+ "item.shell.here": "Un coquillage chante doucement sur le fond de la mer.",
+ "item.emperor.name": "l'empereur",
+ "item.emperor.names": [
+  "empereur",
+  "l'empereur"
+ ],
+ "item.emperor.description": "L'empereur dans ses plus beaux habits neufs. C'est du moins ce que tout le monde dit.",
+ "item.emperor.here": "L'empereur marche en tête du défilé.",
+ "item.tailors.name": "les deux tailleurs",
+ "item.tailors.names": [
+  "deux tailleurs",
+  "les deux tailleurs",
+  "tailleurs",
+  "les tailleurs",
+  "les tisserands",
+  "tisserands"
+ ],
+ "item.tailors.description": "Deux tailleurs rusés qui tissent sur un métier où il n'y a rien. « La plus belle étoffe du monde, » disent-ils. « Seules les personnes intelligentes peuvent la voir. »",
+ "item.tailors.here": "Deux tailleurs tissent avec ardeur sur un métier vide.",
+ "item.cloth.name": "l'étoffe invisible",
+ "item.cloth.names": [
+  "étoffe invisible",
+  "l'étoffe invisible",
+  "étoffe",
+  "l'étoffe",
+  "rouleau",
+  "le rouleau"
+ ],
+ "item.cloth.description": "Un rouleau de la plus belle étoffe invisible. Il ressemble exactement à rien du tout.",
+ "item.cloth.here": "Un rouleau vide – d'étoffe invisible – est posé sur le banc.",
+ "item.lamp.name": "la lampe à huile",
+ "item.lamp.names": [
+  "lampe à huile",
+  "la lampe à huile",
+  "vieille lampe",
+  "la vieille lampe",
+  "lampe merveilleuse",
+  "lampe",
+  "la lampe"
+ ],
+ "item.lamp.description": "Une vieille lampe à huile poussiéreuse. Elle aurait bien besoin d'être frottée.",
+ "exit.throne.hall.names": [
+  "dehors",
+  "la grande salle",
+  "grande salle"
+ ],
+ "exit.throne.hall.here": "De grandes portes mènent à la grande salle.",
+ "exit.throne.balcony.names": [
+  "les portes du balcon",
+  "portes du balcon"
+ ],
+ "exit.throne.balcony.here": "De hautes portes mènent au balcon.",
+ "exit.hall.throne.names": [
+  "la porte du trône",
+  "porte du trône"
+ ],
+ "exit.hall.throne.here": "Des portes dorées mènent à la salle du trône.",
+ "exit.hall.kitchen.names": [
+  "la porte de la cuisine",
+  "porte de la cuisine"
+ ],
+ "exit.hall.kitchen.here": "Une porte qui sent la pâtisserie mène à la cuisine.",
+ "exit.hall.library.names": [
+  "la porte de la bibliothèque",
+  "porte de la bibliothèque"
+ ],
+ "exit.hall.library.here": "Une porte de chêne mène à la bibliothèque.",
+ "exit.hall.guestroom.names": [
+  "la porte rose",
+  "porte rose"
+ ],
+ "exit.hall.guestroom.here": "Une porte rose mène à la chambre d'amis.",
+ "exit.hall.spinroom.names": [
+  "en haut",
+  "l'escalier",
+  "monte",
+  "escalier"
+ ],
+ "exit.hall.spinroom.here": "Un escalier en colimaçon monte dans la tour.",
+ "exit.hall.courtyard.names": [
+  "dehors",
+  "la porte du château",
+  "porte du château"
+ ],
+ "exit.hall.courtyard.here": "La porte du château mène dehors, dans la cour.",
+ "exit.kitchen.hall.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.kitchen.hall.here": "La porte ramène à la grande salle.",
+ "exit.library.hall.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.library.hall.here": "La porte ramène à la grande salle.",
+ "exit.guestroom.hall.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.guestroom.hall.here": "La porte ramène à la grande salle.",
+ "exit.spinroom.hall.names": [
+  "en bas",
+  "retour"
+ ],
+ "exit.spinroom.hall.here": "L'escalier redescend vers la grande salle.",
+ "exit.courtyard.hall.names": [
+  "dedans",
+  "le château",
+  "la porte du château",
+  "château",
+  "porte du château"
+ ],
+ "exit.courtyard.hall.here": "La porte du château mène à l'intérieur, dans la grande salle.",
+ "exit.courtyard.garden.names": [
+  "le portillon",
+  "portillon"
+ ],
+ "exit.courtyard.garden.here": "Un petit portillon mène au jardin du château.",
+ "exit.courtyard.village.names": [
+  "la grande porte",
+  "le pont levis",
+  "grande porte",
+  "pont levis"
+ ],
+ "exit.courtyard.village.here": "Le pont-levis descend vers le village.",
+ "exit.courtyard.well.names": [
+  "en bas",
+  "la corde",
+  "corde"
+ ],
+ "exit.courtyard.well.here": "La corde pend dans le puits.",
+ "exit.garden.courtyard.names": [
+  "retour",
+  "le portillon",
+  "portillon"
+ ],
+ "exit.garden.courtyard.here": "Le portillon ramène à la cour.",
+ "exit.garden.cloudtop.names": [
+  "en haut",
+  "grimper"
+ ],
+ "exit.garden.cloudtop.here": "Tu pourrais grimper le long du haricot.",
+ "exit.village.courtyard.names": [
+  "le château",
+  "le pont levis",
+  "château",
+  "pont levis"
+ ],
+ "exit.village.courtyard.here": "La route monte vers le château.",
+ "exit.village.smithy.names": [
+  "la porte de la forge",
+  "porte de la forge"
+ ],
+ "exit.village.smithy.here": "Des étincelles jaillissent de la porte ouverte de la forge.",
+ "exit.village.forest_edge.names": [
+  "la route du bois",
+  "le chemin du bois",
+  "route du bois",
+  "chemin du bois"
+ ],
+ "exit.village.forest_edge.here": "Un chemin mène vers le bois sombre.",
+ "exit.village.bridge.names": [
+  "la route de la rivière",
+  "route de la rivière"
+ ],
+ "exit.village.bridge.here": "Une route descend vers la rivière et le pont.",
+ "exit.village.harbor.names": [
+  "la route de la mer",
+  "la route du port",
+  "route de la mer",
+  "route du port"
+ ],
+ "exit.village.harbor.here": "Une route descend vers la mer et le port.",
+ "exit.smithy.village.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.smithy.village.here": "La porte ramène au village.",
+ "exit.well.courtyard.names": [
+  "en haut",
+  "remonte"
+ ],
+ "exit.well.courtyard.here": "La corde pend d'en haut.",
+ "exit.well.meadow.names": [
+  "la fente",
+  "la lumière",
+  "fente",
+  "lumière"
+ ],
+ "exit.well.meadow.here": "De la lumière filtre par une fente entre les pierres.",
+ "exit.meadow.well.names": [
+  "retour",
+  "la fente",
+  "fente"
+ ],
+ "exit.meadow.well.here": "La fente entre les pierres ramène dans le puits.",
+ "exit.meadow.holle.names": [
+  "la porte de la maison",
+  "porte de la maison"
+ ],
+ "exit.meadow.holle.here": "Au bout du pré se trouve une maisonnette.",
+ "exit.holle.meadow.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.holle.meadow.here": "La porte ramène au pré.",
+ "exit.forest_edge.village.names": [
+  "retour",
+  "la route du village",
+  "route du village"
+ ],
+ "exit.forest_edge.village.here": "Le chemin ramène au village.",
+ "exit.forest_edge.deep_forest.names": [
+  "dedans",
+  "dans le bois",
+  "le sentier",
+  "sentier"
+ ],
+ "exit.forest_edge.deep_forest.here": "Le sentier s'enfonce dans le bois sombre.",
+ "exit.deep_forest.forest_edge.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.deep_forest.forest_edge.here": "Un sentier ressort du bois.",
+ "exit.deep_forest.grandma.names": [
+  "le sentier de grand mère",
+  "sentier de grand mère"
+ ],
+ "exit.deep_forest.grandma.here": "Un sentier mène à la maison de grand-mère.",
+ "exit.deep_forest.gingerbread.names": [
+  "le sentier sucré",
+  "sentier sucré"
+ ],
+ "exit.deep_forest.gingerbread.here": "Un sentier qui sent le pain d'épice serpente entre les arbres.",
+ "exit.deep_forest.mine.names": [
+  "le sentier pierreux",
+  "sentier pierreux"
+ ],
+ "exit.deep_forest.mine.here": "Un sentier pierreux mène à une mine.",
+ "exit.deep_forest.thornhedge.names": [
+  "le sentier des roses",
+  "sentier des roses"
+ ],
+ "exit.deep_forest.thornhedge.here": "Un sentier envahi de roses mène à une haie d'épines.",
+ "exit.deep_forest.rapunzel.names": [
+  "le sentier de la tour",
+  "sentier de la tour"
+ ],
+ "exit.deep_forest.rapunzel.here": "Un sentier mène à une haute tour.",
+ "exit.deep_forest.clearing.names": [
+  "la lueur du feu",
+  "la fumée",
+  "lueur du feu",
+  "fumée"
+ ],
+ "exit.deep_forest.clearing.here": "La lueur d'un feu vacille entre les arbres.",
+ "exit.deep_forest.rabbit.names": [
+  "le sentier du lapin",
+  "le sentier du chêne",
+  "sentier du lapin",
+  "sentier du chêne"
+ ],
+ "exit.deep_forest.rabbit.here": "Un sentier étroit mène à un vieux chêne.",
+ "exit.grandma.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.grandma.deep_forest.here": "La porte ramène dans le bois.",
+ "exit.gingerbread.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.gingerbread.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.mine.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.mine.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.thornhedge.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.thornhedge.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.clearing.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.clearing.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.rapunzel.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.rapunzel.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "en haut",
+  "les cheveux",
+  "cheveux"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Les cheveux d'or de Raiponce pendent comme une corde.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "en bas",
+  "retour"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Les cheveux de Raiponce pendent par la fenêtre.",
+ "exit.rabbit.deep_forest.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.rabbit.deep_forest.here": "Le sentier ramène dans le bois.",
+ "exit.rabbit.hall_of_doors.names": [
+  "en bas",
+  "dans le trou",
+  "le trou",
+  "trou"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Le terrier descend, descend, descend.",
+ "exit.hall_of_doors.rabbit.names": [
+  "en haut",
+  "retour"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Tout là-haut, tu vois un petit rond de jour.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "la toute petite porte",
+  "la petite porte",
+  "toute petite porte",
+  "petite porte"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "Une toute petite porte derrière le rideau.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "retour",
+  "la toute petite porte",
+  "toute petite porte"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "La toute petite porte ramène à la salle des portes.",
+ "exit.alice_garden.tea_party.names": [
+  "le sentier du thé",
+  "sentier du thé"
+ ],
+ "exit.alice_garden.tea_party.here": "Un sentier mène à une longue table dressée pour le thé.",
+ "exit.alice_garden.croquet.names": [
+  "l'arche de la haie",
+  "l'arche de cœur",
+  "arche de la haie",
+  "arche de cœur"
+ ],
+ "exit.alice_garden.croquet.here": "Une arche dans la haie mène au terrain de croquet.",
+ "exit.tea_party.alice_garden.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.tea_party.alice_garden.here": "Le sentier ramène au jardin.",
+ "exit.croquet.alice_garden.names": [
+  "retour",
+  "l'arche",
+  "arche"
+ ],
+ "exit.croquet.alice_garden.here": "L'arche ramène au jardin.",
+ "exit.croquet.garden.names": [
+  "à travers le miroir",
+  "le grand miroir",
+  "à la maison",
+  "grand miroir"
+ ],
+ "exit.croquet.garden.here": "Le grand miroir montre le jardin du château, à la maison.",
+ "exit.bridge.village.names": [
+  "retour",
+  "la route du village",
+  "route du village"
+ ],
+ "exit.bridge.village.here": "La route ramène au village.",
+ "exit.bridge.hollow_tree.names": [
+  "traverse le pont",
+  "l'autre rive",
+  "traverser",
+  "autre rive"
+ ],
+ "exit.bridge.hollow_tree.here": "Le pont traverse la rivière.",
+ "exit.hollow_tree.bridge.names": [
+  "retour",
+  "le pont",
+  "pont"
+ ],
+ "exit.hollow_tree.bridge.here": "La route ramène au pont.",
+ "exit.hollow_tree.chamber1.names": [
+  "en bas",
+  "dans l'arbre",
+  "le trou",
+  "trou"
+ ],
+ "exit.hollow_tree.chamber1.here": "Le trou dans l'arbre descend dans l'obscurité.",
+ "exit.hollow_tree.copper_castle.names": [
+  "la route de cuivre",
+  "la route",
+  "route de cuivre",
+  "route"
+ ],
+ "exit.hollow_tree.copper_castle.here": "Une route mène à un château de cuivre étincelant.",
+ "exit.chamber1.hollow_tree.names": [
+  "en haut",
+  "retour"
+ ],
+ "exit.chamber1.hollow_tree.here": "Le chemin remonte vers l'arbre.",
+ "exit.chamber1.chamber2.names": [
+  "plus loin",
+  "la porte suivante",
+  "suivante",
+  "porte suivante"
+ ],
+ "exit.chamber1.chamber2.here": "Une porte mène à la salle suivante.",
+ "exit.chamber2.chamber1.names": [
+  "retour"
+ ],
+ "exit.chamber2.chamber1.here": "La porte ramène à la première salle.",
+ "exit.chamber2.chamber3.names": [
+  "plus loin",
+  "la porte suivante",
+  "suivante",
+  "porte suivante"
+ ],
+ "exit.chamber2.chamber3.here": "Une porte mène à la salle suivante.",
+ "exit.chamber3.chamber2.names": [
+  "retour"
+ ],
+ "exit.chamber3.chamber2.here": "La porte ramène à la deuxième salle.",
+ "exit.copper_castle.hollow_tree.names": [
+  "retour"
+ ],
+ "exit.copper_castle.hollow_tree.here": "La route ramène à l'arbre creux.",
+ "exit.cloudtop.garden.names": [
+  "en bas",
+  "descends"
+ ],
+ "exit.cloudtop.garden.here": "Le haricot redescend vers le jardin du château.",
+ "exit.cloudtop.giant_gate.names": [
+  "la route des nuages",
+  "la route blanche",
+  "route des nuages",
+  "route blanche"
+ ],
+ "exit.cloudtop.giant_gate.here": "La route blanche mène au château du géant.",
+ "exit.giant_gate.cloudtop.names": [
+  "retour",
+  "la route",
+  "route"
+ ],
+ "exit.giant_gate.cloudtop.here": "La route ramène au haricot.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "dedans",
+  "par la porte"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "La porte gigantesque mène à l'intérieur.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "dehors",
+  "retour"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "Le chemin vers la sortie, vers la porte.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "la grande porte",
+  "grande porte"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "Une porte gigantesque mène à la salle du géant.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "retour",
+  "dehors"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "La porte ramène à la cuisine.",
+ "exit.harbor.village.names": [
+  "retour",
+  "la route du village",
+  "route du village"
+ ],
+ "exit.harbor.village.here": "La route remonte vers le village.",
+ "exit.harbor.beach.names": [
+  "le sable",
+  "le chemin de la plage",
+  "sable",
+  "chemin de la plage"
+ ],
+ "exit.harbor.beach.here": "Un chemin le long de la côte mène à la plage.",
+ "exit.harbor.city.names": [
+  "la porte de la ville",
+  "la route de la ville",
+  "porte de la ville",
+  "route de la ville"
+ ],
+ "exit.harbor.city.here": "La route mène à la ville de l'empereur.",
+ "exit.beach.harbor.names": [
+  "retour"
+ ],
+ "exit.beach.harbor.here": "Le chemin de la plage ramène au port.",
+ "exit.beach.sea_cave.names": [
+  "dans la mer",
+  "dans l'eau",
+  "la mer",
+  "sous l'eau",
+  "mer"
+ ],
+ "exit.beach.sea_cave.here": "Les vagues déferlent. Quelque part tout au fond se trouve la grotte de la sorcière des mers.",
+ "exit.sea_cave.beach.names": [
+  "en haut",
+  "retour"
+ ],
+ "exit.sea_cave.beach.here": "Tout là-haut, la lumière scintille sur les vagues.",
+ "exit.city.harbor.names": [
+  "retour",
+  "la route du port",
+  "route du port"
+ ],
+ "exit.city.harbor.here": "La route ramène au port.",
+ "exit.city.desert.names": [
+  "la porte du désert",
+  "la route du désert",
+  "porte du désert",
+  "route du désert"
+ ],
+ "exit.city.desert.here": "Une porte dans le rempart donne sur le désert.",
+ "exit.desert.city.names": [
+  "retour"
+ ],
+ "exit.desert.city.here": "Les remparts de la ville tremblent derrière toi dans la chaleur.",
+ "exit.desert.aladdin_cave.names": [
+  "dedans",
+  "la dune",
+  "dune"
+ ],
+ "exit.desert.aladdin_cave.here": "Une caverne s'ouvre dans le flanc d'une dune.",
+ "exit.aladdin_cave.desert.names": [
+  "dehors",
+  "retour"
+ ],
+ "exit.aladdin_cave.desert.here": "Le chemin vers la sortie, vers le désert.",
+ "say.apples_fall": "Tu secoues le pommier, et les pommes pleuvent. « Merci ! » soupirent les branches.",
+ "say.balcony_locked": "« Pas encore, » dit le roi. « Apporte-moi d'abord les trois trésors : le Miroir, le Briquet et l'Oie d'Or. »",
+ "say.ball_taken": "Tu ramasses la balle d'or. « Garde-la, » dit Raiponce. « Quelqu'un l'a oubliée ici. Une histoire de grenouille. »",
+ "say.beans_grow": "Tu enfonces les haricots dans la terre meuble. Le sol gronde – et dans un craquement, un haricot géant jaillit vers le ciel, toujours plus haut, jusqu'à disparaître dans les nuages !",
+ "say.beds_shaken": "Tu secoues les édredons par la fenêtre, les plumes volent – et en bas dans le monde, il se met à neiger. « Quelle aide précieuse tu es, » dit Dame Holle, et quand tu repasses la porte, une pluie d'or tombe autour de toi.",
+ "say.book_read": "Tu feuillettes les pages. « Il était une fois… » – puis les mots s'effacent. Sur une page blanche, quelqu'un a griffonné : « Propriété du Royaume des Nuages. » Il faut sauver les histoires !",
+ "say.cant_breathe": "Tu ne peux pas aller dans la mer. Il te faut quelque chose pour respirer.",
+ "say.cat_1": "« Ici, tout le monde est fou, » dit le sourire dans l'air. « Je suis fou. Tu es folle. » « Comment sais-tu que je suis folle ? » « Tu dois l'être, sinon tu ne serais pas venue ici. »",
+ "say.cat_2": "Le sourire flotte à côté de toi. « Si tu ne sais pas où tu veux aller, peu importe le chemin que tu prends. »",
+ "say.cat_3": "« De plus en plus curieux, » dit le sourire du Chat du Cheshire.",
+ "say.cat_4": "Le Chat du Cheshire apparaît, la queue en premier. « La reine veut ta tête, » dit-il gaiement. « Elle veut la tête de tout le monde. »",
+ "say.cat_queen": "Un sourire apparaît dans l'air, puis le reste d'un chat. « Tu veux le miroir de la reine, » dit le Chat du Cheshire. « Mais attention aux roses. Elle déteste les roses blanches. » Puis le chat s'efface, et seul le sourire reste.",
+ "say.cook_cake": "« Oh, Emkay ! » dit la cuisinière. « Tu veux bien porter ce gâteau au miel à grand-mère, dans le bois ? Le Petit Chaperon rouge n'est jamais venue le chercher. » Elle pose un gâteau au miel sur la table.",
+ "say.daughter_name": "Tu chuchotes le nom que tu as entendu dans le bois. La fille du meunier se redresse : « Tu t'appellerais… Grigrigredinmenufretin ? » Avec un cri, un petit bonhomme apparaît, tape du pied si fort qu'il passe à travers le plancher, et disparaît. Là où il se tenait, il y a une bobine de fil d'or.",
+ "say.daughter_sad": "« Il file la paille en or pour moi, » sanglote la fille du meunier, « mais maintenant il veut tout. Si seulement je connaissais son nom ! »",
+ "say.dog1_blocks": "Le chien aux yeux grands comme des tasses à thé grogne. Il ne te laisse pas passer.",
+ "say.dog1_calm": "Tu étends le tablier. Le chien aux yeux grands comme des tasses à thé saute dessus, se roule en boule et remue la queue.",
+ "say.dog2_blocks": "Le chien aux yeux grands comme des meules grogne. Il ne te laisse pas passer.",
+ "say.dog2_calm": "Tu étends le tablier. Le chien aux yeux grands comme des meules s'y couche et soupire d'aise.",
+ "say.dog3_calm": "Tu étends le tablier. Le chien aux yeux grands comme la Tour Ronde te regarde longuement – puis il se couche sur le tablier et pose la tête sur ses pattes.",
+ "say.door_tiny": "La petite porte est bien trop petite pour toi. Tu n'y passes même pas le bras.",
+ "say.drink_me": "Tu bois au flacon. Ça a le goût de tarte aux cerises, de crème anglaise et de pain grillé – et tu rapetisses, rapetisses, jusqu'à ne pas être plus grande que la toute petite porte.",
+ "say.duckling_swan": "Tu regardes le reflet du vilain petit canard dans l'eau. « Regarde, » dis-tu. Le petit canard regarde – et voit un magnifique cygne blanc. Il tend son long cou et s'envole rejoindre les autres.",
+ "say.emperor_truth": "Tout le monde acclame les habits neufs de l'empereur. Tu regardes bien – et comme tu es une robot honnête, tu dis ce que tu vois : « Mais il n'a rien sur lui ! » Silence. Puis un petit garçon rit, et puis tout le monde rit. L'empereur rougit, mais garde la tête haute et continue de marcher.",
+ "say.forest_dark": "Le bois sombre est noir comme de l'encre. Sans lumière, tu n'y entres pas.",
+ "say.gate_shut": "La porte est bien trop grande pour être ouverte. Tu frappes, mais personne ne répond.",
+ "say.genie": "Tu frottes la lampe. De la fumée s'en échappe, et un génie bleu gigantesque jaillit du bec. « Trois vœux, maîtresse ! » « Je souhaite que tu sois libre, » dis-tu. Le génie te fixe – puis il rit, rit, et s'envole au-dessus des dunes en criant : « Libre ! Personne ne souhaite jamais ça ! »",
+ "say.giant_sleeps": "Tu pinces les cordes de la harpe des mers. La musique emplit la salle comme les vagues sur la plage. Le géant bâille… et bâille… et sa tête tombe sur la table avec fracas. Il ronfle comme le tonnerre.",
+ "say.girl_bread": "Tu donnes le pain chaud à la petite fille aux allumettes. Elle le serre contre elle et, pour la première fois, elle sourit. « Alors ce soir je n'aurai pas besoin d'allumer d'allumettes, » dit-elle. Dans le vieux conte, elle mourait de froid – mais pas dans celui-ci.",
+ "say.glass_dull": "Tu ne vois que toi dans le miroir. Il manque quelque chose pour qu'il fonctionne.",
+ "say.glass_home": "Tu sors du vieux miroir accroché au mur du jardin, de retour au jardin du château. Le Miroir du Conteur est en sécurité avec toi.",
+ "say.goat_troll": "Tu lâches le bouc. Il baisse ses cornes recourbées et charge sur le pont. Trip, trap, trip, trap – BOUM ! Le troll s'envole et atterrit loin dans la rivière. Le bouc broute l'herbe sur l'autre rive et refuse de revenir.",
+ "say.goose_stuck": "« HUM-HUM-HUM ! » rugit le géant en frappant la table du poing. Tu fais un bond en arrière. L'oie reste où elle est.",
+ "say.goose_taken": "Tu ouvres la cage dorée et tu en sors l'Oie d'Or. Elle se blottit, contente, dans tes bras. D'un coin monte une voix furieuse : « C'est MON oie ! Je l'ai achetée ! J'ai un reçu ! » – mais le géant ne fait que ronfler.",
+ "say.hair_down": "« Raiponce, Raiponce, descends-moi tes cheveux ! » cries-tu. Et une longue tresse d'or descend jusqu'au sol.",
+ "say.hans_1": "Jean le Maladroit trébuche sur son propre câble. « Tout va bien ! Tout va bien ! »",
+ "say.hans_2": "« Père dit que je serai roi un jour, » dit Jean. « Mais je n'arrive même pas à mettre mon écran dans le bon sens. »",
+ "say.hans_3": "« Tout le monde m'appelle Jean le Maladroit, » dit-il. « Mais dans le vieux conte, c'est Jean qui gagne à la fin. Non ? »",
+ "say.hans_4": "L'écran de Jean affiche un petit cercle qui tourne pendant un moment. « Pardon. Je réfléchis. »",
+ "say.hans_5": "« Toi, tu sais tout faire, Emkay, » dit Jean. « Moi, je ne sais faire que des choses bizarres. Mais les choses bizarres, ça sert parfois ! »",
+ "say.hans_clog": "« Et voici un vieux sabot ! » dit Jean fièrement. « Il n'a pas de lanière, mais il flotte à merveille. Je l'ai essayé dans les douves. Et puis je suis tombé dedans. »",
+ "say.hans_crow": "Jean fouille dans ses poches. « J'ai aussi trouvé un corbeau ! Tout le monde dit qu'il ne sert à rien. Il ne connaît qu'un mot. » Un corbeau se pose sur la margelle du puits. « Croa ! »",
+ "say.hans_goat": "« Oh ! Emkay ! » L'écran de Jean le Maladroit s'allume. Il trébuche en avant et manque de tomber dans le puits. « Tu pars à l'aventure ? Prends mon bouc ! Personne d'autre n'en veut. Il renverse tout. »",
+ "say.hans_more": "« J'ai aussi de la boue, » dit Jean, « mais tu n'en veux sûrement pas. »",
+ "say.hatter_crow": "Tu lèves le corbeau. « Croa ! » dit le corbeau. Le Chapelier le fixe. « Un corbeau ! Un corbeau comme un bureau – parce que tous les deux… croa ! Croa ! » Il rit si fort qu'il tombe de sa chaise. « Tiens, un cadeau, » halète-t-il, et il fait glisser un pot de peinture rouge sur la table. Le corbeau se pose sur son chapeau et y reste.",
+ "say.hedge_opens": "Pendant que tu regardes la haie, les boutons s'ouvrent en cent roses, et les épines s'écartent. Cent ans sont passés. Quelque part à l'intérieur, tout un château bâille et se réveille – et quelqu'un se plaint que la bouillie a refroidi.",
+ "say.hen_look": "La poule pond un œuf d'or, le regarde et bâille. « Laisse tomber, » caquette-t-elle. « C'est l'oie qu'il te faut. »",
+ "say.hint_balcony": "Rapporte les trois trésors dans la salle du trône et sors sur le balcon !",
+ "say.hint_beans": "L'Oie d'Or est là-haut dans les nuages. Il te faut quelque chose qui pousse très haut.",
+ "say.hint_bottle": "Dans la salle des portes : prends le flacon et utilise-le.",
+ "say.hint_cloth": "Dans la grotte de la sorcière des mers, utilise l'étoffe sur la sorcière des mers.",
+ "say.hint_crow": "Le Chapelier a une devinette : pourquoi un corbeau ressemble-t-il à un bureau ?",
+ "say.hint_crow_2": "Jean a encore des choses dans ses poches. Regarde-le encore.",
+ "say.hint_dark": "Le bois sombre est noir comme de l'encre.",
+ "say.hint_dogs": "Trois chiens gardent les salles sous l'arbre.",
+ "say.hint_dogs_2": "Utilise le tablier sur chaque chien.",
+ "say.hint_giant": "Le géant garde l'oie. Il te faut quelque chose pour l'endormir.",
+ "say.hint_goat": "Sous le pont de la rivière vit un troll. Les trolls ont peur des boucs.",
+ "say.hint_goat_2": "Jean a un bouc. Regarde Jean dans la cour.",
+ "say.hint_gold": "La gentille Dame Holle vit au fond du puits.",
+ "say.hint_goose": "Prends l'oie pendant que le géant dort.",
+ "say.hint_harp": "Dans la salle du géant, utilise la harpe sur le géant.",
+ "say.hint_hatter": "Le Chapelier adorerait une réponse à sa devinette.",
+ "say.hint_hatter_2": "Au thé des fous, dis : utilise le corbeau sur le chapelier.",
+ "say.hint_holle": "Dans la maisonnette de Dame Holle : utilise les édredons. (Un petit bonhomme dans le bois connaît une autre façon d'obtenir quelque chose en or.)",
+ "say.hint_lantern": "Le forgeron du village a une lanterne.",
+ "say.hint_mermaid": "La petite sirène de la plage a perdu sa voix. Regarde-la.",
+ "say.hint_mirror": "Regarde la reine, prends le miroir et rentre à travers le grand miroir.",
+ "say.hint_plant": "Les haricots magiques ont besoin d'une bonne terre.",
+ "say.hint_plant_2": "Au jardin du château, utilise les haricots sur le carré de terre.",
+ "say.hint_queen": "Maintenant, la Reine de Cœur est peut-être de meilleure humeur.",
+ "say.hint_rabbit": "Suis le lapin blanc – il vit sous un vieux chêne dans le bois sombre.",
+ "say.hint_rope": "Le vieil homme du village vend des haricots magiques – contre quelque chose en or. Il y a de l'or au fond du puits.",
+ "say.hint_roses": "La Reine de Cœur déteste les roses blanches.",
+ "say.hint_roses_2": "Au jardin des merveilles, dis : utilise la peinture sur les rosiers.",
+ "say.hint_seawitch": "La sorcière des mers a la voix de la sirène. Elle ferait tout pour de beaux habits.",
+ "say.hint_seller": "Au village, utilise l'or sur le vendeur de haricots.",
+ "say.hint_shell": "Utilise le coquillage sur la petite sirène.",
+ "say.hint_start": "Le roi a besoin de trois trésors : le Miroir du Conteur, le Briquet et l'Oie d'Or.",
+ "say.hint_tailors": "Regarde les tailleurs dans la ville de l'empereur.",
+ "say.hint_tinderbox": "Prends le briquet dans la troisième salle.",
+ "say.hint_treasures": "Commence au château. Va voir Jean le Maladroit dans la cour et la forge au village.",
+ "say.hint_troll": "Le troll sous le pont ne te laisse pas passer.",
+ "say.hint_troll_2": "Au pont, dis : utilise le bouc sur le troll.",
+ "say.hint_well": "Prends la corde à la forge, et utilise la corde sur le puits dans la cour.",
+ "say.hint_wife": "Regarde la femme du géant devant la porte.",
+ "say.hint_witch": "La sorcière près de l'arbre creux veut quelque chose dans l'arbre.",
+ "say.hint_witch_2": "Regarde la sorcière près de l'arbre creux.",
+ "say.king_1": "« Quand j'étais jeune, » dit le roi, « mes yeux étaient les plus brillants du pays. » Ses pixels clignotent.",
+ "say.king_2": "« Jean est plein de bonne volonté, » soupire le roi. « Il trébuche juste sur tout. Surtout sur lui-même. »",
+ "say.king_3": "« Ne fais pas confiance au Prince du Royaume des Nuages, » dit le roi. « Il promet tout et garde tout pour lui. »",
+ "say.king_look": "Les yeux de pixels du roi Mark Premier clignent. « Trois trésors, Emkay. Le Miroir est là où tout est à l'envers. Le Briquet est sous un arbre creux. Et l'Oie – l'Oie est là-haut dans les nuages. »",
+ "say.mermaid_pearl": "La petite sirène ne peut pas parler, mais elle te regarde, puis la mer, et montre sa gorge. Elle te glisse une perle dans la main et désigne les profondeurs : la grotte de la sorcière des mers.",
+ "say.mermaid_sings": "Tu donnes le coquillage à la petite sirène. Elle le porte à ses lèvres – et sa voix revient, claire comme une cloche. Elle chante de joie, et les vagues chantent avec elle. Puis elle te donne une harpe d'or venue du fond de la mer. « Sa musique endort tout le monde, » dit-elle. « Même les géants. »",
+ "say.no_beanstalk": "Tu ne peux pas grimper dans le ciel – pas sans quelque chose à escalader.",
+ "say.oven_bread": "« Sors-nous de là, sors-nous de là ! » crient les pains. Tu ouvres le four et tu les poses dans l'herbe, dorés et cuits à point.",
+ "say.pea_found": "Tu rampes sous les vingt matelas. Tout en bas, il y a un petit pois ! Pas étonnant que la dernière princesse ait si mal dormi.",
+ "say.prince_1": "« Pourquoi garder tes histoires chez toi, » dit le Prince du Royaume des Nuages, « quand je peux les garder pour toi ? Pour une petite somme mensuelle. »",
+ "say.prince_2": "« Signe ici, » dit la voix mielleuse du Prince. « Et ici. Et ici. Ne lis pas, c'est ennuyeux. »",
+ "say.prince_3": "« Je veux seulement écouter, » dit le Prince. « Tout. Tout le temps. »",
+ "say.prince_4": "« Le vieux roi Mark est dépassé, » dit le Prince. « Passe à moi ! »",
+ "say.prince_bridge": "Une lueur dorée vacille dans un coin, et une voix mielleuse dit : « Bonjour. Je suis le Prince du Royaume des Nuages. Ce troll travaille pour moi. Disons dix histoires par mois, et je te laisse passer ? »",
+ "say.prince_hello": "La lueur dorée s'allume. « Bienvenue au Royaume des Nuages ! » dit le Prince. « Tout ici est à moi. L'oie, la harpe, les histoires. Tu peux regarder. Regarder coûte un supplément. »",
+ "say.princess_free": "Tu bats le briquet – un, deux, trois coups. Whoosh ! Les trois chiens accourent, ouvrent grand les portes de cuivre, et la princesse sort au soleil. « Libre ! » rit-elle.",
+ "say.queen_angry": "« Des roses blanches ! » hurle la Reine de Cœur en montrant le jardin. « Qu'on leur coupe la tête ! Qu'on coupe la tête à tout le monde ! » Elle ne veut parler de rien d'autre.",
+ "say.queen_mirror": "La Reine de Cœur voit les roses rouges et sourit pour la première fois en cent ans. « Magnifique ! Magnifique ! Tu mérites un prix. » Elle jette un miroir dans l'herbe. « Il montre la vérité. Je ne le supporte pas. »",
+ "say.rabbit_look": "Le lapin blanc regarde sa montre. « Oh là là ! Oh là là ! Je vais être en retard ! » couine-t-il, et il plonge dans le terrier. Quelque part, un sourire apparaît dans l'air, sans chat : « Suis le lapin. Tout le monde le fait. »",
+ "say.redcap_lost": "« J'allais chez grand-mère, » dit le Petit Chaperon rouge, « et puis je suis tombée dans un trou et on m'a servi du thé. » Tu lui montres le chemin du retour. Elle te remercie et s'en va en sautillant retrouver la bonne histoire.",
+ "say.rope_tied": "Tu attaches la corde au puits et tu la laisses tomber dans le noir. Elle est assez longue – tout juste.",
+ "say.roses_painted": "Tu aides les cartes à peindre les roses blanches en rouge. En un rien de temps, chaque rosier est rouge comme le feu. « Sauvés ! » chuchotent les cartes.",
+ "say.rumpel_song": "Le petit bonhomme danse autour du feu en chantant : « Aujourd'hui je cuis, demain je brasse, et après je prends le rouet de la fille du meunier ! Oh, quelle chance que personne ne sache que je m'appelle Grigrigredinmenufretin ! » Tu retiens ce nom.",
+ "say.seawitch_cloth": "Tu déroules l'étoffe invisible. Les yeux de la sorcière des mers s'écarquillent. « La plus belle étoffe du monde ! Seules les personnes intelligentes peuvent la voir – et moi, je la vois ! » Elle te l'arrache et te donne le coquillage chantant. « Prends cette voix idiote. J'ai mieux maintenant. »",
+ "say.seller_gold": "Le vieil homme mord une pièce, hoche la tête et verse une poignée de haricots sur le bord de la fontaine. « Plante-les dans une bonne terre, » chuchote-t-il. « Et tiens-toi bien. »",
+ "say.seller_look": "« Haricots magiques, » chuchote le vieil homme. « Haricots magiques contre quelque chose en or. N'importe quoi, du moment que c'est en or. »",
+ "say.seller_thread": "Le vieil homme fait glisser le fil d'or entre ses doigts et sourit. « De l'or filé ! Ça ira. » Il verse une poignée de haricots sur le bord de la fontaine.",
+ "say.snow_wakes": "Tu te penches sur le cercueil de verre – et tu le heurtes du coude. Le cercueil vacille, le morceau de pomme sort de la gorge de Blanche-Neige, et elle ouvre les yeux. Les sept nains se mettent aussitôt à chanter.",
+ "say.tailors_cloth": "« Ah, une cliente de goût ! » disent les tailleurs. « Prends un rouleau de notre plus belle étoffe. Seules les personnes intelligentes peuvent la voir. » Ils te donnent un rouleau vide et échangent un clin d'œil.",
+ "say.thumbelina_boat": "Tu poses le vieux sabot sur l'eau. La Petite Poucette saute dedans, le vent gonfle une feuille en guise de voile, et elle part en riant vers les pays chauds. « Remercie Jean pour moi ! » crie-t-elle.",
+ "say.tinderbox_stuck": "Le grand chien grogne, du fond de sa poitrine. Tu laisses le briquet où il est.",
+ "say.tinderbox_taken": "Tu ramasses le vieux briquet. En remontant, tu entends la sorcière marmonner : « Qu'elle le garde. Il n'a jamais fait ce que je voulais. »",
+ "say.tower_high": "La tour n'a ni porte ni escalier. Seulement la fenêtre, tout là-haut.",
+ "say.troll_blocks": "« Qui trotte sur mon pont ? » rugit le troll en barrant le passage. Tu ne peux pas passer.",
+ "say.well_deep": "Le puits est bien trop profond pour y descendre sans corde.",
+ "say.wife_lets_in": "« Oh, une petite ! » dit la femme du géant. « Vite, entre avant que mon mari te sente. Il est d'une humeur épouvantable – le Prince lui fait garder cette oie jour et nuit. » Elle entrouvre la porte gigantesque juste assez.",
+ "say.witch_apron": "« Gentil robot, » grince la sorcière, et elle jette son tablier bleu à tes pieds. « Étends-le et pose les chiens dessus. Alors ils ne te mordront pas. »",
+ "say.witch_bone": "Quand la sorcière passe la main dans la cage pour tâter le doigt de Hansel, tu lui tends le long os fin. « Encore bien trop maigre ! » s'écrie-t-elle, et elle s'en va chercher plus de sucre. Pendant son absence, Hansel et Gretel se glissent hors de la cage et rentrent chez eux en courant, main dans la main.",
+ "say.wolf_cake": "Tu tends le gâteau au miel. Le loup l'engloutit d'une bouchée – et encore une, et encore une – et s'endort en ronflant profondément. La porte de l'armoire grince, et la vraie grand-mère en sort. « Merci, mon enfant ! Mais où est donc ma petite-fille ? »"
+}

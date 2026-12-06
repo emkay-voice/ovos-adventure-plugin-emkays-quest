@@ -1,0 +1,1611 @@
+{
+ "title": "Emkayren Bilaketa",
+ "names": [
+  "emkayren bilaketa",
+  "emkay's quest",
+  "ipuinen abentura",
+  "ipuinen herrialdea",
+  "mark erregea"
+ ],
+ "about": "Mark Lehena errege zaharra pixkanaka itzaltzen ari da, eta Ipuinen Herrialdeko ipuinak nahasten ari dira. Emkay gazteak hiru altxorrak aurkitu behar ditu ipuin liburu handiaren azken orria zuri geratu baino lehen.",
+ "intro": [
+  "Bazen behin, Ipuinen Herrialdeko erresuman, Mark Lehena izeneko errege zahar bat. Aurpegi obala zuen, argi txikiz egindako bi begi biribil eta pixel ñimiñoz egindako aho bat.",
+  "Baina orain erregearen argiek dir-dir egiten dute, eta ipuinak nahasten ari dira. Txanogorritxo eroen te-merienda batean agertu da, eta troll bat zubi okerraren azpira joan da bizitzera.",
+  "Okerrena: Hodeien Erresumako Printzeak istorio guztiak erosi eta itxi nahi ditu, berak bakarrik entzun ahal izateko.",
+  "—Emkay —dio erregeak, eta bere pixel begiek kliskatzen dute—. Gaztea eta ausarta zara, eta denetarik apur bat egiten dakizu. Aurkitu hiru altxorrak: Ipuin-kontalariaren Ispilua, Pindar-kutxa eta Urrezko Antzara. Ekarri niregana, eta gorde aske gure istorioak."
+ ],
+ "win": [
+  "Balkoira irteten zara Ispiluarekin, Pindar-kutxarekin eta Urrezko Antzararekin. Behean erresuma osoa dago bilduta: printzesak, ipotxak, erraldoiak, akerrak eta oso lokaztuta dagoen printze bat.",
+  "Ispiluak egia erakusten die guztiei, Pindar-kutxak hiru txakur handiei deitzen die, eta Antzarak pozez kantatzen du. Goian, Hodeien Erresumako Printzeak leihoa ixten du danbatekoz.",
+  "Mark Lehena erregearen begiek urteetan baino distira handiagoa dute. —Gure istorioak irekiak, askeak eta gureak dira berriro —dio, eta koroa bat jartzen dizu buruan. Ez da urrezkoa. Irekia da, denek ikus dezaten nola dabilen.",
+  "Hans Traketsak alfonbran estropezu egiten du eta inork baino ozenago txalotzen du. Gora Emkay erregina! Eta hala bazan ala ez bazan, sar dadila kalabazan."
+ ],
+ "room.throne.name": "tronu aretoa",
+ "room.throne.names": [
+  "tronu aretoa",
+  "tronu aretora",
+  "tronua",
+  "tronura"
+ ],
+ "room.throne.description": "Ipuinen Herrialdeko tronu aretoa. Bandera gorriak zintzilik daude hormetan, eta tronu garai batean Mark Lehena errege zaharra eserita dago.",
+ "room.balcony.name": "balkoia",
+ "room.balcony.names": [
+  "balkoia",
+  "balkoira"
+ ],
+ "room.balcony.description": "Balkoia.",
+ "room.hall.name": "areto nagusia",
+ "room.hall.names": [
+  "areto nagusia",
+  "areto nagusira",
+  "aretoa",
+  "aretora"
+ ],
+ "room.hall.description": "Gazteluko areto nagusia, zoru zuri-beltzarekin eta alde guztietan ateekin. Eskailera batek dorre batera igotzen du kiribilean.",
+ "room.kitchen.name": "sukaldea",
+ "room.kitchen.names": [
+  "sukaldea",
+  "sukaldera"
+ ],
+ "room.kitchen.description": "Gazteluko sukaldea. Lapikoak irakiten ari dira, eta kanela eta azukre erre usaina dago.",
+ "room.library.name": "liburutegia",
+ "room.library.names": [
+  "liburutegia",
+  "liburutegira"
+ ],
+ "room.library.description": "Gazteluko liburutegia, liburuz betea zorutik sabairaino: inoiz kontatutako ipuin guztiak.",
+ "room.guestroom.name": "gonbidatuen gela",
+ "room.guestroom.names": [
+  "gonbidatuen gela",
+  "gonbidatuen gelara",
+  "logela",
+  "logelara"
+ ],
+ "room.guestroom.description": "Bisitan datozen printzesentzako gela. Ohea hain da altua, ezen eskailera behar baita igotzeko.",
+ "room.spinroom.name": "dorreko gela",
+ "room.spinroom.names": [
+  "dorreko gela",
+  "dorreko gelara",
+  "dorrea",
+  "dorrera"
+ ],
+ "room.spinroom.description": "Dorrearen goiko gela biribila, lastoa zoruan eta irun-gurpil bat leihoaren ondoan.",
+ "room.courtyard.name": "patioa",
+ "room.courtyard.names": [
+  "patioa",
+  "patiora",
+  "gazteluko patioa",
+  "gazteluko patiora"
+ ],
+ "room.courtyard.description": "Gazteluko patioa. Oiloak harri artean mokoka ari dira, eta txoko batean putzu zahar bat dago.",
+ "room.garden.name": "gazteluko lorategia",
+ "room.garden.names": [
+  "gazteluko lorategia",
+  "gazteluko lorategira",
+  "lorategia",
+  "lorategira"
+ ],
+ "room.garden.description": "Gazteluko lorategia, arrosekin, eguzki-erloju batekin eta lur zati berri-berri irauli batekin. Ispilu zahar bat dago zintzilik lorategiko horman.",
+ "room.village.name": "herria",
+ "room.village.names": [
+  "herria",
+  "herrira",
+  "herriko plaza",
+  "herriko plazara"
+ ],
+ "room.village.description": "Herriko plaza. Etxe txiki okerrak elkarri bermatzen zaizkio, eta bideak norabide guztietara ateratzen dira.",
+ "room.smithy.name": "errementeria",
+ "room.smithy.names": [
+  "errementeria",
+  "errementeriara",
+  "sutegia",
+  "sutegira"
+ ],
+ "room.smithy.description": "Errementariaren sutegia. Txinpartak sutik jauzi egiten dute, eta horma guztietan tresnak daude zintzilik.",
+ "room.well.name": "putzuaren hondoa",
+ "room.well.names": [
+  "putzuaren hondoa",
+  "putzuaren hondora"
+ ],
+ "room.well.description": "Putzuaren hondoa, baina ez dago bustita. Argi leun bat sartzen da harrien arteko arrakala batetik, eta beste aldean txoriak kantari daude.",
+ "room.meadow.name": "Holle andrearen larrea",
+ "room.meadow.names": [
+  "holle andrearen larrea",
+  "holle andrearen larrera",
+  "larrea",
+  "larrera",
+  "zelaia",
+  "zelaira"
+ ],
+ "room.meadow.description": "Larre eguzkitsu bat, kolore guztietako loreekin. Labe bat dago belarrean, eta sagarrondo bat fruituz beteta.",
+ "room.holle.name": "Holle andrearen etxetxoa",
+ "room.holle.names": [
+  "holle andrearen etxetxoa",
+  "holle andrearen etxetxora",
+  "etxetxoa",
+  "etxetxora"
+ ],
+ "room.holle.description": "Etxetxo goxo bat gortina zuriekin. Lumazko ohe-estalki lodiak aireratzen ari dira leihoan.",
+ "room.forest_edge.name": "basoaren ertza",
+ "room.forest_edge.names": [
+  "basoaren ertza",
+  "basoaren ertzera",
+  "basoa",
+  "basora"
+ ],
+ "room.forest_edge.description": "Baso ilunaren ertza. Bidexka zuhaitz beltz erraldoien artean desagertzen da.",
+ "room.deep_forest.name": "baso iluna",
+ "room.deep_forest.names": [
+  "baso iluna",
+  "baso ilunera",
+  "baso sakona",
+  "baso sakonera"
+ ],
+ "room.deep_forest.description": "Baso ilunaren barrenean. Bidexkak norabide guztietan bihurgunka doaz zuhaitzen artean, eta hontzak adarretan deika ari dira.",
+ "room.grandma.name": "amonaren etxea",
+ "room.grandma.names": [
+  "amonaren etxea",
+  "amonaren etxera",
+  "amonarenera"
+ ],
+ "room.grandma.description": "Amonaren etxea, kulunka-aulki batekin eta ohe batekin txokoan. Ohean dagoen zerbaitek oso ozen egiten du zurrunga.",
+ "room.gingerbread.name": "gozoki etxea",
+ "room.gingerbread.names": [
+  "gozoki etxea",
+  "gozoki etxera",
+  "sorginaren etxea",
+  "sorginaren etxera"
+ ],
+ "room.gingerbread.description": "Jengibre-ogizko etxe bat, pastelezko teilatuarekin eta azukre gardeneko leihoekin. Usain zoragarria du, eta apur bat arriskutsua.",
+ "room.mine.name": "ipotxen meategia",
+ "room.mine.names": [
+  "ipotxen meategia",
+  "ipotxen meategira",
+  "meategia",
+  "meategira"
+ ],
+ "room.mine.description": "Harribitxi distiratsuz betetako meategi bat. Zazpi pikatxoi txiki daude hormaren kontra.",
+ "room.thornhedge.name": "arantza hesia",
+ "room.thornhedge.names": [
+  "arantza hesia",
+  "arantza hesira",
+  "gaztelu lotia",
+  "gaztelu lotira"
+ ],
+ "room.thornhedge.description": "Etxe bat bezain garaia den arantza horma bat. Atzean gaztelu lo dagoen baten dorreak ikusten dira.",
+ "room.clearing.name": "soilgunea",
+ "room.clearing.names": [
+  "soilgunea",
+  "soilgunera",
+  "sua",
+  "sura"
+ ],
+ "room.clearing.description": "Soilgune txiki bat, txinpartaka ari den su batekin.",
+ "room.rapunzel.name": "dorrearen oina",
+ "room.rapunzel.names": [
+  "dorrearen oina",
+  "dorrearen oinera",
+  "rapunzelen dorrea",
+  "rapunzelen dorrera",
+  "dorre altua",
+  "dorre altura"
+ ],
+ "room.rapunzel.description": "Harrizko dorre garai bat, aterik eta eskailerarik gabe. Goi-goian leiho bakar bat dago.",
+ "room.rapunzel_top.name": "Rapunzelen gela",
+ "room.rapunzel_top.names": [
+  "rapunzelen gela",
+  "rapunzelen gelara",
+  "dorrearen goialdea"
+ ],
+ "room.rapunzel_top.description": "Rapunzelen gela dorrearen goialdean. Liburuz eta marrazkiz beteta dago: denbora asko izan du.",
+ "room.rabbit.name": "untxiaren zuloa",
+ "room.rabbit.names": [
+  "untxiaren zuloa",
+  "untxiaren zulora",
+  "haritz zaharra",
+  "haritz zaharrera"
+ ],
+ "room.rabbit.description": "Haritz zahar bat sustraien artean zulo handi batekin. Norbaitek kartel bat zintzilikatu du: «Berandu! Berandu!»",
+ "room.hall_of_doors.name": "ateen aretoa",
+ "room.hall_of_doors.names": [
+  "ateen aretoa",
+  "ateen aretora",
+  "korridore luzea"
+ ],
+ "room.hall_of_doors.description": "Ateez betetako korridore luze bat, denak giltzaz itxita. Errezel baten atzean ate txiki-txiki bat dago, zuretzat txikiegia.",
+ "room.alice_garden.name": "mirarien lorategia",
+ "room.alice_garden.names": [
+  "mirarien lorategia",
+  "mirarien lorategira",
+  "mirarien herrialdea",
+  "arrosa lorategia"
+ ],
+ "room.alice_garden.description": "Inoiz ikusi duzun lorategirik ederrena, iturri eta lore-ohantzeekin. Dena apur bat handiegia da, edo zu apur bat txikiegia.",
+ "room.tea_party.name": "eroen askaria",
+ "room.tea_party.names": [
+  "eroen askaria",
+  "eroen askarira",
+  "askaria",
+  "askarira",
+  "te mahaia",
+  "te mahaira"
+ ],
+ "room.tea_party.description": "Mahai luze bat zuhaitz baten azpian, teetarako prestatuta. Katiluak daude nonahi, eta inork ez ditu ontziak garbitu urteetan.",
+ "room.croquet.name": "kroket zelaia",
+ "room.croquet.names": [
+  "kroket zelaia",
+  "kroket zelaira",
+  "kroketa",
+  "erreginaren belardia"
+ ],
+ "room.croquet.description": "Bihotzetako Erreginaren kroket zelaia. Bolak trikuak dira eta mailuak flamenkoak. Ispilu garai bat dago belardiaren ertzean.",
+ "room.bridge.name": "trollaren zubia",
+ "room.bridge.names": [
+  "trollaren zubia",
+  "trollaren zubira",
+  "zubia",
+  "zubira"
+ ],
+ "room.bridge.description": "Zurezko zubi bat ibai zakar baten gainean. Trip, trap, trip, trap egiten dute zure oinek oholetan.",
+ "room.hollow_tree.name": "zuhaitz hutsa",
+ "room.hollow_tree.names": [
+  "zuhaitz hutsa",
+  "zuhaitz hutsera",
+  "zuhaitz handia"
+ ],
+ "room.hollow_tree.description": "Zuhaitz huts erraldoi bat bide ondoan. Saihetsean dagoen zulo bat ilunpera jaisten da.",
+ "room.chamber1.name": "lehen gela",
+ "room.chamber1.names": [
+  "lehen gela",
+  "lehen gelara",
+  "kobrezko gela"
+ ],
+ "room.chamber1.description": "Zuhaitzaren azpiko gela bat, ehun lanparaz argiztatua. Erdian kobrezko txanponez betetako kutxa bat dago.",
+ "room.chamber2.name": "bigarren gela",
+ "room.chamber2.names": [
+  "bigarren gela",
+  "bigarren gelara",
+  "zilarrezko gela"
+ ],
+ "room.chamber2.description": "Bigarren gela bat, are handiagoa. Zilarrezko txanponez betetako kutxa batek distira egiten du lanparen argitan.",
+ "room.chamber3.name": "hirugarren gela",
+ "room.chamber3.names": [
+  "hirugarren gela",
+  "hirugarren gelara",
+  "urrezko gela"
+ ],
+ "room.chamber3.description": "Hirugarren gela, denetan handiena. Hemen urrez betetako kutxa bat dago, eta zerbait txiki eta zahar bat zoruan.",
+ "room.copper_castle.name": "kobrezko gaztelua",
+ "room.copper_castle.names": [
+  "kobrezko gaztelua",
+  "kobrezko gaztelura"
+ ],
+ "room.copper_castle.description": "Kobre distiratsuzko gaztelu bat, harresiz eta dorrez inguratua. Inork ezin du sartu ez irten.",
+ "room.cloudtop.name": "babarrunaren gailurra",
+ "room.cloudtop.names": [
+  "babarrunaren gailurra",
+  "babarrunaren gailurrera",
+  "hodeiak",
+  "hodeietara",
+  "hodeien erresuma"
+ ],
+ "room.cloudtop.description": "Babarrun-landarearen gailurra, hodeien gainetik urrun. Bide zuri batek hodeiak zeharkatzen ditu gaztelu erraldoi bateraino.",
+ "room.giant_gate.name": "gazteluko atea",
+ "room.giant_gate.names": [
+  "gazteluko atea",
+  "gazteluko atera",
+  "erraldoiaren atea",
+  "erraldoiaren atera"
+ ],
+ "room.giant_gate.description": "Erraldoiaren gazteluko atea. Heldulekua zure buruaren gainetik urrun dago.",
+ "room.giant_kitchen.name": "erraldoiaren sukaldea",
+ "room.giant_kitchen.names": [
+  "erraldoiaren sukaldea",
+  "erraldoiaren sukaldera",
+  "sukalde handia"
+ ],
+ "room.giant_kitchen.description": "Erraldoiaren sukaldea. Mahaia etxe bat bezain handia da, eta koilara bakar bat zure txalupa izan liteke.",
+ "room.giant_hall.name": "erraldoiaren aretoa",
+ "room.giant_hall.names": [
+  "erraldoiaren aretoa",
+  "erraldoiaren aretora",
+  "gela handia"
+ ],
+ "room.giant_hall.description": "Erraldoiaren aretoa. Hemen dena da erraldoia, eta galtzerdi zaharren usaina dago.",
+ "room.harbor.name": "portua",
+ "room.harbor.names": [
+  "portua",
+  "portura"
+ ],
+ "room.harbor.description": "Portu jendetsu bat. Arrantza-ontziak kulunkatzen dira uretan, eta kaioak garrasika ari dira masten gainean.",
+ "room.beach.name": "hondartza",
+ "room.beach.names": [
+  "hondartza",
+  "hondartzara",
+  "kosta",
+  "kostara"
+ ],
+ "room.beach.description": "Harea zuriko hondartza bat. Olatuak apurtzen dira, eta harkaitz handi bat ateratzen da uretatik.",
+ "room.sea_cave.name": "itsas sorginaren haitzuloa",
+ "room.sea_cave.names": [
+  "itsas sorginaren haitzuloa",
+  "itsas sorginaren haitzulora",
+  "urpeko haitzuloa"
+ ],
+ "room.sea_cave.description": "Itsas hondoko haitzulo bat, algaz eta arrain argitsu bitxiez betea.",
+ "room.city.name": "enperadorearen hiria",
+ "room.city.names": [
+  "enperadorearen hiria",
+  "enperadorearen hirira",
+  "hiria",
+  "hirira"
+ ],
+ "room.city.description": "Enperadorearen hiria, banderaz eta tronpetaz betea. Desfile bat ari da igarotzen.",
+ "room.desert.name": "basamortua",
+ "room.desert.names": [
+  "basamortua",
+  "basamortura",
+  "harea"
+ ],
+ "room.desert.description": "Harea goria begiak heltzen duen arte. Gamelu batek begiratzen dizu bitxia zu bazina bezala.",
+ "room.aladdin_cave.name": "mirarien haitzuloa",
+ "room.aladdin_cave.names": [
+  "mirarien haitzuloa",
+  "mirarien haitzulora",
+  "aladinen haitzuloa",
+  "haitzuloa",
+  "haitzulora"
+ ],
+ "room.aladdin_cave.description": "Altxorrez betetako haitzulo bat: urrea, harribitxiak eta alfonbrak. Erdiko harkaitz baten gainean olio-lanpara zahar bat dago.",
+ "item.king.name": "Mark Lehena erregea",
+ "item.king.names": [
+  "erregea",
+  "mark erregea",
+  "mark lehena",
+  "mark 1",
+  "erregeari",
+  "mark erregeari",
+  "mark lehenari",
+  "mark 1i"
+ ],
+ "item.king.description": "Mark Lehena erregea: aurpegi obala, hamabina argi txikiz egindako bi begi biribil eta pixel ñimiñoz egindako aho bat. Batzuetan begiek dir-dir egiten dute, nekatzen ari den lanpara batek bezala.",
+ "item.king.here": "Mark Lehena erregea bere tronuan eserita dago.",
+ "item.storybook.name": "ipuin liburu handia",
+ "item.storybook.names": [
+  "ipuin liburu handia",
+  "ipuin liburua",
+  "liburua",
+  "ipuin liburu handiari",
+  "ipuin liburuari",
+  "liburuari"
+ ],
+ "item.storybook.description": "Ipuinen Herrialdeko ipuin liburu handia. Orri asko kolorgabetuta daude, eta batzuk dagoeneko guztiz zuri daude.",
+ "item.storybook.here": "Ipuin liburu handia irakurmahai baten gainean dago zabalik.",
+ "item.cook.name": "sukaldaria",
+ "item.cook.names": [
+  "sukaldaria",
+  "sukaldariari"
+ ],
+ "item.cook.description": "Gazteluko sukaldaria, biribila eta masailgorria, burruntzali bat belarri atzean duela.",
+ "item.cook.here": "Sukaldaria lapikoen artean dabil batera eta bestera.",
+ "item.bone.name": "hezurra",
+ "item.bone.names": [
+  "hezurra",
+  "salda hezurra",
+  "hezurrari",
+  "salda hezurrari"
+ ],
+ "item.bone.description": "Salda-hezur luze eta mehe bat. Ia hatz bat dirudi.",
+ "item.bone.here": "Salda-hezur handi bat dago atearen ondoan.",
+ "item.cake.name": "pastela",
+ "item.cake.names": [
+  "pastela",
+  "ezti pastela",
+  "pastelari",
+  "ezti pastelari"
+ ],
+ "item.cake.description": "Ezti-pastel bat, oraindik epel, txartel batekin: «Amonarentzat.»",
+ "item.cake.here": "Ezti-pastel bat hozten ari da mahai gainean.",
+ "item.mattresses.name": "koltxoiak",
+ "item.mattresses.names": [
+  "koltxoiak",
+  "ohea",
+  "ohe altua",
+  "koltxoiaki",
+  "oheari",
+  "ohe altuari"
+ ],
+ "item.mattresses.description": "Hogei koltxoi bata bestearen gainean eta hogei luma-estalki goian. Zerbaitek koskor txiki bat egiten du behe-behean.",
+ "item.pea.name": "ilarra",
+ "item.pea.names": [
+  "ilarra",
+  "ilar txikia",
+  "ilarrari",
+  "ilar txikiari"
+ ],
+ "item.pea.description": "Ilar txiki-txiki eta oso gogor bat. Ez da harritzekoa printzesak ezin lo egin izana.",
+ "item.pea.here": "Ilar berde bat dago zoruan.",
+ "item.daughter.name": "errotariaren alaba",
+ "item.daughter.names": [
+  "errotariaren alaba",
+  "neska",
+  "errotariaren alabari",
+  "neskari"
+ ],
+ "item.daughter.description": "Errotariaren alaba. Gizontxo batek gelako lasto guztia urre bihurtu dio iruten, baina orain bere irun-gurpila, bere ahotsa eta gainerako guztia nahi ditu, neskak bere izena asmatzen ez badu.",
+ "item.daughter.here": "Errotariaren alaba negarrez dago leihoaren ondoan.",
+ "item.wheel.name": "irun gurpila",
+ "item.wheel.names": [
+  "irun gurpila",
+  "gurpila",
+  "irun gurpilari",
+  "gurpilari"
+ ],
+ "item.wheel.description": "Irun-gurpil zahar bat. Urrezko hari batzuk daude oraindik zintzilik.",
+ "item.thread.name": "urrezko haria",
+ "item.thread.names": [
+  "urrezko haria",
+  "haria",
+  "harila",
+  "urrezko hariari",
+  "hariari",
+  "harilari"
+ ],
+ "item.thread.description": "Urre garbiz irundako hari-mataza bat.",
+ "item.thread.here": "Urrezko hari-mataza bat dago zoruan.",
+ "item.hans.name": "Hans Traketsa",
+ "item.hans.names": [
+  "hans traketsa",
+  "hans",
+  "printzea",
+  "mark printzea",
+  "mark bigarrena",
+  "mark 2",
+  "printze oinordekoa",
+  "hans traketsari",
+  "hansi",
+  "printzeari",
+  "mark printzeari",
+  "mark bigarrenari",
+  "mark 2i",
+  "printze oinordekoari"
+ ],
+ "item.hans.description": "Hans Traketsa: egiaz, Mark Bigarrena printze oinordekoa. Karratua da, pantaila etzan bat duela aurpegi gisa, eta inoiz ez du behar bezala funtzionatu. Baina asmo onekoa da, eta poltsikoak gauzarik bitxienez beteta ditu.",
+ "item.hans.here": "Hans Traketsa, printze oinordekoa, bere kablea askatu nahian dabil.",
+ "item.goat.name": "akerra",
+ "item.goat.names": [
+  "akerra",
+  "ahuntza",
+  "akerrari",
+  "ahuntzari"
+ ],
+ "item.goat.description": "Adar bihurrituak eta begirada oso burugogorra dituen aker handi bat.",
+ "item.goat.here": "Hansen akerrak lore bati hozka egiten dio.",
+ "item.crow.name": "belea",
+ "item.crow.names": [
+  "belea",
+  "bele beltza",
+  "beleari",
+  "bele beltzari"
+ ],
+ "item.crow.description": "Bele beltz bat, begi distiratsu batekin begiratzen dizuna eta «Kra!» esaten duena.",
+ "item.crow.here": "Bele bat putzuaren ertzean pausatuta dago.",
+ "item.clog.name": "eskalapoi zaharra",
+ "item.clog.names": [
+  "eskalapoi zaharra",
+  "eskalapoia",
+  "zuezko oinetakoa",
+  "eskalapoi zaharrari",
+  "eskalapoiari",
+  "zuezko oinetakoari"
+ ],
+ "item.clog.description": "Egurrezko eskalapoi zahar bat. Txalupatxo bat bezala flotatuko luke.",
+ "item.clog.here": "Eskalapoi zahar bat dago harrien gainean.",
+ "item.well.name": "putzua",
+ "item.well.names": [
+  "putzua",
+  "putzu zaharra",
+  "putzuari",
+  "putzu zaharrari"
+ ],
+ "item.well.description": "Harrizko putzu zahar bat. Hain da sakona, ezen ez baitzaio hondoa ikusten.",
+ "item.beanpatch.name": "baratza",
+ "item.beanpatch.names": [
+  "baratza",
+  "lurra",
+  "lur zatia",
+  "baratzari",
+  "lurrari",
+  "lur zatiari"
+ ],
+ "item.beanpatch.description": "Lur bigun berri-berri irauli zati bat, zerbait landatzeko zain besterik ez dagoena.",
+ "item.beanstalk.name": "babarrun landarea",
+ "item.beanstalk.names": [
+  "babarrun landarea",
+  "landarea",
+  "zurtoina",
+  "babarrun landareari",
+  "landareari",
+  "zurtoinari"
+ ],
+ "item.beanstalk.description": "Zuhaitz bat bezain lodia den babarrun-landare bat. Hostoak aterkiak bezain handiak dira, eta gora eta gora eta gora doa.",
+ "item.beanstalk.here": "Babarrun-landare erraldoi bat hazten da baratzatik eta hodeien artean desagertzen da.",
+ "item.smith.name": "errementaria",
+ "item.smith.names": [
+  "errementaria",
+  "errementariari"
+ ],
+ "item.smith.description": "Errementaria, enbor bezalako besoekin. —Hartu behar duzuna, txiki —dio marmarka—. Erregearen eginkizunak lehenik.",
+ "item.smith.here": "Errementariak ferra bati mailuka ari zaio.",
+ "item.rope.name": "soka",
+ "item.rope.names": [
+  "soka",
+  "soka luzea",
+  "sokari",
+  "soka luzeari"
+ ],
+ "item.rope.description": "Soka luze eta sendo bat.",
+ "item.rope.here": "Soka luze bat kako batetik zintzilik dago.",
+ "item.lantern.name": "farola",
+ "item.lantern.names": [
+  "farola",
+  "linterna",
+  "argiontzia",
+  "farolari",
+  "linternari",
+  "argiontziari"
+ ],
+ "item.lantern.description": "Farol sendo bat, sugar lasai batekin.",
+ "item.lantern.here": "Farol bat atearen ondoan dago zintzilik.",
+ "item.seller.name": "babarrun saltzailea",
+ "item.seller.names": [
+  "babarrun saltzailea",
+  "agurea",
+  "saltzailea",
+  "babarrun saltzaileari",
+  "agureari",
+  "saltzaileari"
+ ],
+ "item.seller.description": "Bizar luzeko agure bat, saskia magalean duela. —Babarrun magikoak —dio xuxurlaka—. Babarrun magikoak urrezko zerbaiten truke.",
+ "item.seller.here": "Saski bat duen agure bat iturriaren ondoan eserita dago.",
+ "item.beans.name": "babarrun magikoak",
+ "item.beans.names": [
+  "babarrun magikoak",
+  "babarrunak",
+  "babarrun magikoaki",
+  "babarrunaki"
+ ],
+ "item.beans.description": "Bost babarrun pikart. Epelak daude, barruan zerbait hazteko zain balego bezala.",
+ "item.beans.here": "Babarrun eskukada bat dago iturriaren ertzean.",
+ "item.matchgirl.name": "pospolo saltzaile txikia",
+ "item.matchgirl.names": [
+  "pospolo saltzaile txikia",
+  "pospolo saltzailea",
+  "neskatoa",
+  "pospolo saltzaile txikiari",
+  "pospolo saltzaileari",
+  "neskatoari"
+ ],
+ "item.matchgirl.description": "Soineko mehea duen neskato bat, pospoloak saltzen. Eskuak urdin ditu hotzez.",
+ "item.matchgirl.here": "Pospolo-kutxa bat duen neskato bat dardarka dago atari batean.",
+ "item.oven.name": "labea",
+ "item.oven.names": [
+  "labea",
+  "ogi labea",
+  "labeari",
+  "ogi labeari"
+ ],
+ "item.oven.description": "Ogi-labe bat larrearen erdian. Barrutik ahots txikiek oihu egiten dute: «Atera gaitzazu! Eginda gaude!»",
+ "item.oven.here": "Labe bat dago belarrean.",
+ "item.bread.name": "ogia",
+ "item.bread.names": [
+  "ogia",
+  "ogiak",
+  "ogiari",
+  "ogiaki"
+ ],
+ "item.bread.description": "Ogi bero eta urrekara bat.",
+ "item.bread.here": "Ogi berriak daude belarrean.",
+ "item.appletree.name": "sagarrondoa",
+ "item.appletree.names": [
+  "sagarrondoa",
+  "zuhaitza",
+  "sagarrondoari",
+  "zuhaitzari"
+ ],
+ "item.appletree.description": "Sagarrez hain beteta dagoen sagarrondo bat, ezen adarrak makurtzen baitira. «Astindu nazazu!», dirudi esaten duela.",
+ "item.appletree.here": "Larrearen ertzean sagarrondo bat dago.",
+ "item.holle.name": "Holle andrea",
+ "item.holle.names": [
+  "holle andrea",
+  "holle",
+  "atsoa",
+  "holle andreari",
+  "holleri",
+  "atsoari"
+ ],
+ "item.holle.description": "Holle andrea, hortz handiak eta irribarre are handiagoa dituen atso atsegin bat. —Lagundu ohe-estalkiekin, neska —dio—. Astintzen direnean, behean munduan elurra egiten du.",
+ "item.holle.here": "Holle andreak irribarre egiten dizu bere besaulkitik.",
+ "item.featherbed.name": "ohe estalkiak",
+ "item.featherbed.names": [
+  "ohe estalkiak",
+  "lumazko estalkiak",
+  "ohe estalkia",
+  "estalkiak",
+  "ohe estalkiaki",
+  "lumazko estalkiaki",
+  "ohe estalkiari",
+  "estalkiaki"
+ ],
+ "item.featherbed.description": "Hegan egin nahi duten lumaz betetako ohe-estalki lodiak.",
+ "item.gold.name": "urrea",
+ "item.gold.names": [
+  "urrea",
+  "urrezko txanponak",
+  "urre euria",
+  "urreari",
+  "urrezko txanponaki",
+  "urre euriari"
+ ],
+ "item.gold.description": "Urrezko txanpon distiratsuen eskukada bat.",
+ "item.gold.here": "Urrezko txanponek distira egiten dute zoruan.",
+ "item.signpost.name": "seinale zutoina",
+ "item.signpost.names": [
+  "seinale zutoina",
+  "seinalea",
+  "seinale zutoinari",
+  "seinaleari"
+ ],
+ "item.signpost.description": "Seinale-zutoin oker bat. Beso bakoitzak basoa seinalatzen du, eta bakoitzak gauza desberdin bat dio: Amona, Gozoki etxea, Meategia, Dorrea, Arantza hesia, Soilgunea.",
+ "item.wolf.name": "otsoa",
+ "item.wolf.names": [
+  "otsoa",
+  "amona",
+  "otso gaiztoa",
+  "otsoari",
+  "amonari",
+  "otso gaiztoari"
+ ],
+ "item.wolf.description": "«Amona», baina hanka iletsuak, begi hori handiak eta isats gris luze bat ditu estalkiaren azpitik ateratzen. Armairuan norbaitek jotzen du: benetako amona!",
+ "item.wolf.here": "Ohean «amona» dago, belarri oso handiekin eta aho oso handiarekin.",
+ "item.witch.name": "sorgina",
+ "item.witch.names": [
+  "sorgina",
+  "sorgin zaharra",
+  "sorginari",
+  "sorgin zaharrari"
+ ],
+ "item.witch.description": "Gozoki etxeko sorgina. Hain gaizki ikusten du, ezen haztamuka ibili behar baitu, eta etengabe ari da kaiolan haztamuka umeak gizendu diren jakiteko.",
+ "item.witch.here": "Begi gorriko sorgin zahar batek eltze handi bat eragiten dio.",
+ "item.cage.name": "kaiola",
+ "item.cage.names": [
+  "kaiola",
+  "hansel eta gretel",
+  "umeak",
+  "gretel",
+  "kaiolari",
+  "hansel eta greteli",
+  "umeaki",
+  "greteli"
+ ],
+ "item.cage.description": "Hansel eta Gretel, kaiola batean itxita. —Hatza ukitu nahi dit nahikoa gizena nagoen jakiteko —dio Hanselek xuxurlaka.",
+ "item.cage.here": "Bi ume kaiola batean itxita daude.",
+ "item.dwarfs.name": "zazpi ipotxak",
+ "item.dwarfs.names": [
+  "zazpi ipotxak",
+  "ipotxak",
+  "zazpi ipotxaki",
+  "ipotxaki"
+ ],
+ "item.dwarfs.description": "Zazpi ipotx txiki zazpi txano puntadunekin. Erabat ahaztu zaie nola kantatzen den.",
+ "item.dwarfs.here": "Zazpi ipotx txiki negarrez daude beirazko hilkutxa baten inguruan.",
+ "item.coffin.name": "beirazko hilkutxa",
+ "item.coffin.names": [
+  "beirazko hilkutxa",
+  "hilkutxa",
+  "elurtxuri",
+  "beirazko hilkutxari",
+  "hilkutxari",
+  "elurtxuriri"
+ ],
+ "item.coffin.description": "Beirazko hilkutxa bat. Barruan Elurtxuri dago, lo besterik ez balego bezala, sagar puska bat oraindik eztarrian duela.",
+ "item.hedge.name": "arantzak",
+ "item.hedge.names": [
+  "arantzak",
+  "hesia",
+  "arrosak",
+  "arantzaki",
+  "hesiari",
+  "arrosaki"
+ ],
+ "item.hedge.description": "Ehun urtez loratu ez diren kimuz betetako arantza horma bat.",
+ "item.rumpel.name": "gizontxoa",
+ "item.rumpel.names": [
+  "gizontxoa",
+  "dantzan ari den gizona",
+  "gizontxoari",
+  "dantzan ari den gizonari"
+ ],
+ "item.rumpel.description": "Bizar luzea eta txapel handia dituen gizontxo bat, hanka bakarrean jauzika. Oso pozik dirudi bere buruarekin.",
+ "item.rumpel.here": "Gizontxo bat dantzan ari da suaren inguruan, ahots betean kantari.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "leihoko neska",
+  "leihoa",
+  "rapunzeli",
+  "leihoko neskari",
+  "leihoari"
+ ],
+ "item.rapunzel.description": "Rapunzel. Ilea hain du luzea, ezen lurreraino iritsiko litzatekeen.",
+ "item.rapunzel.here": "Ile urrekarako neska batek leihotik begiratzen du, goi-goian.",
+ "item.ball.name": "urrezko pilota",
+ "item.ball.names": [
+  "urrezko pilota",
+  "pilota",
+  "urrezko pilotari",
+  "pilotari"
+ ],
+ "item.ball.description": "Urrezko pilota bat. Igel batek putzu batetik atera zuen behin printzesa batentzat: hatz-marka berde txiki bat du.",
+ "item.ball.here": "Urrezko pilota bat dago leiho-hegian.",
+ "item.whiterabbit.name": "untxi zuria",
+ "item.whiterabbit.names": [
+  "untxi zuria",
+  "untxia",
+  "untxi zuriari",
+  "untxiari"
+ ],
+ "item.whiterabbit.description": "Txalekoa daraman untxi zuri bat, poltsikoko erloju handi bati begira.",
+ "item.whiterabbit.here": "Txalekoa daraman untxi zuri bat urduri dabil jauzika.",
+ "item.bottle.name": "botiltxoa",
+ "item.bottle.names": [
+  "botiltxoa",
+  "botila",
+  "flaskoa",
+  "botiltxoari",
+  "botilari",
+  "flaskoari"
+ ],
+ "item.bottle.description": "Botiltxo bat EDAN NAZAZU dioen etiketa batekin. Ez du pozoia jartzen.",
+ "item.bottle.here": "Botiltxo bat dago beirazko mahaitxo baten gainean.",
+ "item.cards.name": "karta lorezainak",
+ "item.cards.names": [
+  "karta lorezainak",
+  "lorezainak",
+  "kartak",
+  "karta lorezainaki",
+  "lorezainaki",
+  "kartaki"
+ ],
+ "item.cards.description": "Hiru karta lorezain: Bia, Bosta eta Zazpia. —Arrosa zuriak landatu genituen nahi gabe —dio Biak dardarka—. Erreginak gorriak nahi zituen. Konturatzen bada, moztu buruak!",
+ "item.cards.here": "Hiru karta lanpetuta dabiltza arrosondoen artean.",
+ "item.roses.name": "arrosondoak",
+ "item.roses.names": [
+  "arrosondoak",
+  "arrosa zuriak",
+  "arrosondoei",
+  "arrosondoari",
+  "arrosa zuriei",
+  "arrosondoaki",
+  "arrosa zuriaki",
+  "arrosondoeiri",
+  "arrosondoariri",
+  "arrosa zurieiri"
+ ],
+ "item.roses.description": "Arrosa zuriz betetako arrosondoak. Batzuk erdi gorriz margotuta daude.",
+ "item.hatter.name": "Kapelagilea",
+ "item.hatter.names": [
+  "kapelagilea",
+  "kapelagile eroa",
+  "kapelagileari",
+  "kapelagile eroari"
+ ],
+ "item.hatter.description": "Kapelagile Eroa, kapela erraldoi batekin. —Zertan dira berdinak bele bat eta idazmahai bat? —galdetzen dizu. Inork ez du inoiz asmatu.",
+ "item.hatter.here": "Kapelagilea mahaiaren muturrean eserita dago.",
+ "item.redcap.name": "Txanogorritxo",
+ "item.redcap.names": [
+  "txanogorritxo",
+  "gorriz jantzitako neska",
+  "txanogorritxori",
+  "gorriz jantzitako neskari"
+ ],
+ "item.redcap.description": "Txanogorritxo bere saskitxoarekin. Ipuin okerrenean dago.",
+ "item.redcap.here": "Txanogorritxo katiluen artean eserita dago, galduta dirudiela.",
+ "item.paint.name": "pintura gorria",
+ "item.paint.names": [
+  "pintura gorria",
+  "pintura",
+  "pintura potea",
+  "potea",
+  "pintura gorriari",
+  "pinturari",
+  "pintura poteari",
+  "poteari"
+ ],
+ "item.paint.description": "Pintura gorri biziko pote bat, Kapelagileak bere kapeletarako erabiltzen duena.",
+ "item.paint.here": "Pintura gorrizko pote bat dago mahai gainean.",
+ "item.queen.name": "Bihotzetako Erregina",
+ "item.queen.names": [
+  "bihotzetako erregina",
+  "erregina",
+  "bihotzetako erreginari",
+  "erreginari"
+ ],
+ "item.queen.description": "Bihotzetako Erregina. «Moztu burua!», oihukatzen die denei, denbora guztian.",
+ "item.queen.here": "Bihotzetako Erregina belardiaren erdian dago, haserrez more.",
+ "item.mirror.name": "Ipuin kontalariaren Ispilua",
+ "item.mirror.names": [
+  "ipuin kontalariaren ispilua",
+  "ispilua",
+  "ipuin kontalariaren ispiluari",
+  "ispiluari"
+ ],
+ "item.mirror.description": "Ipuin-kontalariaren Ispilua. Begiratu barrura, eta gauzak benetan diren bezala ikusiko dituzu. Ezer ezin da bertan ezkutatu: irekia da, alde batetik bestera.",
+ "item.mirror.here": "Ipuin-kontalariaren Ispiluak distira egiten du belarrean.",
+ "item.troll.name": "trolla",
+ "item.troll.names": [
+  "trolla",
+  "trollari"
+ ],
+ "item.troll.description": "Plater bezalako begiak eta su-burdina bezalako sudurra dituen troll erraldoi bat. —Nor dabil trostan nire zubian? —orroa egiten du—. Jan egingo zaitut!",
+ "item.troll.here": "Troll erraldoi bat zubiaren azpian eserita dago.",
+ "item.tinderwitch.name": "sorgin zaharra",
+ "item.tinderwitch.names": [
+  "sorgin zaharra",
+  "sorgina",
+  "sorgin zaharrari",
+  "sorginari"
+ ],
+ "item.tinderwitch.description": "Beheko ezpaina bularreraino zintzilik duen sorgin zahar bat. —Igo zuhaitzera —dio karrankaka— eta ekarri nire amonak behean ahaztutako pindar-kutxa zaharra. Nahi duzun diru guztia gorde dezakezu.",
+ "item.tinderwitch.here": "Ezpaina bularreraino zintzilik duen sorgin zahar bat zuhaitzaren ondoan zain dago.",
+ "item.apron.name": "amantal urdina",
+ "item.apron.names": [
+  "amantal urdina",
+  "amantala",
+  "amantal urdinari",
+  "amantalari"
+ ],
+ "item.apron.description": "Sorginaren koadro urdineko amantala. «Zabaldu eta jarri txakurrak gainean», esan zuen, «eta ez dizute ezer egingo.»",
+ "item.apron.here": "Koadro urdineko amantal bat dago sustraien gainean.",
+ "item.dog1.name": "te katilu begiko txakurra",
+ "item.dog1.names": [
+  "txakurra",
+  "te katilu begiko txakurra",
+  "lehen txakurra",
+  "txakurrari",
+  "te katilu begiko txakurrari",
+  "lehen txakurrari"
+ ],
+ "item.dog1.description": "Te-katiluak bezain begi handiak dituen txakur bat, zuri begira.",
+ "item.dog1.here": "Kutxaren gainean te-katiluak bezain begi handiak dituen txakur bat dago.",
+ "item.dog2.name": "errota harri begiko txakurra",
+ "item.dog2.names": [
+  "txakurra",
+  "errota harri begiko txakurra",
+  "bigarren txakurra",
+  "txakurrari",
+  "errota harri begiko txakurrari",
+  "bigarren txakurrari"
+ ],
+ "item.dog2.description": "Errota-harriak bezain begi handiak dituen txakur bat, biraka eta biraka.",
+ "item.dog2.here": "Kutxaren gainean errota-harriak bezain begi handiak dituen txakur bat dago.",
+ "item.dog3.name": "dorre biribil begiko txakurra",
+ "item.dog3.names": [
+  "txakurra",
+  "dorre biribil begiko txakurra",
+  "hirugarren txakurra",
+  "txakurrari",
+  "dorre biribil begiko txakurrari",
+  "hirugarren txakurrari"
+ ],
+ "item.dog3.description": "Kopenhageko Dorre Biribila bezain begi handiak dituen txakur bat. Gurpilak bezala biratzen zaizkio buruan.",
+ "item.dog3.here": "Kutxaren gainean Dorre Biribila bezain begi handiak dituen txakur bat dago.",
+ "item.tinderbox.name": "Pindar kutxa",
+ "item.tinderbox.names": [
+  "pindar kutxa",
+  "pindar kutxa zaharra",
+  "kutxa",
+  "pindar kutxari",
+  "pindar kutxa zaharrari",
+  "kutxari"
+ ],
+ "item.tinderbox.description": "Pindar-kutxa. Egin txinparta bat berarekin, eta txakurrak korrika etortzen dira. Inork ezin du istorio bat itxi hura gertu dagoenean: aske da.",
+ "item.tinderbox.here": "Pindar-kutxa zahar bat dago zoruan.",
+ "item.princess.name": "printzesa",
+ "item.princess.names": [
+  "printzesa",
+  "printzesari"
+ ],
+ "item.princess.description": "Kobrezko gazteluko printzesa. Erregeak itxita dauka, igarle batek soldadu soil batekin ezkonduko zela esan zuelako.",
+ "item.princess.here": "Printzesa batek triste begiratzen du kobrezko leiho batetik.",
+ "item.cloudsign.name": "kartela",
+ "item.cloudsign.names": [
+  "kartela",
+  "kartelari"
+ ],
+ "item.cloudsign.description": "Urrezko kartel handi bat: HODEIEN ERRESUMA. ISTORIO GUZTIAK PRINTZEARENAK DIRA. BAIMENIK GABEKOEK HILEROKO KUOTA ORDAINTZEN DUTE.",
+ "item.cloudsign.here": "Kartel handi bat dago bide ondoan.",
+ "item.wife.name": "erraldoiaren emaztea",
+ "item.wife.names": [
+  "erraldoiaren emaztea",
+  "emaztea",
+  "andre erraldoia",
+  "erraldoiaren emazteari",
+  "emazteari",
+  "andre erraldoiari"
+ ],
+ "item.wife.description": "Erraldoiaren emaztea, kanpandorre bat bezain garaia, baina aurpegi atseginarekin. Hasperen egiten du erratzatzen duen bitartean.",
+ "item.wife.here": "Erraldoiaren emazteak eskailera-mailak erratzatzen ditu.",
+ "item.hen.name": "oiloa",
+ "item.hen.names": [
+  "oiloa",
+  "urrezko arrautzen oiloa",
+  "oiloari",
+  "urrezko arrautzen oiloari"
+ ],
+ "item.hen.description": "Urrezko arrautzak erruten dituen oilo bat. Aspertuta dirudi.",
+ "item.hen.here": "Oilo bat saski batean dago mahai gainean.",
+ "item.giant.name": "erraldoia",
+ "item.giant.names": [
+  "erraldoia",
+  "erraldoiari"
+ ],
+ "item.giant.description": "Erraldoia, muino bat bezain handia. Usaindu eta usaindu egiten du. —Fi, fa, fo, fum, robot usaina dago hemen!",
+ "item.giant.here": "Erraldoia mahaian eserita dago eta airea usaintzen du.",
+ "item.goose.name": "Urrezko Antzara",
+ "item.goose.names": [
+  "urrezko antzara",
+  "antzara",
+  "urrezko antzarari",
+  "antzarari"
+ ],
+ "item.goose.description": "Urrezko Antzara. Lumek eguzkiak bezala egiten dute distira, eta ukitzen duena itsatsita geratzen zaio: horrela gordetzen du berea dena. Pribatua da.",
+ "item.goose.here": "Erraldoiaren ukondoaren ondoko urrezko kaiola batean urrezko antzara bat dago.",
+ "item.duckling.name": "ahatetxo itsusia",
+ "item.duckling.names": [
+  "ahatetxo itsusia",
+  "ahatetxoa",
+  "txoria",
+  "ahatetxo itsusiari",
+  "ahatetxoari",
+  "txoriari"
+ ],
+ "item.duckling.description": "Ahatetxo itsusi, handi eta gris bat. Beste ahateek ez dute berarekin jolastu nahi.",
+ "item.duckling.here": "Txori gris handi bat bakarrik dago uraren ondoan.",
+ "item.thumbelina.name": "Erpurutxo",
+ "item.thumbelina.names": [
+  "erpurutxo",
+  "neskato ñimiñoa",
+  "erpurutxori",
+  "neskato ñimiñoari"
+ ],
+ "item.thumbelina.description": "Erpurutxo, erpuru bat baino handiagoa ez dena. Itsasoratu nahi du, baina nenufar-hosto bat ez da txalupa bat.",
+ "item.thumbelina.here": "Zure erpurua baino handiagoa ez den neskato bat nenufar-hosto baten gainean eserita dago.",
+ "item.mermaid.name": "lamiatxoa",
+ "item.mermaid.names": [
+  "lamiatxoa",
+  "lamia",
+  "sirena txikia",
+  "sirena",
+  "lamiatxoari",
+  "lamiari",
+  "sirena txikiari",
+  "sirenari"
+ ],
+ "item.mermaid.description": "Lamiatxoa. Ahoa irekitzen du hitz egiteko, baina ez da soinurik ateratzen. Itsas sorginak ahotsa kendu dio.",
+ "item.mermaid.here": "Lamiatxo bat harkaitzean eserita dago olatuei begira.",
+ "item.pearl.name": "perla",
+ "item.pearl.names": [
+  "perla",
+  "perla zuria",
+  "perlari",
+  "perla zuriari"
+ ],
+ "item.pearl.description": "Perla zuri handi bat. Eskuan duzunean, ur azpian arnasa har dezakezu.",
+ "item.pearl.here": "Perla batek distira egiten du hondarretan.",
+ "item.harp.name": "itsas harpa",
+ "item.harp.names": [
+  "itsas harpa",
+  "harpa",
+  "urrezko harpa",
+  "itsas harpari",
+  "harpari",
+  "urrezko harpari"
+ ],
+ "item.harp.description": "Itsas hondoko urrezko harpa bat. Bere musika hain da ederra, ezen entzuten duen oro lokartu egiten baita.",
+ "item.harp.here": "Urrezko harpa bat dago harkaitzaren gainean.",
+ "item.seawitch.name": "itsas sorgina",
+ "item.seawitch.names": [
+  "itsas sorgina",
+  "sorgina",
+  "itsas sorginari",
+  "sorginari"
+ ],
+ "item.seawitch.description": "Itsas sorgina, pauma bat bezain harroa. Lepoan maskor bat darama, eta barruan ahots txiki batek kantatzen du. —Edozer emango nuke inorenak baino arropa ederragoengatik —dio hasperenka.",
+ "item.seawitch.here": "Itsas sorgina alferrik dago bere aingiren artean.",
+ "item.shell.name": "maskor kantaria",
+ "item.shell.names": [
+  "maskor kantaria",
+  "maskorra",
+  "maskor kantariari",
+  "maskorrari"
+ ],
+ "item.shell.description": "Lamiatxoaren ahotsa barruan duen maskor bat.",
+ "item.shell.here": "Maskor batek leun kantatzen du itsas hondoan.",
+ "item.emperor.name": "enperadorea",
+ "item.emperor.names": [
+  "enperadorea",
+  "enperadoreari"
+ ],
+ "item.emperor.description": "Enperadorea bere jantzi berri ederrenekin. Hori diote behintzat denek.",
+ "item.emperor.here": "Enperadorea desfilearen buruan doa.",
+ "item.tailors.name": "bi jostunak",
+ "item.tailors.names": [
+  "bi jostunak",
+  "jostunak",
+  "ehuleak",
+  "bi jostunaki",
+  "jostunaki",
+  "ehuleaki"
+ ],
+ "item.tailors.description": "Ezer ez dagoen ehungailu batean ehuten ari diren bi jostun azkar. —Munduko oihalik ederrena —diote—. Pertsona azkarrek bakarrik ikus dezakete.",
+ "item.tailors.here": "Bi jostun gogotsu ari dira ehuten ehungailu huts batean.",
+ "item.cloth.name": "oihal ikusezina",
+ "item.cloth.names": [
+  "oihal ikusezina",
+  "oihala",
+  "biribilkia",
+  "oihal ikusezinari",
+  "oihalari",
+  "biribilkiari"
+ ],
+ "item.cloth.description": "Oihal ikusezin ederreneko biribilki bat. Ezer ez dela dirudi, zehazki.",
+ "item.cloth.here": "Biribilki huts bat, oihal ikusezinezkoa, dago bankuan.",
+ "item.lamp.name": "olio lanpara",
+ "item.lamp.names": [
+  "olio lanpara",
+  "lanpara zaharra",
+  "lanpara miragarria",
+  "lanpara",
+  "olio lanparari",
+  "lanpara zaharrari",
+  "lanpara miragarriari",
+  "lanparari"
+ ],
+ "item.lamp.description": "Olio-lanpara zahar hautsez betea. Ez litzaioke gaizki etorriko igurztea.",
+ "exit.throne.hall.names": [
+  "kanpora",
+  "areto nagusira"
+ ],
+ "exit.throne.hall.here": "Ate handiek areto nagusira daramate.",
+ "exit.throne.balcony.names": [
+  "balkoiko ateetara"
+ ],
+ "exit.throne.balcony.here": "Ate garaiek balkoira daramate.",
+ "exit.hall.throne.names": [
+  "tronuko atera"
+ ],
+ "exit.hall.throne.here": "Urrezko ateek tronu aretora daramate.",
+ "exit.hall.kitchen.names": [
+  "sukaldeko atera"
+ ],
+ "exit.hall.kitchen.here": "Gozoki usaina duen ate batek sukaldera darama.",
+ "exit.hall.library.names": [
+  "liburutegiko atera"
+ ],
+ "exit.hall.library.here": "Haritzezko ate batek liburutegira darama.",
+ "exit.hall.guestroom.names": [
+  "ate arrosara"
+ ],
+ "exit.hall.guestroom.here": "Ate arrosa batek gonbidatuen gelara darama.",
+ "exit.hall.spinroom.names": [
+  "gora",
+  "eskaileretara"
+ ],
+ "exit.hall.spinroom.here": "Kiribil-eskailera batek dorrera igotzen du.",
+ "exit.hall.courtyard.names": [
+  "kanpora",
+  "atarira"
+ ],
+ "exit.hall.courtyard.here": "Gazteluko atariak kanpora darama, patiora.",
+ "exit.kitchen.hall.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.kitchen.hall.here": "Ateak areto nagusira itzultzen du.",
+ "exit.library.hall.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.library.hall.here": "Ateak areto nagusira itzultzen du.",
+ "exit.guestroom.hall.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.guestroom.hall.here": "Ateak areto nagusira itzultzen du.",
+ "exit.spinroom.hall.names": [
+  "behera",
+  "atzera"
+ ],
+ "exit.spinroom.hall.here": "Eskailerak areto nagusira jaisten du berriro.",
+ "exit.courtyard.hall.names": [
+  "barrura",
+  "gaztelura"
+ ],
+ "exit.courtyard.hall.here": "Gazteluko atariak barrura darama, areto nagusira.",
+ "exit.courtyard.garden.names": [
+  "langara"
+ ],
+ "exit.courtyard.garden.here": "Langa txiki batek gazteluko lorategira darama.",
+ "exit.courtyard.village.names": [
+  "zubi altxagarrira"
+ ],
+ "exit.courtyard.village.here": "Zubi altxagarria herrirantz jaisten da.",
+ "exit.courtyard.well.names": [
+  "behera",
+  "sokatik behera"
+ ],
+ "exit.courtyard.well.here": "Soka putzuan behera dago zintzilik.",
+ "exit.garden.courtyard.names": [
+  "atzera",
+  "langara"
+ ],
+ "exit.garden.courtyard.here": "Langak patiora itzultzen du.",
+ "exit.garden.cloudtop.names": [
+  "gora",
+  "igo"
+ ],
+ "exit.garden.cloudtop.here": "Babarrun-landarean gora igo zintezke.",
+ "exit.village.courtyard.names": [
+  "gaztelura",
+  "zubi altxagarrira"
+ ],
+ "exit.village.courtyard.here": "Bidea gazteluraino igotzen da.",
+ "exit.village.smithy.names": [
+  "sutegiko atera"
+ ],
+ "exit.village.smithy.here": "Txinpartak ateratzen dira sutegiko ate irekitik.",
+ "exit.village.forest_edge.names": [
+  "baso bidera",
+  "baso bidexkara"
+ ],
+ "exit.village.forest_edge.here": "Bidexka batek baso ilunera darama.",
+ "exit.village.bridge.names": [
+  "ibai bidera"
+ ],
+ "exit.village.bridge.here": "Bide bat ibairaino eta zubiraino jaisten da.",
+ "exit.village.harbor.names": [
+  "itsas bidera",
+  "portu bidera"
+ ],
+ "exit.village.harbor.here": "Bide bat itsasoraino eta portura jaisten da.",
+ "exit.smithy.village.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.smithy.village.here": "Ateak herrira itzultzen du.",
+ "exit.well.courtyard.names": [
+  "gora"
+ ],
+ "exit.well.courtyard.here": "Soka goitik dago zintzilik.",
+ "exit.well.meadow.names": [
+  "arrakalara",
+  "argira"
+ ],
+ "exit.well.meadow.here": "Argia harrien arteko arrakala batetik sartzen da.",
+ "exit.meadow.well.names": [
+  "atzera",
+  "arrakalara"
+ ],
+ "exit.meadow.well.here": "Harrien arteko arrakalak putzura itzultzen du.",
+ "exit.meadow.holle.names": [
+  "etxeko atera"
+ ],
+ "exit.meadow.holle.here": "Larrearen amaieran etxetxo bat dago.",
+ "exit.holle.meadow.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.holle.meadow.here": "Ateak larrera itzultzen du.",
+ "exit.forest_edge.village.names": [
+  "atzera",
+  "herri bidera"
+ ],
+ "exit.forest_edge.village.here": "Bidexkak herrira itzultzen du.",
+ "exit.forest_edge.deep_forest.names": [
+  "barrura",
+  "bidexkara"
+ ],
+ "exit.forest_edge.deep_forest.here": "Bidexka baso ilunean sartzen da.",
+ "exit.deep_forest.forest_edge.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.deep_forest.forest_edge.here": "Bidexka bat basotik ateratzen da.",
+ "exit.deep_forest.grandma.names": [
+  "amonaren bidexkara"
+ ],
+ "exit.deep_forest.grandma.here": "Bidexka batek amonaren etxera darama.",
+ "exit.deep_forest.gingerbread.names": [
+  "bidexka gozora"
+ ],
+ "exit.deep_forest.gingerbread.here": "Jengibre usaina duen bidexka bat zuhaitzen artean bihurgunka doa.",
+ "exit.deep_forest.mine.names": [
+  "harri bidexkara"
+ ],
+ "exit.deep_forest.mine.here": "Harrizko bidexka batek meategi batera darama.",
+ "exit.deep_forest.thornhedge.names": [
+  "arrosen bidexkara"
+ ],
+ "exit.deep_forest.thornhedge.here": "Arrosaz estalitako bidexka batek arantza hesi batera darama.",
+ "exit.deep_forest.rapunzel.names": [
+  "dorreko bidexkara"
+ ],
+ "exit.deep_forest.rapunzel.here": "Bidexka batek dorre garai batera darama.",
+ "exit.deep_forest.clearing.names": [
+  "su distirara",
+  "kera"
+ ],
+ "exit.deep_forest.clearing.here": "Su baten distira dir-dir ari da zuhaitzen artean.",
+ "exit.deep_forest.rabbit.names": [
+  "untxiaren bidexkara",
+  "haritzaren bidexkara"
+ ],
+ "exit.deep_forest.rabbit.here": "Bidexka estu batek haritz zahar batera darama.",
+ "exit.grandma.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.grandma.deep_forest.here": "Ateak basora itzultzen du.",
+ "exit.gingerbread.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.gingerbread.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.mine.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.mine.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.thornhedge.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.thornhedge.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.clearing.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.clearing.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.rapunzel.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.rapunzel.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "gora",
+  "iletik gora"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzelen ile urrekara soka bat bezala dago zintzilik.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "behera",
+  "atzera"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzelen ilea leihotik behera dago zintzilik.",
+ "exit.rabbit.deep_forest.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.rabbit.deep_forest.here": "Bidexkak basora itzultzen du.",
+ "exit.rabbit.hall_of_doors.names": [
+  "behera",
+  "zulora"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Untxiaren zuloa behera, behera, behera doa.",
+ "exit.hall_of_doors.rabbit.names": [
+  "gora",
+  "atzera"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Goi-goian eguneko argiaren zirkulu txiki bat ikusten duzu.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "ate txikira",
+  "atetxora"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "Ate txiki-txiki bat errezelaren atzean.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "atzera",
+  "ate txikira"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "Ate txikiak ateen aretora itzultzen du.",
+ "exit.alice_garden.tea_party.names": [
+  "teko bidexkara"
+ ],
+ "exit.alice_garden.tea_party.here": "Bidexka batek teetarako prestatutako mahai luze batera darama.",
+ "exit.alice_garden.croquet.names": [
+  "hesiko arkura",
+  "bihotzen arkura"
+ ],
+ "exit.alice_garden.croquet.here": "Hesiko arku batek kroket zelaira darama.",
+ "exit.tea_party.alice_garden.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.tea_party.alice_garden.here": "Bidexkak lorategira itzultzen du.",
+ "exit.croquet.alice_garden.names": [
+  "atzera",
+  "arkura"
+ ],
+ "exit.croquet.alice_garden.here": "Arkuak lorategira itzultzen du.",
+ "exit.croquet.garden.names": [
+  "ispiluan zehar",
+  "ispilu garaira",
+  "etxera"
+ ],
+ "exit.croquet.garden.here": "Ispilu garaiak gazteluko lorategia erakusten du, etxean.",
+ "exit.bridge.village.names": [
+  "atzera",
+  "herri bidera"
+ ],
+ "exit.bridge.village.here": "Bideak herrira itzultzen du.",
+ "exit.bridge.hollow_tree.names": [
+  "zubian zehar",
+  "beste ertzera",
+  "zeharkatu"
+ ],
+ "exit.bridge.hollow_tree.here": "Zubiak ibaia zeharkatzen du.",
+ "exit.hollow_tree.bridge.names": [
+  "atzera",
+  "zubira"
+ ],
+ "exit.hollow_tree.bridge.here": "Bideak zubira itzultzen du.",
+ "exit.hollow_tree.chamber1.names": [
+  "behera",
+  "zulora"
+ ],
+ "exit.hollow_tree.chamber1.here": "Zuhaitzeko zuloa ilunpera jaisten da.",
+ "exit.hollow_tree.copper_castle.names": [
+  "kobrezko bidera",
+  "bidera"
+ ],
+ "exit.hollow_tree.copper_castle.here": "Bide batek kobrezko gaztelu distiratsu batera darama.",
+ "exit.chamber1.hollow_tree.names": [
+  "gora",
+  "atzera"
+ ],
+ "exit.chamber1.hollow_tree.here": "Bidea zuhaitzera igotzen da berriro.",
+ "exit.chamber1.chamber2.names": [
+  "aurrera",
+  "hurrengo atera"
+ ],
+ "exit.chamber1.chamber2.here": "Ate batek hurrengo gelara darama.",
+ "exit.chamber2.chamber1.names": [
+  "atzera"
+ ],
+ "exit.chamber2.chamber1.here": "Ateak lehen gelara itzultzen du.",
+ "exit.chamber2.chamber3.names": [
+  "aurrera",
+  "hurrengo atera"
+ ],
+ "exit.chamber2.chamber3.here": "Ate batek hurrengo gelara darama.",
+ "exit.chamber3.chamber2.names": [
+  "atzera"
+ ],
+ "exit.chamber3.chamber2.here": "Ateak bigarren gelara itzultzen du.",
+ "exit.copper_castle.hollow_tree.names": [
+  "atzera"
+ ],
+ "exit.copper_castle.hollow_tree.here": "Bideak zuhaitz hutsera itzultzen du.",
+ "exit.cloudtop.garden.names": [
+  "behera"
+ ],
+ "exit.cloudtop.garden.here": "Babarrun-landareak gazteluko lorategira jaisten du berriro.",
+ "exit.cloudtop.giant_gate.names": [
+  "hodei bidera",
+  "bide zurira"
+ ],
+ "exit.cloudtop.giant_gate.here": "Bide zuriak erraldoiaren gaztelura darama.",
+ "exit.giant_gate.cloudtop.names": [
+  "atzera",
+  "bidera"
+ ],
+ "exit.giant_gate.cloudtop.here": "Bideak babarrun-landarera itzultzen du.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "barrura"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "Ate erraldoiak barrura darama.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "kanpora",
+  "atzera"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "Irteera, aterantz.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "ate handira"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "Ate erraldoi batek erraldoiaren aretora darama.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "Ateak sukaldera itzultzen du.",
+ "exit.harbor.village.names": [
+  "atzera",
+  "herri bidera"
+ ],
+ "exit.harbor.village.here": "Bidea herrira igotzen da berriro.",
+ "exit.harbor.beach.names": [
+  "harea",
+  "hondartzako bidexkara"
+ ],
+ "exit.harbor.beach.here": "Kostako bidexka batek hondartzara darama.",
+ "exit.harbor.city.names": [
+  "hiriko atera",
+  "hiri bidera"
+ ],
+ "exit.harbor.city.here": "Bideak enperadorearen hirira darama.",
+ "exit.beach.harbor.names": [
+  "atzera"
+ ],
+ "exit.beach.harbor.here": "Hondartzako bidexkak portura itzultzen du.",
+ "exit.beach.sea_cave.names": [
+  "itsasora",
+  "uretara",
+  "ur azpira"
+ ],
+ "exit.beach.sea_cave.here": "Olatuak apurtzen dira. Nonbait behean itsas sorginaren haitzuloa dago.",
+ "exit.sea_cave.beach.names": [
+  "gora",
+  "atzera"
+ ],
+ "exit.sea_cave.beach.here": "Goi-goian argiak distira egiten du olatuen gainean.",
+ "exit.city.harbor.names": [
+  "atzera",
+  "portu bidera"
+ ],
+ "exit.city.harbor.here": "Bideak portura itzultzen du.",
+ "exit.city.desert.names": [
+  "basamortuko atera",
+  "basamortu bidera"
+ ],
+ "exit.city.desert.here": "Harresiko ate batek basamortura ematen du.",
+ "exit.desert.city.names": [
+  "atzera"
+ ],
+ "exit.desert.city.here": "Hiriko harresiak dardarka daude zure atzean beroarekin.",
+ "exit.desert.aladdin_cave.names": [
+  "barrura",
+  "dunara"
+ ],
+ "exit.desert.aladdin_cave.here": "Haitzulo bat irekitzen da duna baten saihetsean.",
+ "exit.aladdin_cave.desert.names": [
+  "kanpora",
+  "atzera"
+ ],
+ "exit.aladdin_cave.desert.here": "Irteera, basamorturantz.",
+ "say.apples_fall": "Sagarrondoa astintzen duzu, eta sagarrak euria bezala erortzen dira. —Eskerrik asko! —diote adarrek hasperenka.",
+ "say.balcony_locked": "—Oraindik ez —dio erregeak—. Lehenik ekarri hiru altxorrak: Ispilua, Pindar-kutxa eta Urrezko Antzara.",
+ "say.ball_taken": "Urrezko pilota hartzen duzu. —Gorde ezazu —dio Rapunzelek—. Norbaitek hemen ahaztu zuen. Igel baten kontu bat.",
+ "say.beans_grow": "Babarrunak lur bigunean sartzen dituzu. Lurrak burrunba egiten du eta, kraska eta karraska, babarrun-landare erraldoi bat zerurantz ateratzen da, gora eta gora, hodeien artean desagertu arte!",
+ "say.beds_shaken": "Ohe-estalkiak leihotik astintzen dituzu, lumak hegan doaz, eta behean munduan elurra hasten da. —Zein laguntzaile ona zaren —dio Holle andreak, eta atetik berriro igarotzean, urre euria erortzen da zure inguruan.",
+ "say.book_read": "Orriak pasatzen dituzu. «Bazen behin...», eta gero hitzak desagertzen dira. Orri zuri batean norbaitek idatzi du: «Hodeien Erresumaren jabetza.» Istorioak salbatu behar dira!",
+ "say.cant_breathe": "Ezin zara itsasoan sartu. Arnasa hartzeko zerbait behar duzu.",
+ "say.cat_1": "—Hemen denok gaude eroak —dio airean dagoen irribarreak—. Ni eroa naiz. Zu eroa zara. —Nola dakizu eroa naizela? —Hala izan behar duzu, bestela ez zinen etorriko.",
+ "say.cat_2": "Irribarrea zure ondoan dabil hegan. —Nora joan nahi duzun ez badakizu, berdin dio zein bide hartzen duzun.",
+ "say.cat_3": "—Gero eta bitxiagoa! —dio Cheshireko Katuaren irribarreak.",
+ "say.cat_4": "Cheshireko Katua isatsetik hasita agertzen da. —Erreginak zure burua nahi du —dio alai—. Denen burua nahi du.",
+ "say.cat_queen": "Irribarre bat agertzen da airean, eta gero katu baten gainerakoa. —Erreginaren ispilua nahi duzu —dio Cheshireko Katuak—. Baina kontuz arrosekin. Arrosa zuriak gorroto ditu. —Gero katua desagertzen da, eta irribarrea bakarrik geratzen da.",
+ "say.cook_cake": "—Ai, Emkay! —dio sukaldariak—. Eramango al diozu ezti-pastel hau basoko amonari? Txanogorritxo ez zen inoiz etorri bila. —Ezti-pastel bat jartzen du mahai gainean.",
+ "say.daughter_name": "Basoan entzun zenuen izena xuxurlatzen duzu. Errotariaren alaba jauzi batean zutitzen da: —Ez al zara... Rumpelstiltskin? —Garrasi batekin gizontxo bat agertzen da, hain gogor jotzen du lurra oinarekin ezen zorua zeharkatzen baitu, eta desagertu egiten da. Zegoen tokian urrezko hari-mataza bat dago.",
+ "say.daughter_sad": "—Lastoa urre bihurtzen dit iruten —dio errotariaren alabak zotinka—, baina orain dena nahi du. Bere izena jakingo banu!",
+ "say.dog1_blocks": "Te-katilu begiko txakurrak marmar egiten du. Ez dizu pasatzen uzten.",
+ "say.dog1_calm": "Amantala zabaltzen duzu. Te-katilu begiko txakurrak gainera jauzi egiten du, kiribildu egiten da eta isatsa mugitzen du.",
+ "say.dog2_blocks": "Errota-harri begiko txakurrak marmar egiten du. Ez dizu pasatzen uzten.",
+ "say.dog2_calm": "Amantala zabaltzen duzu. Errota-harri begiko txakurra gainean etzaten da eta pozik hasperen egiten du.",
+ "say.dog3_calm": "Amantala zabaltzen duzu. Dorre Biribil begiko txakurrak luzaroan begiratzen dizu; gero amantalaren gainean etzaten da eta burua hanken gainean jartzen du.",
+ "say.door_tiny": "Ate txikia txikiegia da zuretzat. Besoa ere ez zaizu sartzen.",
+ "say.drink_me": "Botiltxotik edaten duzu. Gerezi-tarta, krema eta ogi txigortu zaporea du, eta txikitzen eta txikitzen zara ate txikia baino handiagoa ez zaren arte.",
+ "say.duckling_swan": "Ahatetxo itsusiaren isla begiratzen duzu uretan. —Begira —diozu. Ahatetxoak begiratzen du eta zisne zuri eder bat ikusten du. Lepo luzea luzatzen du eta besteengana hegan joaten da.",
+ "say.emperor_truth": "Denek txalotzen dituzte enperadorearen jantzi berriak. Ondo begiratzen duzu eta, robot zintzoa zarenez, ikusten duzuna esaten duzu: —Baina biluzik dago! —Isiltasuna. Gero mutiko batek barre egiten du, eta gero denek. Enperadorea gorritu egiten da, baina burua tente mantentzen du eta desfilatzen jarraitzen du.",
+ "say.forest_dark": "Baso iluna gau beltza bezain iluna dago. Argirik gabe ez zara sartzen.",
+ "say.gate_shut": "Atea handiegia da irekitzeko. Jo egiten duzu, baina inork ez du erantzuten.",
+ "say.genie": "Lanpara igurzten duzu. Kea ateratzen da, eta jeinu urdin erraldoi bat irteten da mokotik. —Hiru desio, nagusia! —Aske izatea desio dut zuretzat —diozu. Jeinuak begira-begira dauka; gero barre eta barre egiten du eta dunen gainetik hegan joaten da oihuka: —Aske! Inork ez du hori inoiz desiatzen!",
+ "say.giant_sleeps": "Itsas harparen sokak jotzen dituzu. Musikak aretoa betetzen du hondartzako olatuek bezala. Erraldoiak aho zabalka egiten du... eta aho zabalka... eta burua mahai gainera erortzen zaio danbateko batez. Trumoia bezala egiten du zurrunga.",
+ "say.girl_bread": "Ogi beroa ematen diozu pospolo saltzaile txikiari. Besarkatu egiten du eta, lehen aldiz, irribarre egiten du. —Orduan gaur gauean ez dut pospolorik piztu beharko —dio. Ipuin zaharrean hotzez hiltzen zen, baina ez honetan.",
+ "say.glass_dull": "Ispiluan zeure burua bakarrik ikusten duzu. Zerbait falta da funtziona dezan.",
+ "say.glass_home": "Lorategiko hormako ispilu zaharretik ateratzen zara, gazteluko lorategian berriro. Ipuin-kontalariaren Ispilua salbu dago zurekin.",
+ "say.goat_troll": "Akerra askatzen duzu. Adar bihurrituak jaisten ditu eta zubian zehar oldartzen da. Trip, trap, trip, trap... DANBA! Trolla hegan ateratzen da eta urrun erortzen da, ibaian. Akerra beste ertzean bazkatzen da eta ez du itzuli nahi.",
+ "say.goose_stuck": "—FI, FA, FO, FUM! —orroa egiten du erraldoiak, ukabilaz mahaia joz. Atzera jauzi egiten duzu. Antzara dagoen tokian geratzen da.",
+ "say.goose_taken": "Urrezko kaiola irekitzen duzu eta Urrezko Antzara ateratzen duzu. Pozik kiribiltzen da zure besoetan. Txoko batetik ahots amorratu bat dator: —NIRE antzara da hori! Nik erosi nuen! Tiketa daukat! —Baina erraldoiak zurrunga besterik ez du egiten.",
+ "say.hair_down": "—Rapunzel, Rapunzel, bota zure ilea! —oihu egiten duzu. Eta ile-txirikorda urrekara luze bat jaisten da, lurreraino.",
+ "say.hans_1": "Hans Traketsak bere kablearekin estropezu egiten du. —Ez da ezer gertatzen! Ez da ezer gertatzen!",
+ "say.hans_2": "—Aitak dio egunen batean errege izango naizela —dio Hansek—. Baina pantaila ere ezin dut alde onera jarri.",
+ "say.hans_3": "—Denek Hans Traketsa deitzen didate —dio—. Baina ipuin zaharrean, Hansek irabazten zuen azkenean. Ez?",
+ "say.hans_4": "Hansen pantailak gurpiltxo bat erakusten du biraka denbora batez. —Barkatu. Pentsatzen ari naiz.",
+ "say.hans_5": "—Zuk dena dakizu egiten, Emkay —dio Hansek—. Nik gauza bitxiak bakarrik dakizkit egiten. Baina gauza bitxiak batzuetan baliagarriak dira!",
+ "say.hans_clog": "—Eta hemen duzu eskalapoi zahar bat! —dio Hansek harro—. Ez du uhalik, baina primeran flotatzen du. Gazteluko zuloan probatu nuen. Eta gero barrura erori nintzen.",
+ "say.hans_crow": "Hansek poltsikoetan miatzen du. —Bele bat ere aurkitu dut! Denek diote ez duela ezertarako balio. Hitz bakarra daki. —Bele bat putzuaren ertzera hegan doa—. Kra!",
+ "say.hans_goat": "—Oi! Emkay! —Hans Traketsaren pantaila pizten da. Aurrera estropezu egiten du eta ia putzura erortzen da—. Abenturara zoaz? Eraman nire akerra! Beste inork ez du nahi. Dena botatzen du.",
+ "say.hans_more": "—Lokatza ere badut —dio Hansek—, baina ziur ez duzula nahi.",
+ "say.hatter_crow": "Belea altxatzen duzu. —Kra! —dio beleak. Kapelagileak begira-begira dauka. —Bele bat! Bele bat idazmahai bat bezala, biak... kra! Kra! —Hain barre handia egiten du, ezen aulkitik erortzen baita—. Tori, opari bat —dio arnasestuka, eta pintura gorrizko pote bat bultzatzen du mahaian zehar. Belea bere kapelan pausatzen da eta han geratzen da.",
+ "say.hedge_opens": "Hesiari begiratzen diozun bitartean, kimuak ehun arrosatan irekitzen dira, eta arantzak alde batera egiten dira. Ehun urte igaro dira. Barruan nonbait, gaztelu oso batek aho zabalka egiten du eta esnatzen da, eta norbait kexatzen da ahia hoztu dela.",
+ "say.hen_look": "Oiloak urrezko arrautza bat erruten du, begiratu eta aho zabalka egiten du. —Utzi —dio kakaraka—. Antzara behar duzu.",
+ "say.hint_balcony": "Eraman hiru altxorrak tronu aretora eta irten balkoira!",
+ "say.hint_beans": "Urrezko Antzara goian dago, hodeietan. Oso gora hazten den zerbait behar duzu.",
+ "say.hint_bottle": "Ateen aretoan: hartu botiltxoa eta erabili.",
+ "say.hint_cloth": "Itsas sorginaren haitzuloan, erabili oihala itsas sorginari.",
+ "say.hint_crow": "Kapelagileak igarkizun bat du: zertan dira berdinak bele bat eta idazmahai bat?",
+ "say.hint_crow_2": "Hansek gauza gehiago ditu poltsikoetan. Begiratu berriro.",
+ "say.hint_dark": "Baso iluna gau beltza bezain iluna dago.",
+ "say.hint_dogs": "Hiru txakurrek zaintzen dituzte zuhaitz azpiko gelak.",
+ "say.hint_dogs_2": "Erabili amantala txakur bakoitzari.",
+ "say.hint_giant": "Erraldoiak antzara zaintzen du. Lokartzeko zerbait behar duzu.",
+ "say.hint_goat": "Ibaiko zubiaren azpian troll bat bizi da. Trollek beldurra diete akerrei.",
+ "say.hint_goat_2": "Hansek aker bat du. Begiratu Hans patioan.",
+ "say.hint_gold": "Holle andre atsegina putzuaren hondoan bizi da.",
+ "say.hint_goose": "Hartu antzara erraldoia lo dagoen bitartean.",
+ "say.hint_harp": "Erraldoiaren aretoan, erabili harpa erraldoiari.",
+ "say.hint_hatter": "Kapelagileak gustura jasoko luke bere igarkizunaren erantzuna.",
+ "say.hint_hatter_2": "Eroen askarian, esan: erabili belea kapelagileari.",
+ "say.hint_holle": "Holle andrearen etxetxoan: erabili ohe-estalkiak. (Basoko gizontxo batek urrezko zerbait lortzeko beste modu bat ezagutzen du.)",
+ "say.hint_lantern": "Herriko errementariak farol bat du.",
+ "say.hint_mermaid": "Hondartzako lamiatxoak ahotsa galdu du. Begiratu.",
+ "say.hint_mirror": "Begiratu erregina, hartu ispilua eta itzuli etxera ispilu garaian zehar.",
+ "say.hint_plant": "Babarrun magikoek lur ona behar dute.",
+ "say.hint_plant_2": "Gazteluko lorategian, erabili babarrunak baratzari.",
+ "say.hint_queen": "Orain agian Bihotzetako Erregina umore hobean dago.",
+ "say.hint_rabbit": "Jarraitu untxi zuriari: haritz zahar baten azpian bizi da baso ilunean.",
+ "say.hint_rope": "Herriko agureak babarrun magikoak saltzen ditu urrezko zerbaiten truke. Urrea dago putzuaren hondoan.",
+ "say.hint_roses": "Bihotzetako Erreginak arrosa zuriak gorroto ditu.",
+ "say.hint_roses_2": "Mirarien lorategian, esan: erabili pintura arrosondoei.",
+ "say.hint_seawitch": "Itsas sorginak lamiaren ahotsa du. Edozer egingo luke arropa ederrengatik.",
+ "say.hint_seller": "Herrian, erabili urrea babarrun saltzaileari.",
+ "say.hint_shell": "Erabili maskorra lamiatxoari.",
+ "say.hint_start": "Erregeak hiru altxor behar ditu: Ipuin-kontalariaren Ispilua, Pindar-kutxa eta Urrezko Antzara.",
+ "say.hint_tailors": "Begiratu jostunak enperadorearen hirian.",
+ "say.hint_tinderbox": "Hartu pindar-kutxa hirugarren gelan.",
+ "say.hint_treasures": "Hasi gazteluan. Joan Hans Traketsarengana patioan eta herriko sutegira.",
+ "say.hint_troll": "Zubi azpiko trollak ez dizu pasatzen uzten.",
+ "say.hint_troll_2": "Zubian, esan: erabili akerra trollari.",
+ "say.hint_well": "Hartu soka sutegian, eta erabili soka patioko putzuari.",
+ "say.hint_wife": "Begiratu erraldoiaren emaztea atean.",
+ "say.hint_witch": "Zuhaitz hutsaren ondoko sorginak zuhaitz barruko zerbait nahi du.",
+ "say.hint_witch_2": "Begiratu sorgina zuhaitz hutsaren ondoan.",
+ "say.king_1": "—Gaztea nintzenean —dio erregeak—, nire begiak ziren herrialdeko distiratsuenak. —Bere pixelek dir-dir egiten dute.",
+ "say.king_2": "—Hansek asmo onak ditu —dio erregeak hasperenka—. Denarekin estropezu egiten du, besterik ez. Batez ere bere buruarekin.",
+ "say.king_3": "—Ez fidatu Hodeien Erresumako Printzeaz —dio erregeak—. Dena agintzen du eta dena gordetzen du beretzat.",
+ "say.king_look": "Mark Lehena erregearen pixel begiek kliskatzen dute. —Hiru altxor, Emkay. Ispilua dena buruz behera dagoen tokian dago. Pindar-kutxa zuhaitz huts baten azpian dago. Eta Antzara... Antzara goian dago, hodeietan.",
+ "say.mermaid_pearl": "Lamiatxoak ezin du hitz egin, baina zuri begiratzen dizu, gero itsasoari, eta eztarria seinalatzen du. Perla bat jartzen dizu eskuan eta sakonera seinalatzen du: itsas sorginaren haitzuloa.",
+ "say.mermaid_sings": "Maskorra ematen diozu lamiatxoari. Ezpainetara eramaten du, eta ahotsa itzultzen zaio, kanpaia bezain garbi. Pozez kantatzen du, eta olatuek berarekin kantatzen dute. Gero itsas hondoko urrezko harpa bat ematen dizu. —Bere musikak edonor lokartzen du —dio—. Baita erraldoiak ere.",
+ "say.no_beanstalk": "Ezin zara zerura igo, igotzeko zerbait gabe ez behintzat.",
+ "say.oven_bread": "—Atera gaitzazu, atera gaitzazu! —oihu egiten dute ogiek. Labea irekitzen duzu eta belarrera ateratzen dituzu, urrekara eta prest.",
+ "say.pea_found": "Hogei koltxoien azpian arrastaka sartzen zara. Behe-behean ilar bat dago! Ez da harritzekoa azken printzesak hain gaizki lo egin izana.",
+ "say.prince_1": "—Zertarako gorde zure istorioak etxean —dio Hodeien Erresumako Printzeak— nik zuretzat gorde ditzakedanean? Hileroko kuota txiki baten truke.",
+ "say.prince_2": "—Sinatu hemen —dio Printzearen ahots eztitsuak—. Eta hemen. Eta hemen. Ez irakurri, aspergarria da.",
+ "say.prince_3": "—Entzun besterik ez dut nahi —dio Printzeak—. Dena. Denbora guztian.",
+ "say.prince_4": "—Mark errege zaharra zaharkituta dago —dio Printzeak—. Eguneratu niregana!",
+ "say.prince_bridge": "Urrezko distira batek dir-dir egiten du txoko batean, eta ahots eztitsu batek dio: —Arratsalde on. Hodeien Erresumako Printzea naiz. Troll hori niretzat lan egiten du. Esan dezagun hamar istorio hilean, eta pasatzen uzten dizut?",
+ "say.prince_hello": "Urrezko distira pizten da. —Ongi etorri Hodeien Erresumara! —dio Printzeak—. Hemen goian dena da nirea. Antzara, harpa, istorioak. Begiratu dezakezu. Begiratzeak gehigarria balio du.",
+ "say.princess_free": "Pindar-kutxarekin txinpartak ateratzen dituzu: bat, bi, hiru aldiz. Fuuu! Hiru txakurrak korrika iristen dira, kobrezko ateak zabal-zabal irekitzen dituzte, eta printzesa eguzkitara ateratzen da. —Aske! —dio barrez.",
+ "say.queen_angry": "—Arrosa zuriak! —garrasi egiten du Bihotzetako Erreginak lorategia seinalatuz—. Moztu buruak! Moztu denei burua! —Ez du beste ezertaz hitz egin nahi.",
+ "say.queen_mirror": "Bihotzetako Erreginak arrosa gorriak ikusten ditu eta ehun urtetan lehen aldiz irribarre egiten du. —Bikain! Bikain! Sari bat merezi duzu. —Ispilu bat botatzen du belarrera—. Egia erakusten du. Ezin dut jasan.",
+ "say.rabbit_look": "Untxi zuriak erlojuari begiratzen dio. —Ai, ai! Berandu iritsiko naiz! —dio txilioka, eta zulora murgiltzen da. Nonbait irribarre bat agertzen da airean, katurik gabe: «Jarraitu untxiari. Denek egiten dute.»",
+ "say.redcap_lost": "—Amonarenera nindoan —dio Txanogorritxok—, eta gero zulo batetik erori nintzen eta tea eman zidaten. —Etxerako bidea erakusten diozu. Eskerrak ematen dizkizu eta jauzika joaten da ipuin zuzena bilatzera.",
+ "say.rope_tied": "Soka putzuari lotzen diozu eta ilunpera erortzen uzten duzu. Nahikoa luzea da, justu-justu.",
+ "say.roses_painted": "Kartei laguntzen diezu arrosa zuriak gorriz margotzen. Begi-itxi-ireki batean arrosondo guztiak sua bezain gorri daude. —Salbu! —diote kartek xuxurlaka.",
+ "say.rumpel_song": "Gizontxoak suaren inguruan dantza egiten du eta kantatzen du: «Gaur labean, bihar garagardoa, eta gero errotariaren alabaren irun-gurpila eramango dut! Zorionez inork ez daki Rumpelstiltskin naizela!» Izen hori gogoan gordetzen duzu.",
+ "say.seawitch_cloth": "Oihal ikusezina zabaltzen duzu. Itsas sorginaren begiak izugarri irekitzen dira. —Munduko oihalik ederrena! Pertsona azkarrek bakarrik ikus dezakete, eta nik ikusten dut! —Kendu egiten dizu eta maskor kantaria ematen dizu—. Gorde ahots tonto hori. Orain zerbait hobea daukat.",
+ "say.seller_gold": "Agureak txanpon bati hozka egiten dio, baietz egiten du buruarekin eta babarrun eskukada bat isurtzen du iturriaren ertzean. —Landatu lur onean —dio xuxurlaka—. Eta heldu gogor.",
+ "say.seller_look": "—Babarrun magikoak —dio agureak xuxurlaka—. Babarrun magikoak urrezko zerbaiten truke. Edozer, urrezkoa bada.",
+ "say.seller_thread": "Agureak urrezko haria hatzen artean pasatzen du eta irribarre egiten du. —Urre irundua! Horrek balio du. —Babarrun eskukada bat isurtzen du iturriaren ertzean.",
+ "say.snow_wakes": "Beirazko hilkutxaren gainean makurtzen zara eta ukondoarekin kolpe bat ematen diozu. Hilkutxak dardara egiten du, sagar puska Elurtxuriren eztarritik ateratzen da, eta begiak irekitzen ditu. Zazpi ipotxak berehala hasten dira kantari.",
+ "say.tailors_cloth": "—A, gustu oneko bezero bat! —diote jostunek—. Eraman gure oihalik ederrenaren biribilki bat. Pertsona azkarrek bakarrik ikus dezakete. —Biribilki huts bat ematen dizute eta begi-keinu bat egiten diote elkarri.",
+ "say.thumbelina_boat": "Eskalapoi zaharra uretan jartzen duzu. Erpurutxok barrura jauzi egiten du, haizeak hosto bat puzten du bela gisa, eta barrez itsasoratzen da herrialde beroetara. —Eman eskerrak Hansi nire partez! —oihukatzen du.",
+ "say.tinderbox_stuck": "Txakur handiak marmar egiten du, bularraren hondotik. Pindar-kutxa dagoen tokian uzten duzu.",
+ "say.tinderbox_taken": "Pindar-kutxa zaharra hartzen duzu. Gora igotzen zaren bitartean, sorginaren marmarra entzuten duzu: —Gorde dezala. Inoiz ez zuen nik nahi nuena egin.",
+ "say.tower_high": "Dorreak ez du aterik ez eskailerarik. Leihoa bakarrik, goi-goian.",
+ "say.troll_blocks": "—Nor dabil trostan nire zubian? —orroa egiten du trollak bidea itxiz. Ezin zara pasatu.",
+ "say.well_deep": "Putzua sakonegia da soka gabe jaisteko.",
+ "say.wife_lets_in": "—Ai, txiki bat! —dio erraldoiaren emazteak—. Azkar, sartu nire senarrak usaindu baino lehen. Umore txarrez dago: Printzeak antzara hori zaintzeko agindu dio gau eta egun. —Ate erraldoia behar adina irekitzen du.",
+ "say.witch_apron": "—Robot ona —dio sorginak karrankaka, eta bere amantal urdina zure oinetara botatzen du—. Zabaldu eta jarri txakurrak gainean. Horrela ez zaituzte hozka egingo.",
+ "say.witch_bone": "Sorginak eskua kaiolan sartzen duenean Hanselen hatza ukitzeko, hezur luze eta mehea luzatzen diozu. —Argalegia oraindik! —garrasi egiten du, eta azukre gehiagoren bila doa. Kanpoan dagoen bitartean, Hansel eta Gretel kaiolatik ihes egiten dute eta etxera korrika doaz eskutik helduta.",
+ "say.wolf_cake": "Ezti-pastela eskaintzen diozu. Otsoak ahokada batean irensten du, eta beste bat, eta beste bat, eta lo sakonean erortzen da, zurrungaka. Armairuko ateak karraska egiten du, eta benetako amona ateratzen da. —Eskerrik asko, neska! Baina non sartu ote da nire biloba?"
+}

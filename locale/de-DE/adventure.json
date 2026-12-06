@@ -1,0 +1,1670 @@
+{
+ "title": "Emkays Abenteuer",
+ "names": [
+  "emkays abenteuer",
+  "emkay's quest",
+  "das märchenabenteuer",
+  "märchenland",
+  "könig mark"
+ ],
+ "about": "Der alte König Mark der Erste erlischt langsam, und die Märchen im Märchenland geraten durcheinander. Die junge Emkay muss die drei Schätze finden, bevor die letzte Seite des großen Märchenbuchs leer wird.",
+ "intro": [
+  "Es war einmal, im Königreich Märchenland, ein alter König namens Mark der Erste. Er hatte ein ovales Gesicht, zwei runde Augen aus kleinen Lichtern und einen Mund aus winzigen Pixeln.",
+  "Doch jetzt flackern die Lichter des Königs, und die Märchen geraten durcheinander. Rotkäppchen ist bei einer verrückten Teegesellschaft aufgetaucht, und ein Troll ist unter die falsche Brücke gezogen.",
+  "Am schlimmsten aber: Der Fürst des Wolkenreichs will alle Geschichten kaufen und wegsperren, wo nur er sie hören kann.",
+  "\"Emkay,\" sagt der König, und seine Pixelaugen blinken. \"Du bist jung und mutig und kannst von allem ein bisschen. Finde die drei Schätze: den Erzählerspiegel, das Feuerzeug und die Goldene Gans. Bring sie mir – und halte unsere Geschichten frei.\""
+ ],
+ "win": [
+  "Du trittst mit dem Spiegel, dem Feuerzeug und der Goldenen Gans auf den Balkon. Unten hat sich das ganze Reich versammelt – Prinzessinnen, Zwerge, Riesen, Ziegenböcke und ein sehr schlammiger Prinz.",
+  "Der Spiegel zeigt allen die Wahrheit, das Feuerzeug ruft die drei großen Hunde, und die Gans schnattert vor Freude. Hoch oben im Himmel knallt der Fürst des Wolkenreichs sein Fenster zu.",
+  "Die Augen von König Mark dem Ersten leuchten heller als seit Jahren. \"Unsere Geschichten sind wieder offen, frei und unsere eigenen,\" sagt er und setzt dir eine Krone auf. Sie ist nicht aus Gold. Sie ist offen, damit jeder sehen kann, wie sie funktioniert.",
+  "Der tollpatschige Hans stolpert über den Teppich und jubelt am lautesten. Lang lebe Königin Emkay – und wenn sie nicht gestorben sind, dann leben sie noch heute."
+ ],
+ "room.throne.name": "der Thronsaal",
+ "room.throne.names": [
+  "thronsaal",
+  "den thronsaal",
+  "der thronsaal",
+  "saal des königs"
+ ],
+ "room.throne.description": "Der Thronsaal von Märchenland. Rote Banner hängen von den Wänden, und auf einem hohen Thron sitzt der alte König Mark der Erste.",
+ "room.balcony.name": "der Balkon",
+ "room.balcony.names": [
+  "balkon",
+  "den balkon",
+  "der balkon"
+ ],
+ "room.balcony.description": "Der Balkon.",
+ "room.hall.name": "der Rittersaal",
+ "room.hall.names": [
+  "rittersaal",
+  "den rittersaal",
+  "der rittersaal",
+  "große saal",
+  "den großen saal",
+  "die halle"
+ ],
+ "room.hall.description": "Der große Rittersaal des Schlosses, mit schwarz-weißem Boden und Türen in alle Richtungen. Eine Treppe windet sich in einen Turm hinauf.",
+ "room.kitchen.name": "die Küche",
+ "room.kitchen.names": [
+  "küche",
+  "die küche",
+  "schlossküche"
+ ],
+ "room.kitchen.description": "Die Schlossküche. Die Töpfe blubbern, und es duftet nach Zimt und verbranntem Zucker.",
+ "room.library.name": "die Bibliothek",
+ "room.library.names": [
+  "bibliothek",
+  "die bibliothek"
+ ],
+ "room.library.description": "Die Schlossbibliothek, voller Bücher vom Boden bis zur Decke – jedes Märchen, das je erzählt wurde.",
+ "room.guestroom.name": "das Gästezimmer",
+ "room.guestroom.names": [
+  "gästezimmer",
+  "das gästezimmer",
+  "schlafzimmer"
+ ],
+ "room.guestroom.description": "Ein Gästezimmer für Prinzessinnen auf Besuch. Das Bett ist so hoch, dass man eine Leiter braucht, um hineinzukommen.",
+ "room.spinroom.name": "die Turmkammer",
+ "room.spinroom.names": [
+  "turmkammer",
+  "die turmkammer",
+  "spinnkammer",
+  "den turm",
+  "turm"
+ ],
+ "room.spinroom.description": "Eine runde Kammer ganz oben im Turm, mit Stroh auf dem Boden und einem Spinnrad am Fenster.",
+ "room.courtyard.name": "der Schlosshof",
+ "room.courtyard.names": [
+  "schlosshof",
+  "den schlosshof",
+  "der schlosshof",
+  "hof",
+  "den hof"
+ ],
+ "room.courtyard.description": "Der Schlosshof. Hühner picken zwischen den Pflastersteinen, und in der Ecke steht ein alter Brunnen.",
+ "room.garden.name": "der Schlossgarten",
+ "room.garden.names": [
+  "schlossgarten",
+  "den schlossgarten",
+  "garten",
+  "den garten"
+ ],
+ "room.garden.description": "Der Schlossgarten mit Rosen, einer Sonnenuhr und einem Stück frisch umgegrabener Erde. Ein alter Spiegel hängt an der Gartenmauer.",
+ "room.village.name": "das Dorf",
+ "room.village.names": [
+  "dorf",
+  "das dorf",
+  "ins dorf",
+  "dorfplatz"
+ ],
+ "room.village.description": "Der Dorfplatz. Kleine schiefe Häuser lehnen sich aneinander, und Wege führen in alle Richtungen.",
+ "room.smithy.name": "die Schmiede",
+ "room.smithy.names": [
+  "schmiede",
+  "die schmiede"
+ ],
+ "room.smithy.description": "Die Schmiede des Schmieds. Funken sprühen aus der Esse, und an jeder Wand hängt Werkzeug.",
+ "room.well.name": "der Grund des Brunnens",
+ "room.well.names": [
+  "grund des brunnens",
+  "den grund des brunnens",
+  "brunnengrund"
+ ],
+ "room.well.description": "Der Grund des Brunnens – aber er ist nicht nass. Ein sanftes Licht scheint durch einen Spalt zwischen den Steinen, und auf der anderen Seite hörst du Vögel singen.",
+ "room.meadow.name": "Frau Holles Wiese",
+ "room.meadow.names": [
+  "frau holles wiese",
+  "wiese",
+  "die wiese"
+ ],
+ "room.meadow.description": "Eine sonnige Wiese, auf der Blumen in allen Farben wachsen. Ein Backofen steht im Gras, und ein Apfelbaum hängt voller Früchte.",
+ "room.holle.name": "Frau Holles Häuschen",
+ "room.holle.names": [
+  "frau holles häuschen",
+  "häuschen",
+  "das häuschen",
+  "ins häuschen"
+ ],
+ "room.holle.description": "Ein gemütliches kleines Häuschen mit weißen Gardinen. Große, flauschige Federbetten lüften im Fenster.",
+ "room.forest_edge.name": "der Waldrand",
+ "room.forest_edge.names": [
+  "waldrand",
+  "den waldrand",
+  "der waldrand",
+  "wald",
+  "den wald"
+ ],
+ "room.forest_edge.description": "Der Rand des finsteren Waldes. Der Pfad verschwindet zwischen riesigen schwarzen Bäumen.",
+ "room.deep_forest.name": "der finstere Wald",
+ "room.deep_forest.names": [
+  "finstere wald",
+  "den finsteren wald",
+  "tiefen wald",
+  "den tiefen wald"
+ ],
+ "room.deep_forest.description": "Tief im finsteren Wald. Pfade winden sich in alle Richtungen zwischen den Bäumen, und Eulen rufen in den Zweigen.",
+ "room.grandma.name": "Großmutters Haus",
+ "room.grandma.names": [
+  "großmutters haus",
+  "zu großmutter",
+  "großmutters häuschen"
+ ],
+ "room.grandma.description": "Großmutters kleines Haus, mit einem Schaukelstuhl und einem Bett in der Ecke. Etwas im Bett schnarcht sehr laut.",
+ "room.gingerbread.name": "das Lebkuchenhaus",
+ "room.gingerbread.names": [
+  "lebkuchenhaus",
+  "das lebkuchenhaus",
+  "zum lebkuchenhaus",
+  "hexenhaus"
+ ],
+ "room.gingerbread.description": "Ein Haus aus Lebkuchen, mit einem Dach aus Kuchen und Fenstern aus hellem Zucker. Es duftet herrlich – und ein bisschen gefährlich.",
+ "room.mine.name": "das Bergwerk der Zwerge",
+ "room.mine.names": [
+  "bergwerk der zwerge",
+  "bergwerk",
+  "das bergwerk",
+  "zum bergwerk",
+  "ins bergwerk"
+ ],
+ "room.mine.description": "Ein Bergwerk voller funkelnder Edelsteine. Sieben kleine Spitzhacken lehnen an der Wand.",
+ "room.thornhedge.name": "die Dornenhecke",
+ "room.thornhedge.names": [
+  "dornenhecke",
+  "die dornenhecke",
+  "zur dornenhecke",
+  "das schlafende schloss"
+ ],
+ "room.thornhedge.description": "Eine Mauer aus Dornen, so hoch wie ein Haus. Dahinter lugen die Türme eines schlafenden Schlosses hervor.",
+ "room.clearing.name": "die Lichtung",
+ "room.clearing.names": [
+  "lichtung",
+  "die lichtung",
+  "zur lichtung",
+  "das feuer"
+ ],
+ "room.clearing.description": "Eine kleine Lichtung mit einem knisternden Feuer.",
+ "room.rapunzel.name": "der Fuß des Turms",
+ "room.rapunzel.names": [
+  "fuß des turms",
+  "rapunzels turm",
+  "zum turm",
+  "den hohen turm",
+  "turm",
+  "den turm"
+ ],
+ "room.rapunzel.description": "Ein hoher Steinturm ohne Tür und ohne Treppe. Ganz oben gibt es ein einziges Fenster.",
+ "room.rapunzel_top.name": "Rapunzels Zimmer",
+ "room.rapunzel_top.names": [
+  "rapunzels zimmer",
+  "das zimmer oben",
+  "die turmspitze"
+ ],
+ "room.rapunzel_top.description": "Rapunzels Zimmer ganz oben im Turm. Es ist voller Bücher und Zeichnungen – sie hatte viel Zeit.",
+ "room.rabbit.name": "der Kaninchenbau",
+ "room.rabbit.names": [
+  "kaninchenbau",
+  "den kaninchenbau",
+  "zum kaninchenbau",
+  "die alte eiche"
+ ],
+ "room.rabbit.description": "Eine alte Eiche mit einem großen Loch zwischen den Wurzeln. Jemand hat ein kleines Schild daran gehängt: \"Zu spät! Zu spät!\"",
+ "room.hall_of_doors.name": "der Saal der Türen",
+ "room.hall_of_doors.names": [
+  "saal der türen",
+  "den saal der türen",
+  "den langen saal"
+ ],
+ "room.hall_of_doors.description": "Ein langer Saal voller Türen, alle verschlossen. Hinter einem Vorhang gibt es eine winzige Tür – viel zu klein für dich.",
+ "room.alice_garden.name": "der Garten im Wunderland",
+ "room.alice_garden.names": [
+  "garten im wunderland",
+  "wunderland",
+  "den schönen garten",
+  "den rosengarten"
+ ],
+ "room.alice_garden.description": "Der schönste Garten, den du je gesehen hast, mit Springbrunnen und Blumenbeeten. Alles ist ein bisschen zu groß – oder du bist ein bisschen zu klein.",
+ "room.tea_party.name": "die verrückte Teegesellschaft",
+ "room.tea_party.names": [
+  "verrückte teegesellschaft",
+  "teegesellschaft",
+  "die teegesellschaft",
+  "zur teegesellschaft",
+  "teetisch",
+  "den teetisch"
+ ],
+ "room.tea_party.description": "Ein langer Tisch unter einem Baum, für Tee gedeckt. Überall Teetassen, und seit Jahren hat niemand abgewaschen.",
+ "room.croquet.name": "der Krocketrasen",
+ "room.croquet.names": [
+  "krocketrasen",
+  "den krocketrasen",
+  "zum krocketrasen",
+  "rasen der königin",
+  "krocketplatz"
+ ],
+ "room.croquet.description": "Der Krocketrasen der Herzkönigin. Die Kugeln sind Igel, und die Schläger sind Flamingos. Ein hoher Spiegel steht am Rand des Rasens.",
+ "room.bridge.name": "die Trollbrücke",
+ "room.bridge.names": [
+  "trollbrücke",
+  "die trollbrücke",
+  "zur trollbrücke",
+  "brücke",
+  "die brücke",
+  "zur brücke"
+ ],
+ "room.bridge.description": "Eine Holzbrücke über einen rauschenden Fluss. Trip, trap, trip, trap machen deine Füße auf den Planken.",
+ "room.hollow_tree.name": "der hohle Baum",
+ "room.hollow_tree.names": [
+  "hohle baum",
+  "den hohlen baum",
+  "zum hohlen baum",
+  "den großen baum"
+ ],
+ "room.hollow_tree.description": "Ein riesiger hohler Baum am Wegesrand. Ein Loch in seiner Seite führt hinab ins Dunkel.",
+ "room.chamber1.name": "die erste Kammer",
+ "room.chamber1.names": [
+  "erste kammer",
+  "die erste kammer",
+  "kupferkammer"
+ ],
+ "room.chamber1.description": "Eine Kammer unter dem Baum, von hundert Lampen erleuchtet. In der Mitte steht eine Truhe voller Kupfermünzen.",
+ "room.chamber2.name": "die zweite Kammer",
+ "room.chamber2.names": [
+  "zweite kammer",
+  "die zweite kammer",
+  "silberkammer"
+ ],
+ "room.chamber2.description": "Eine zweite Kammer, noch größer. Eine Truhe voller Silbermünzen glitzert im Lampenlicht.",
+ "room.chamber3.name": "die dritte Kammer",
+ "room.chamber3.names": [
+  "dritte kammer",
+  "die dritte kammer",
+  "goldkammer"
+ ],
+ "room.chamber3.description": "Die dritte und größte Kammer. Hier steht eine Truhe voller Gold – und etwas Kleines, Altes liegt auf dem Boden.",
+ "room.copper_castle.name": "das Kupferschloss",
+ "room.copper_castle.names": [
+  "kupferschloss",
+  "das kupferschloss",
+  "zum kupferschloss",
+  "schloss aus kupfer"
+ ],
+ "room.copper_castle.description": "Ein Schloss aus glänzendem Kupfer, ringsum von Mauern und Türmen umgeben. Niemand darf hinein oder hinaus.",
+ "room.cloudtop.name": "die Spitze der Bohnenranke",
+ "room.cloudtop.names": [
+  "spitze der bohnenranke",
+  "die wolken",
+  "das wolkenreich",
+  "wolkenreich"
+ ],
+ "room.cloudtop.description": "Die Spitze der Bohnenranke, hoch über den Wolken. Ein weißer Weg führt über die Wolken zu einem gewaltigen Schloss.",
+ "room.giant_gate.name": "das Schlosstor",
+ "room.giant_gate.names": [
+  "schlosstor",
+  "das schlosstor",
+  "zum schlosstor",
+  "tor des riesen"
+ ],
+ "room.giant_gate.description": "Das Tor zum Schloss des Riesen. Die Türklinke hängt hoch über deinem Kopf.",
+ "room.giant_kitchen.name": "die Küche des Riesen",
+ "room.giant_kitchen.names": [
+  "küche des riesen",
+  "die küche des riesen",
+  "die große küche"
+ ],
+ "room.giant_kitchen.description": "Die Küche des Riesen. Der Tisch ist so groß wie ein Haus, und ein einziger Löffel könnte dein Boot sein.",
+ "room.giant_hall.name": "der Saal des Riesen",
+ "room.giant_hall.names": [
+  "saal des riesen",
+  "den saal des riesen",
+  "zum saal des riesen",
+  "die große stube"
+ ],
+ "room.giant_hall.description": "Der Saal des Riesen. Alles hier drinnen ist riesig, und es riecht nach alten Socken.",
+ "room.harbor.name": "der Hafen",
+ "room.harbor.names": [
+  "hafen",
+  "den hafen",
+  "zum hafen",
+  "der hafen"
+ ],
+ "room.harbor.description": "Ein geschäftiger Hafen. Fischerboote schaukeln auf dem Wasser, und Möwen kreischen über den Masten.",
+ "room.beach.name": "der Strand",
+ "room.beach.names": [
+  "strand",
+  "den strand",
+  "zum strand",
+  "die küste"
+ ],
+ "room.beach.description": "Ein Strand aus weißem Sand. Die Wellen rollen heran, und ein großer Felsen ragt aus dem Wasser.",
+ "room.sea_cave.name": "die Höhle der Meerhexe",
+ "room.sea_cave.names": [
+  "höhle der meerhexe",
+  "die höhle der meerhexe",
+  "die unterwasserhöhle"
+ ],
+ "room.sea_cave.description": "Eine Höhle tief unter dem Meer, voller Seetang und seltsamer leuchtender Fische.",
+ "room.city.name": "die Stadt des Kaisers",
+ "room.city.names": [
+  "stadt des kaisers",
+  "die stadt des kaisers",
+  "stadt",
+  "die stadt",
+  "in die stadt"
+ ],
+ "room.city.description": "Die Stadt des Kaisers, voller Fahnen und Trompeten. Ein Umzug ist im Gange.",
+ "room.desert.name": "die Wüste",
+ "room.desert.names": [
+  "wüste",
+  "die wüste",
+  "in die wüste",
+  "den sand"
+ ],
+ "room.desert.description": "Heißer Sand, so weit das Auge reicht. Ein Kamel sieht dich an, als wärst du sehr seltsam.",
+ "room.aladdin_cave.name": "die Höhle der Wunder",
+ "room.aladdin_cave.names": [
+  "höhle der wunder",
+  "die höhle der wunder",
+  "aladins höhle",
+  "höhle",
+  "die höhle",
+  "in die höhle"
+ ],
+ "room.aladdin_cave.description": "Eine Höhle voller Schätze – Gold, Edelsteine und Teppiche. Auf einem Felsen in der Mitte liegt eine alte Öllampe.",
+ "item.king.name": "König Mark der Erste",
+ "item.king.names": [
+  "könig",
+  "den könig",
+  "der könig",
+  "dem könig",
+  "könig mark",
+  "mark den ersten",
+  "mark 1"
+ ],
+ "item.king.description": "König Mark der Erste: ein ovales Gesicht, zwei runde Augen aus je zwölf kleinen Lichtern und ein Mund aus winzigen Pixeln. Ab und zu flackern seine Augen, wie eine Lampe, die müde wird.",
+ "item.king.here": "König Mark der Erste sitzt auf seinem Thron.",
+ "item.storybook.name": "das große Märchenbuch",
+ "item.storybook.names": [
+  "große märchenbuch",
+  "das große märchenbuch",
+  "märchenbuch",
+  "das märchenbuch",
+  "buch",
+  "das buch"
+ ],
+ "item.storybook.description": "Das große Märchenbuch von Märchenland. Viele Seiten sind verblasst, und manche sind schon ganz leer.",
+ "item.storybook.here": "Das große Märchenbuch liegt aufgeschlagen auf einem Pult.",
+ "item.cook.name": "die Köchin",
+ "item.cook.names": [
+  "köchin",
+  "die köchin",
+  "der köchin",
+  "koch"
+ ],
+ "item.cook.description": "Die Schlossköchin, rund und rosig, mit einem Kochlöffel hinter dem Ohr.",
+ "item.cook.here": "Die Köchin wuselt zwischen den Töpfen umher.",
+ "item.bone.name": "der Knochen",
+ "item.bone.names": [
+  "knochen",
+  "den knochen",
+  "dem knochen",
+  "suppenknochen"
+ ],
+ "item.bone.description": "Ein langer, dünner Suppenknochen. Er sieht fast aus wie ein Finger.",
+ "item.bone.here": "Ein großer Suppenknochen liegt an der Tür.",
+ "item.cake.name": "der Kuchen",
+ "item.cake.names": [
+  "kuchen",
+  "den kuchen",
+  "dem kuchen",
+  "honigkuchen",
+  "den honigkuchen"
+ ],
+ "item.cake.description": "Ein Honigkuchen, noch warm, mit einem kleinen Kärtchen darauf: \"Für die Großmutter.\"",
+ "item.cake.here": "Ein Honigkuchen kühlt auf dem Tisch ab.",
+ "item.mattresses.name": "die Matratzen",
+ "item.mattresses.names": [
+  "matratzen",
+  "die matratzen",
+  "bett",
+  "das bett",
+  "das hohe bett"
+ ],
+ "item.mattresses.description": "Zwanzig Matratzen übereinander und zwanzig Daunendecken obendrauf. Ganz unten macht etwas eine kleine Beule.",
+ "item.pea.name": "die Erbse",
+ "item.pea.names": [
+  "erbse",
+  "die erbse",
+  "die kleine erbse"
+ ],
+ "item.pea.description": "Eine einzelne, kleine, sehr harte Erbse. Kein Wunder, dass die Prinzessin nicht schlafen konnte.",
+ "item.pea.here": "Eine einzelne grüne Erbse liegt auf dem Boden.",
+ "item.daughter.name": "die Müllerstochter",
+ "item.daughter.names": [
+  "müllerstochter",
+  "die müllerstochter",
+  "der müllerstochter",
+  "das mädchen"
+ ],
+ "item.daughter.description": "Die Müllerstochter. Ein kleines Männchen hat alles Stroh in der Kammer für sie zu Gold gesponnen – aber jetzt will es ihr Spinnrad, ihre Stimme und alles andere, wenn sie nicht seinen Namen errät.",
+ "item.daughter.here": "Die Müllerstochter sitzt am Fenster und weint.",
+ "item.wheel.name": "das Spinnrad",
+ "item.wheel.names": [
+  "spinnrad",
+  "das spinnrad"
+ ],
+ "item.wheel.description": "Ein altes Spinnrad. Ein paar goldene Fäden hängen noch darin.",
+ "item.thread.name": "der Goldfaden",
+ "item.thread.names": [
+  "goldfaden",
+  "den goldfaden",
+  "dem goldfaden",
+  "faden",
+  "den faden",
+  "goldenen faden"
+ ],
+ "item.thread.description": "Eine Rolle Faden aus reinem Gold gesponnen.",
+ "item.thread.here": "Eine Rolle Goldfaden liegt auf dem Boden.",
+ "item.hans.name": "der tollpatschige Hans",
+ "item.hans.names": [
+  "tollpatschige hans",
+  "den tollpatschigen hans",
+  "hans",
+  "den prinzen",
+  "prinz mark",
+  "mark den zweiten",
+  "mark 2",
+  "den kronprinzen"
+ ],
+ "item.hans.description": "Der tollpatschige Hans – eigentlich Kronprinz Mark der Zweite. Er ist eckig, mit einem quer liegenden Bildschirm als Gesicht, und er hat nie so richtig funktioniert, wie er sollte. Aber er meint es gut, und seine Taschen sind voller seltsamster Dinge.",
+ "item.hans.here": "Der tollpatschige Hans, der Kronprinz, versucht, sich aus seinem eigenen Kabel zu befreien.",
+ "item.goat.name": "der Ziegenbock",
+ "item.goat.names": [
+  "ziegenbock",
+  "den ziegenbock",
+  "dem ziegenbock",
+  "bock",
+  "den bock",
+  "ziege",
+  "die ziege"
+ ],
+ "item.goat.description": "Ein großer Ziegenbock mit gelockten Hörnern und einem sehr sturen Blick.",
+ "item.goat.here": "Hans' Ziegenbock knabbert an einer Blume.",
+ "item.crow.name": "die Krähe",
+ "item.crow.names": [
+  "krähe",
+  "die krähe",
+  "der krähe",
+  "rabe",
+  "den raben"
+ ],
+ "item.crow.description": "Eine schwarze Krähe, die dich mit einem glänzenden Auge ansieht und \"Krah!\" sagt.",
+ "item.crow.here": "Eine Krähe sitzt auf dem Brunnenrand.",
+ "item.clog.name": "der alte Holzschuh",
+ "item.clog.names": [
+  "alte holzschuh",
+  "den alten holzschuh",
+  "dem alten holzschuh",
+  "holzschuh",
+  "den holzschuh",
+  "dem holzschuh",
+  "schuh",
+  "den schuh"
+ ],
+ "item.clog.description": "Ein alter Holzschuh ohne Riemen. Er würde schwimmen wie ein kleines Boot.",
+ "item.clog.here": "Ein alter Holzschuh liegt auf dem Pflaster.",
+ "item.well.name": "der Brunnen",
+ "item.well.names": [
+  "brunnen",
+  "den brunnen",
+  "dem brunnen",
+  "alten brunnen"
+ ],
+ "item.well.description": "Ein alter Steinbrunnen. Er ist so tief, dass du den Grund nicht siehst.",
+ "item.beanpatch.name": "das Bohnenbeet",
+ "item.beanpatch.names": [
+  "bohnenbeet",
+  "das bohnenbeet",
+  "dem bohnenbeet",
+  "erde",
+  "die erde",
+  "der erde",
+  "beet",
+  "das beet",
+  "dem beet"
+ ],
+ "item.beanpatch.description": "Ein Stück weicher, frisch umgegrabener Erde, das nur darauf wartet, dass etwas gepflanzt wird.",
+ "item.beanstalk.name": "die Bohnenranke",
+ "item.beanstalk.names": [
+  "bohnenranke",
+  "die bohnenranke",
+  "ranke",
+  "die ranke"
+ ],
+ "item.beanstalk.description": "Eine Bohnenranke, so dick wie ein Baum. Ihre Blätter sind so groß wie Regenschirme, und sie geht hinauf und hinauf und hinauf.",
+ "item.beanstalk.here": "Eine riesige Bohnenranke wächst aus dem Bohnenbeet und verschwindet in den Wolken.",
+ "item.smith.name": "der Schmied",
+ "item.smith.names": [
+  "schmied",
+  "den schmied",
+  "dem schmied"
+ ],
+ "item.smith.description": "Der Schmied, mit Armen wie Baumstämme. \"Nimm, was du brauchst, Kleines,\" brummt er. \"Die Aufträge des Königs gehen vor.\"",
+ "item.smith.here": "Der Schmied hämmert an einem Hufeisen.",
+ "item.rope.name": "das Seil",
+ "item.rope.names": [
+  "seil",
+  "das seil",
+  "dem seil",
+  "lange seil",
+  "das lange seil"
+ ],
+ "item.rope.description": "Ein langes, starkes Seil.",
+ "item.rope.here": "Ein langes Seil hängt an einem Haken.",
+ "item.lantern.name": "die Laterne",
+ "item.lantern.names": [
+  "laterne",
+  "die laterne",
+  "der laterne",
+  "das licht"
+ ],
+ "item.lantern.description": "Eine stabile Laterne mit ruhiger Flamme.",
+ "item.lantern.here": "Eine Laterne hängt an der Tür.",
+ "item.seller.name": "der Bohnenverkäufer",
+ "item.seller.names": [
+  "bohnenverkäufer",
+  "den bohnenverkäufer",
+  "dem bohnenverkäufer",
+  "alten mann",
+  "den alten mann",
+  "dem alten mann",
+  "verkäufer",
+  "dem verkäufer"
+ ],
+ "item.seller.description": "Ein alter Mann mit langem Bart und einem Korb auf dem Schoß. \"Zauberbohnen,\" flüstert er. \"Zauberbohnen für etwas Goldenes.\"",
+ "item.seller.here": "Ein alter Mann mit einem Korb sitzt am Brunnen.",
+ "item.beans.name": "die Zauberbohnen",
+ "item.beans.names": [
+  "zauberbohnen",
+  "die zauberbohnen",
+  "den zauberbohnen",
+  "bohnen",
+  "die bohnen",
+  "den bohnen"
+ ],
+ "item.beans.description": "Fünf gesprenkelte Bohnen. Sie fühlen sich warm an, als würde darin etwas darauf warten zu wachsen.",
+ "item.beans.here": "Eine Handvoll Bohnen liegt am Brunnenrand.",
+ "item.matchgirl.name": "das kleine Mädchen mit den Schwefelhölzern",
+ "item.matchgirl.names": [
+  "kleine mädchen mit den schwefelhölzern",
+  "das kleine mädchen",
+  "dem kleinen mädchen",
+  "mädchen mit den schwefelhölzern",
+  "streichholzmädchen",
+  "dem streichholzmädchen"
+ ],
+ "item.matchgirl.description": "Ein kleines Mädchen in einem dünnen Kleid, das Schwefelhölzer verkauft. Ihre Hände sind blau vor Kälte.",
+ "item.matchgirl.here": "Ein kleines Mädchen mit einer Schachtel Schwefelhölzer friert in einem Hauseingang.",
+ "item.oven.name": "der Backofen",
+ "item.oven.names": [
+  "backofen",
+  "den backofen",
+  "dem backofen",
+  "ofen",
+  "den ofen"
+ ],
+ "item.oven.description": "Ein Backofen mitten auf der Wiese. Von drinnen rufen kleine Stimmen: \"Zieh uns raus! Wir sind fertig!\"",
+ "item.oven.here": "Ein Backofen steht im Gras.",
+ "item.bread.name": "das Brot",
+ "item.bread.names": [
+  "brot",
+  "das brot",
+  "dem brot",
+  "die brote",
+  "laib",
+  "den laib"
+ ],
+ "item.bread.description": "Ein warmes, goldenes Brot.",
+ "item.bread.here": "Frische Brote liegen im Gras.",
+ "item.appletree.name": "der Apfelbaum",
+ "item.appletree.names": [
+  "apfelbaum",
+  "den apfelbaum",
+  "dem apfelbaum",
+  "baum",
+  "den baum"
+ ],
+ "item.appletree.description": "Ein Apfelbaum, so voller Äpfel, dass sich seine Äste biegen. \"Schüttel mich!\" scheint er zu sagen.",
+ "item.appletree.here": "Ein Apfelbaum steht am Rand der Wiese.",
+ "item.holle.name": "Frau Holle",
+ "item.holle.names": [
+  "frau holle",
+  "holle",
+  "die alte frau",
+  "der alten frau"
+ ],
+ "item.holle.description": "Frau Holle, eine freundliche alte Frau mit großen Zähnen und einem noch größeren Lächeln. \"Hilf mir mit den Betten, mein Kind,\" sagt sie. \"Wenn sie geschüttelt werden, schneit es unten in der Welt.\"",
+ "item.holle.here": "Frau Holle lächelt dich aus ihrem Sessel an.",
+ "item.featherbed.name": "die Federbetten",
+ "item.featherbed.names": [
+  "federbetten",
+  "die federbetten",
+  "federbett",
+  "das federbett",
+  "betten",
+  "die betten",
+  "decken"
+ ],
+ "item.featherbed.description": "Große, dicke Federbetten voller Federn, die gern fliegen möchten.",
+ "item.gold.name": "das Gold",
+ "item.gold.names": [
+  "gold",
+  "das gold",
+  "dem gold",
+  "goldmünzen",
+  "die goldmünzen",
+  "goldregen"
+ ],
+ "item.gold.description": "Eine Handvoll glänzender Goldmünzen.",
+ "item.gold.here": "Goldmünzen liegen glitzernd auf dem Boden.",
+ "item.signpost.name": "der Wegweiser",
+ "item.signpost.names": [
+  "wegweiser",
+  "den wegweiser",
+  "schild",
+  "das schild"
+ ],
+ "item.signpost.description": "Ein schiefer Wegweiser. Jeder Arm zeigt in den Wald, und jeder sagt etwas anderes: Großmutter, Lebkuchenhaus, Bergwerk, Turm, Dornenhecke, Lichtung.",
+ "item.wolf.name": "der Wolf",
+ "item.wolf.names": [
+  "wolf",
+  "den wolf",
+  "dem wolf",
+  "großmutter",
+  "die großmutter",
+  "der großmutter",
+  "den bösen wolf"
+ ],
+ "item.wolf.description": "Die \"Großmutter\" – nur dass sie haarige Pfoten, große gelbe Augen und einen langen grauen Schwanz hat, der unter der Decke hervorschaut. Aus dem Schrank klopft jemand: die echte Großmutter!",
+ "item.wolf.here": "Im Bett liegt die \"Großmutter\", mit sehr großen Ohren und einem sehr großen Maul.",
+ "item.witch.name": "die Hexe",
+ "item.witch.names": [
+  "hexe",
+  "die hexe",
+  "der hexe",
+  "alte hexe",
+  "die alte hexe",
+  "der alten hexe",
+  "lebkuchenhexe"
+ ],
+ "item.witch.description": "Die Lebkuchenhexe. Ihre Augen sind so schlecht, dass sie sich vorantasten muss – und sie stochert ständig im Käfig, um zu sehen, ob die Kinder schon dick sind.",
+ "item.witch.here": "Eine alte Hexe mit roten Augen rührt in einem großen Topf.",
+ "item.cage.name": "der Käfig",
+ "item.cage.names": [
+  "käfig",
+  "den käfig",
+  "hänsel und gretel",
+  "die kinder",
+  "hänsel",
+  "gretel"
+ ],
+ "item.cage.description": "Hänsel und Gretel, in einem Käfig eingesperrt. \"Sie will an meinem Finger fühlen, ob ich fett genug bin,\" flüstert Hänsel.",
+ "item.cage.here": "Zwei Kinder sind in einem Käfig eingesperrt.",
+ "item.dwarfs.name": "die sieben Zwerge",
+ "item.dwarfs.names": [
+  "sieben zwerge",
+  "die sieben zwerge",
+  "den sieben zwergen",
+  "zwerge",
+  "die zwerge"
+ ],
+ "item.dwarfs.description": "Sieben kleine Zwerge mit sieben spitzen Mützen. Sie haben das Singen ganz vergessen.",
+ "item.dwarfs.here": "Sieben kleine Zwerge stehen weinend um einen gläsernen Sarg.",
+ "item.coffin.name": "der gläserne Sarg",
+ "item.coffin.names": [
+  "gläserne sarg",
+  "den gläsernen sarg",
+  "sarg",
+  "den sarg",
+  "schneewittchen"
+ ],
+ "item.coffin.description": "Ein gläserner Sarg. Darin liegt Schneewittchen, als würde sie nur schlafen – mit einem Stück Apfel noch im Hals.",
+ "item.hedge.name": "die Dornen",
+ "item.hedge.names": [
+  "dornen",
+  "die dornen",
+  "hecke",
+  "die hecke",
+  "rosen",
+  "die rosen"
+ ],
+ "item.hedge.description": "Eine Mauer aus Dornen, voller Knospen, die seit hundert Jahren nicht geblüht haben.",
+ "item.rumpel.name": "das kleine Männchen",
+ "item.rumpel.names": [
+  "kleine männchen",
+  "das kleine männchen",
+  "männchen",
+  "das männchen",
+  "den tanzenden mann"
+ ],
+ "item.rumpel.description": "Ein kleines Männchen mit langem Bart und großem Hut, das auf einem Bein herumhüpft. Es sieht sehr zufrieden mit sich aus.",
+ "item.rumpel.here": "Ein kleines Männchen tanzt rund und rund ums Feuer und singt aus vollem Hals.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "das mädchen im fenster",
+  "fenster",
+  "das fenster"
+ ],
+ "item.rapunzel.description": "Rapunzel. Ihr Haar ist so lang, dass es bis auf den Boden reichen würde.",
+ "item.rapunzel.here": "Ein Mädchen mit goldenem Haar schaut hoch oben aus dem Fenster.",
+ "item.ball.name": "die goldene Kugel",
+ "item.ball.names": [
+  "goldene kugel",
+  "die goldene kugel",
+  "kugel",
+  "die kugel",
+  "goldkugel",
+  "die goldkugel"
+ ],
+ "item.ball.description": "Eine goldene Kugel. Ein Frosch hat sie einmal für eine Prinzessin aus einem Brunnen geholt – sie hat einen kleinen grünen Fingerabdruck.",
+ "item.ball.here": "Eine goldene Kugel liegt auf dem Fenstersims.",
+ "item.whiterabbit.name": "das weiße Kaninchen",
+ "item.whiterabbit.names": [
+  "weiße kaninchen",
+  "das weiße kaninchen",
+  "kaninchen",
+  "das kaninchen",
+  "hase",
+  "den hasen"
+ ],
+ "item.whiterabbit.description": "Ein weißes Kaninchen in einer Weste, das auf eine große Taschenuhr schaut.",
+ "item.whiterabbit.here": "Ein weißes Kaninchen in einer Weste hüpft nervös herum.",
+ "item.bottle.name": "das Fläschchen",
+ "item.bottle.names": [
+  "fläschchen",
+  "das fläschchen",
+  "flasche",
+  "die flasche"
+ ],
+ "item.bottle.description": "Ein kleines Fläschchen mit einem Zettel: TRINK MICH. Gift steht nicht darauf.",
+ "item.bottle.here": "Ein kleines Fläschchen steht auf einem Glastisch.",
+ "item.cards.name": "die Spielkartengärtner",
+ "item.cards.names": [
+  "spielkartengärtner",
+  "die spielkartengärtner",
+  "gärtner",
+  "die gärtner",
+  "karten",
+  "die karten"
+ ],
+ "item.cards.description": "Drei Spielkartengärtner, Zwei, Fünf und Sieben. \"Wir haben aus Versehen weiße Rosen gepflanzt,\" sagt die Zwei zitternd. \"Die Königin wollte rote. Wenn sie es merkt – Kopf ab!\"",
+ "item.cards.here": "Drei Spielkarten sind zwischen den Rosenbüschen beschäftigt.",
+ "item.roses.name": "die Rosenbüsche",
+ "item.roses.names": [
+  "rosenbüsche",
+  "die rosenbüsche",
+  "den rosenbüschen",
+  "rosen",
+  "die rosen",
+  "den rosen",
+  "weißen rosen"
+ ],
+ "item.roses.description": "Büsche voller weißer Rosen. Manche sind halb rot angemalt.",
+ "item.hatter.name": "der verrückte Hutmacher",
+ "item.hatter.names": [
+  "verrückte hutmacher",
+  "den verrückten hutmacher",
+  "dem verrückten hutmacher",
+  "hutmacher",
+  "den hutmacher",
+  "dem hutmacher"
+ ],
+ "item.hatter.description": "Der verrückte Hutmacher mit einem riesigen Hut. \"Warum ist ein Rabe wie ein Schreibtisch?\" fragt er dich. Niemand hat es je erraten.",
+ "item.hatter.here": "Der verrückte Hutmacher sitzt am Ende des Tisches.",
+ "item.redcap.name": "Rotkäppchen",
+ "item.redcap.names": [
+  "rotkäppchen",
+  "das mädchen in rot"
+ ],
+ "item.redcap.description": "Rotkäppchen mit ihrem Korb. Sie ist in der völlig falschen Geschichte.",
+ "item.redcap.here": "Rotkäppchen sitzt zwischen den Teetassen und sieht verloren aus.",
+ "item.paint.name": "die rote Farbe",
+ "item.paint.names": [
+  "rote farbe",
+  "die rote farbe",
+  "der roten farbe",
+  "farbe",
+  "die farbe",
+  "der farbe",
+  "farbtopf",
+  "den farbtopf"
+ ],
+ "item.paint.description": "Ein Topf leuchtend rote Farbe, wie der Hutmacher sie für seine Hüte benutzt.",
+ "item.paint.here": "Ein Topf rote Farbe steht auf dem Tisch.",
+ "item.queen.name": "die Herzkönigin",
+ "item.queen.names": [
+  "herzkönigin",
+  "die herzkönigin",
+  "der herzkönigin",
+  "königin",
+  "die königin"
+ ],
+ "item.queen.description": "Die Herzkönigin. \"Kopf ab!\" schreit sie, zu allen, die ganze Zeit.",
+ "item.queen.here": "Die Herzkönigin steht mitten auf dem Rasen, lila vor Wut.",
+ "item.mirror.name": "der Erzählerspiegel",
+ "item.mirror.names": [
+  "erzählerspiegel",
+  "den erzählerspiegel",
+  "spiegel",
+  "den spiegel",
+  "kleinen spiegel"
+ ],
+ "item.mirror.description": "Der Erzählerspiegel. Schau hinein, und du siehst die Dinge, wie sie wirklich sind. Nichts kann sich darin verstecken – er ist offen, durch und durch.",
+ "item.mirror.here": "Der Erzählerspiegel liegt glänzend im Gras.",
+ "item.troll.name": "der Troll",
+ "item.troll.names": [
+  "troll",
+  "den troll",
+  "dem troll"
+ ],
+ "item.troll.description": "Ein riesiger Troll mit Augen wie Untertassen und einer Nase wie ein Schürhaken. \"Wer trippelt da über meine Brücke?\" brüllt er. \"Ich komme und fresse dich!\"",
+ "item.troll.here": "Ein riesiger Troll sitzt unter der Brücke.",
+ "item.tinderwitch.name": "die alte Hexe",
+ "item.tinderwitch.names": [
+  "alte hexe",
+  "die alte hexe",
+  "der alten hexe",
+  "hexe",
+  "die hexe"
+ ],
+ "item.tinderwitch.description": "Eine alte Hexe, deren Unterlippe ihr bis auf die Brust hängt. \"Klettere in den Baum hinunter,\" krächzt sie, \"und hol mir das alte Feuerzeug, das meine Großmutter dort unten vergessen hat. Das Geld darfst du behalten, so viel du willst.\"",
+ "item.tinderwitch.here": "Eine alte Hexe mit einer Unterlippe bis auf die Brust wartet am Baum.",
+ "item.apron.name": "die blaue Schürze",
+ "item.apron.names": [
+  "blaue schürze",
+  "die blaue schürze",
+  "der blauen schürze",
+  "schürze",
+  "die schürze",
+  "karierte schürze"
+ ],
+ "item.apron.description": "Die blau karierte Schürze der Hexe. \"Breite sie aus und setz die Hunde darauf,\" hat sie gesagt, \"dann tun sie dir nichts.\"",
+ "item.apron.here": "Eine blau karierte Schürze liegt auf den Wurzeln.",
+ "item.dog1.name": "der Hund mit Augen so groß wie Teetassen",
+ "item.dog1.names": [
+  "hund",
+  "den hund",
+  "dem hund",
+  "hund mit augen so groß wie teetassen",
+  "ersten hund"
+ ],
+ "item.dog1.description": "Ein Hund mit Augen so groß wie Teetassen, der dich anstarrt.",
+ "item.dog1.here": "Auf der Truhe sitzt ein Hund mit Augen so groß wie Teetassen.",
+ "item.dog2.name": "der Hund mit Augen so groß wie Mühlräder",
+ "item.dog2.names": [
+  "hund",
+  "den hund",
+  "dem hund",
+  "hund mit augen so groß wie mühlräder",
+  "zweiten hund"
+ ],
+ "item.dog2.description": "Ein Hund mit Augen so groß wie Mühlräder, die sich rund und rund drehen.",
+ "item.dog2.here": "Auf der Truhe sitzt ein Hund mit Augen so groß wie Mühlräder.",
+ "item.dog3.name": "der Hund mit Augen so groß wie der Runde Turm",
+ "item.dog3.names": [
+  "hund",
+  "den hund",
+  "dem hund",
+  "hund mit augen so groß wie der runde turm",
+  "dritten hund"
+ ],
+ "item.dog3.description": "Ein Hund mit Augen so groß wie der Runde Turm in Kopenhagen. Sie rollen in seinem Kopf herum wie Räder.",
+ "item.dog3.here": "Auf der Truhe sitzt ein Hund mit Augen so groß wie der Runde Turm.",
+ "item.tinderbox.name": "das Feuerzeug",
+ "item.tinderbox.names": [
+  "feuerzeug",
+  "das feuerzeug",
+  "dem feuerzeug",
+  "alte feuerzeug",
+  "das alte feuerzeug"
+ ],
+ "item.tinderbox.description": "Das Feuerzeug. Schlägt man einmal Feuer damit, kommen die Hunde angelaufen. Niemand kann eine Geschichte einsperren, solange es in der Nähe ist – es ist frei.",
+ "item.tinderbox.here": "Ein altes Feuerzeug liegt auf dem Boden.",
+ "item.princess.name": "die Prinzessin",
+ "item.princess.names": [
+  "prinzessin",
+  "die prinzessin",
+  "der prinzessin"
+ ],
+ "item.princess.description": "Die Prinzessin aus dem Kupferschloss. Der König hält sie eingesperrt, weil eine Wahrsagerin sagte, sie werde einen einfachen Soldaten heiraten.",
+ "item.princess.here": "Eine Prinzessin schaut traurig aus einem Kupferfenster.",
+ "item.cloudsign.name": "das Schild",
+ "item.cloudsign.names": [
+  "schild",
+  "das schild",
+  "die tafel"
+ ],
+ "item.cloudsign.description": "Ein großes goldenes Schild: DAS WOLKENREICH. ALLE GESCHICHTEN SIND EIGENTUM DES FÜRSTEN. UNBEFUGTEN WIRD EINE MONATSGEBÜHR BERECHNET.",
+ "item.cloudsign.here": "Ein großes Schild steht am Weg.",
+ "item.wife.name": "die Frau des Riesen",
+ "item.wife.names": [
+  "frau des riesen",
+  "die frau des riesen",
+  "riesin",
+  "die riesin",
+  "die frau"
+ ],
+ "item.wife.description": "Die Frau des Riesen, so groß wie ein Kirchturm, aber mit einem freundlichen Gesicht. Sie seufzt beim Fegen.",
+ "item.wife.here": "Die Frau des Riesen fegt die Treppe.",
+ "item.hen.name": "das Huhn",
+ "item.hen.names": [
+  "huhn",
+  "das huhn",
+  "henne",
+  "die henne",
+  "huhn das goldene eier legt"
+ ],
+ "item.hen.description": "Ein Huhn, das goldene Eier legt. Es sieht gelangweilt aus.",
+ "item.hen.here": "Ein Huhn sitzt in einem Korb auf dem Tisch.",
+ "item.giant.name": "der Riese",
+ "item.giant.names": [
+  "riese",
+  "riesen",
+  "den riesen",
+  "dem riesen",
+  "der riese"
+ ],
+ "item.giant.description": "Der Riese, so groß wie ein Hügel. Er schnüffelt und schnüffelt. \"Fi-fa-fo-fum, ich rieche die Schrauben eines Robotersohns!\"",
+ "item.giant.here": "Der Riese sitzt am Tisch und schnüffelt in der Luft.",
+ "item.goose.name": "die Goldene Gans",
+ "item.goose.names": [
+  "goldene gans",
+  "die goldene gans",
+  "gans",
+  "die gans",
+  "goldgans"
+ ],
+ "item.goose.description": "Die Goldene Gans. Ihre Federn leuchten wie die Sonne, und wer sie anfasst, bleibt an ihr kleben – so behält sie, was ihr gehört. Sie ist privat.",
+ "item.goose.here": "In einem goldenen Käfig am Ellbogen des Riesen sitzt eine goldene Gans.",
+ "item.duckling.name": "das hässliche Entlein",
+ "item.duckling.names": [
+  "hässliche entlein",
+  "das hässliche entlein",
+  "entlein",
+  "das entlein",
+  "vogel",
+  "den vogel"
+ ],
+ "item.duckling.description": "Ein großes, graues, hässliches Entlein. Die anderen Enten wollen nicht mit ihm spielen.",
+ "item.duckling.here": "Ein großer grauer Vogel sitzt ganz allein am Wasser.",
+ "item.thumbelina.name": "Däumelinchen",
+ "item.thumbelina.names": [
+  "däumelinchen",
+  "das winzige mädchen",
+  "dem winzigen mädchen"
+ ],
+ "item.thumbelina.description": "Däumelinchen, nicht größer als ein Daumen. Sie möchte davonsegeln, aber ein Seerosenblatt ist kein Boot.",
+ "item.thumbelina.here": "Ein Mädchen, nicht größer als dein Daumen, sitzt auf einem Seerosenblatt.",
+ "item.mermaid.name": "die kleine Meerjungfrau",
+ "item.mermaid.names": [
+  "kleine meerjungfrau",
+  "die kleine meerjungfrau",
+  "der kleinen meerjungfrau",
+  "meerjungfrau",
+  "die meerjungfrau",
+  "der meerjungfrau"
+ ],
+ "item.mermaid.description": "Die kleine Meerjungfrau. Sie öffnet den Mund, um etwas zu sagen, aber kein Laut kommt heraus. Die Meerhexe hat ihr die Stimme genommen.",
+ "item.mermaid.here": "Eine kleine Meerjungfrau sitzt auf dem Felsen und schaut auf die Wellen.",
+ "item.pearl.name": "die Perle",
+ "item.pearl.names": [
+  "perle",
+  "die perle",
+  "weiße perle"
+ ],
+ "item.pearl.description": "Eine große weiße Perle. Hältst du sie, kannst du unter Wasser atmen.",
+ "item.pearl.here": "Eine Perle schimmert im Sand.",
+ "item.harp.name": "die Meeresharfe",
+ "item.harp.names": [
+  "meeresharfe",
+  "die meeresharfe",
+  "der meeresharfe",
+  "harfe",
+  "die harfe",
+  "der harfe",
+  "goldene harfe"
+ ],
+ "item.harp.description": "Eine goldene Harfe vom Meeresgrund. Ihre Musik ist so schön, dass jeder, der sie hört, einschläft.",
+ "item.harp.here": "Eine goldene Harfe liegt auf dem Felsen.",
+ "item.seawitch.name": "die Meerhexe",
+ "item.seawitch.names": [
+  "meerhexe",
+  "die meerhexe",
+  "der meerhexe",
+  "hexe",
+  "die hexe",
+  "der hexe"
+ ],
+ "item.seawitch.description": "Die Meerhexe, eitel wie ein Pfau. Um ihren Hals hängt eine Muschel, in der eine kleine Stimme singt. \"Ich würde alles geben für Kleider, schöner als die aller anderen,\" seufzt sie.",
+ "item.seawitch.here": "Die Meerhexe räkelt sich zwischen ihren Aalen.",
+ "item.shell.name": "die singende Muschel",
+ "item.shell.names": [
+  "singende muschel",
+  "die singende muschel",
+  "muschel",
+  "die muschel"
+ ],
+ "item.shell.description": "Eine Muschel mit der Stimme der kleinen Meerjungfrau darin.",
+ "item.shell.here": "Eine Muschel liegt auf dem Meeresgrund und singt leise.",
+ "item.emperor.name": "der Kaiser",
+ "item.emperor.names": [
+  "kaiser",
+  "den kaiser",
+  "der kaiser"
+ ],
+ "item.emperor.description": "Der Kaiser in seinen feinsten neuen Kleidern. Das sagen jedenfalls alle.",
+ "item.emperor.here": "Der Kaiser marschiert an der Spitze des Umzugs vorbei.",
+ "item.tailors.name": "die zwei Schneider",
+ "item.tailors.names": [
+  "zwei schneider",
+  "die zwei schneider",
+  "schneider",
+  "die schneider",
+  "die weber"
+ ],
+ "item.tailors.description": "Zwei schlaue Schneider, die an einem Webstuhl ohne irgendetwas darauf weben. \"Der feinste Stoff der Welt,\" sagen sie. \"Nur die Klugen können ihn sehen.\"",
+ "item.tailors.here": "Zwei Schneider sitzen an einem leeren Webstuhl und weben fleißig.",
+ "item.cloth.name": "der unsichtbare Stoff",
+ "item.cloth.names": [
+  "unsichtbare stoff",
+  "den unsichtbaren stoff",
+  "stoff",
+  "den stoff",
+  "rolle",
+  "die rolle"
+ ],
+ "item.cloth.description": "Eine Rolle des feinsten unsichtbaren Stoffes. Sie sieht genau aus wie gar nichts.",
+ "item.cloth.here": "Eine leere Rolle – mit unsichtbarem Stoff – liegt auf der Bank.",
+ "item.lamp.name": "die Öllampe",
+ "item.lamp.names": [
+  "öllampe",
+  "die öllampe",
+  "alte lampe",
+  "die alte lampe",
+  "wunderlampe",
+  "lampe",
+  "die lampe"
+ ],
+ "item.lamp.description": "Eine staubige alte Öllampe. Man könnte sie mal reiben.",
+ "exit.throne.hall.names": [
+  "raus",
+  "hinaus",
+  "zum rittersaal"
+ ],
+ "exit.throne.hall.here": "Große Türen führen hinaus in den Rittersaal.",
+ "exit.throne.balcony.names": [
+  "die balkontüren",
+  "nach draußen"
+ ],
+ "exit.throne.balcony.here": "Hohe Türen führen hinaus auf den Balkon.",
+ "exit.hall.throne.names": [
+  "die thronsaaltür"
+ ],
+ "exit.hall.throne.here": "Goldene Türen führen in den Thronsaal.",
+ "exit.hall.kitchen.names": [
+  "die küchentür"
+ ],
+ "exit.hall.kitchen.here": "Eine Tür, die nach Gebäck duftet, führt in die Küche.",
+ "exit.hall.library.names": [
+  "die bibliothekstür"
+ ],
+ "exit.hall.library.here": "Eine Eichentür führt in die Bibliothek.",
+ "exit.hall.guestroom.names": [
+  "die gästezimmertür"
+ ],
+ "exit.hall.guestroom.here": "Eine rosa Tür führt ins Gästezimmer.",
+ "exit.hall.spinroom.names": [
+  "hinauf",
+  "rauf",
+  "die treppe",
+  "nach oben"
+ ],
+ "exit.hall.spinroom.here": "Eine Wendeltreppe führt den Turm hinauf.",
+ "exit.hall.courtyard.names": [
+  "raus",
+  "hinaus",
+  "die hoftür"
+ ],
+ "exit.hall.courtyard.here": "Die Schlosstür führt hinaus in den Schlosshof.",
+ "exit.kitchen.hall.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.kitchen.hall.here": "Die Tür führt zurück in den Rittersaal.",
+ "exit.library.hall.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.library.hall.here": "Die Tür führt zurück in den Rittersaal.",
+ "exit.guestroom.hall.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.guestroom.hall.here": "Die Tür führt zurück in den Rittersaal.",
+ "exit.spinroom.hall.names": [
+  "runter",
+  "hinunter",
+  "zurück",
+  "nach unten"
+ ],
+ "exit.spinroom.hall.here": "Die Treppe führt zurück hinunter in den Rittersaal.",
+ "exit.courtyard.hall.names": [
+  "rein",
+  "hinein",
+  "ins schloss",
+  "die schlosstür"
+ ],
+ "exit.courtyard.hall.here": "Die Schlosstür führt hinein in den Rittersaal.",
+ "exit.courtyard.garden.names": [
+  "die gartenpforte"
+ ],
+ "exit.courtyard.garden.here": "Eine kleine Pforte führt in den Schlossgarten.",
+ "exit.courtyard.village.names": [
+  "das schlosstor",
+  "die zugbrücke"
+ ],
+ "exit.courtyard.village.here": "Die Zugbrücke führt hinunter ins Dorf.",
+ "exit.courtyard.well.names": [
+  "runter",
+  "hinunter",
+  "am seil hinunter"
+ ],
+ "exit.courtyard.well.here": "Das Seil hängt in den Brunnen hinab.",
+ "exit.garden.courtyard.names": [
+  "zurück",
+  "die pforte"
+ ],
+ "exit.garden.courtyard.here": "Die Pforte führt zurück in den Schlosshof.",
+ "exit.garden.cloudtop.names": [
+  "rauf",
+  "hinauf",
+  "nach oben",
+  "klettern"
+ ],
+ "exit.garden.cloudtop.here": "Du könntest die Bohnenranke hinaufklettern.",
+ "exit.village.courtyard.names": [
+  "zum schloss",
+  "die zugbrücke"
+ ],
+ "exit.village.courtyard.here": "Der Weg führt hinauf zum Schloss.",
+ "exit.village.smithy.names": [
+  "zur schmiede",
+  "die schmiedetür"
+ ],
+ "exit.village.smithy.here": "Aus der offenen Tür der Schmiede fliegen Funken.",
+ "exit.village.forest_edge.names": [
+  "zum wald",
+  "den waldweg"
+ ],
+ "exit.village.forest_edge.here": "Ein Pfad führt zum finsteren Wald.",
+ "exit.village.bridge.names": [
+  "den flussweg"
+ ],
+ "exit.village.bridge.here": "Ein Weg führt hinunter zum Fluss und zur Brücke.",
+ "exit.village.harbor.names": [
+  "den meerweg",
+  "den hafenweg"
+ ],
+ "exit.village.harbor.here": "Ein Weg führt hinunter zum Meer und zum Hafen.",
+ "exit.smithy.village.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.smithy.village.here": "Die Tür führt zurück ins Dorf.",
+ "exit.well.courtyard.names": [
+  "rauf",
+  "hinauf",
+  "nach oben"
+ ],
+ "exit.well.courtyard.here": "Das Seil hängt von oben herab.",
+ "exit.well.meadow.names": [
+  "durch den spalt",
+  "den spalt",
+  "zum licht"
+ ],
+ "exit.well.meadow.here": "Licht scheint durch einen Spalt zwischen den Steinen.",
+ "exit.meadow.well.names": [
+  "zurück",
+  "den spalt"
+ ],
+ "exit.meadow.well.here": "Der Spalt zwischen den Steinen führt zurück in den Brunnen.",
+ "exit.meadow.holle.names": [
+  "die haustür"
+ ],
+ "exit.meadow.holle.here": "Am Ende der Wiese steht ein kleines Häuschen.",
+ "exit.holle.meadow.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.holle.meadow.here": "Die Tür führt zurück auf die Wiese.",
+ "exit.forest_edge.village.names": [
+  "zurück",
+  "ins dorf"
+ ],
+ "exit.forest_edge.village.here": "Der Pfad führt zurück ins Dorf.",
+ "exit.forest_edge.deep_forest.names": [
+  "rein",
+  "hinein",
+  "in den wald",
+  "den pfad"
+ ],
+ "exit.forest_edge.deep_forest.here": "Der Pfad führt hinein in den finsteren Wald.",
+ "exit.deep_forest.forest_edge.names": [
+  "zurück",
+  "raus",
+  "aus dem wald"
+ ],
+ "exit.deep_forest.forest_edge.here": "Ein Pfad führt zurück aus dem Wald.",
+ "exit.deep_forest.grandma.names": [
+  "den großmutterpfad"
+ ],
+ "exit.deep_forest.grandma.here": "Ein Pfad führt zu Großmutters Haus.",
+ "exit.deep_forest.gingerbread.names": [
+  "den süßen pfad"
+ ],
+ "exit.deep_forest.gingerbread.here": "Ein Pfad, der nach Lebkuchen duftet, schlängelt sich zwischen den Bäumen.",
+ "exit.deep_forest.mine.names": [
+  "den steinigen pfad"
+ ],
+ "exit.deep_forest.mine.here": "Ein steiniger Pfad führt zu einem Bergwerk.",
+ "exit.deep_forest.thornhedge.names": [
+  "den rosenpfad"
+ ],
+ "exit.deep_forest.thornhedge.here": "Ein von Rosen überwucherter Pfad führt zu einer Dornenhecke.",
+ "exit.deep_forest.rapunzel.names": [
+  "den turmpfad"
+ ],
+ "exit.deep_forest.rapunzel.here": "Ein Pfad führt zu einem hohen Turm.",
+ "exit.deep_forest.clearing.names": [
+  "zum feuerschein",
+  "zum rauch"
+ ],
+ "exit.deep_forest.clearing.here": "Feuerschein flackert zwischen den Bäumen.",
+ "exit.deep_forest.rabbit.names": [
+  "den kaninchenpfad",
+  "zur alten eiche"
+ ],
+ "exit.deep_forest.rabbit.here": "Ein schmaler Pfad führt zu einer alten Eiche.",
+ "exit.grandma.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.grandma.deep_forest.here": "Die Tür führt zurück in den Wald.",
+ "exit.gingerbread.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.gingerbread.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.mine.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.mine.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.thornhedge.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.thornhedge.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.clearing.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.clearing.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.rapunzel.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.rapunzel.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "rauf",
+  "hinauf",
+  "am haar hinauf"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzels goldenes Haar hängt herab wie ein Seil.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "runter",
+  "hinunter",
+  "zurück"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzels Haar hängt aus dem Fenster herab.",
+ "exit.rabbit.deep_forest.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.rabbit.deep_forest.here": "Der Pfad führt zurück in den Wald.",
+ "exit.rabbit.hall_of_doors.names": [
+  "runter",
+  "hinunter",
+  "ins loch",
+  "das loch"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Der Kaninchenbau führt hinunter, hinunter, hinunter.",
+ "exit.hall_of_doors.rabbit.names": [
+  "rauf",
+  "hinauf",
+  "zurück"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Weit oben siehst du einen kleinen Kreis aus Tageslicht.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "die winzige tür",
+  "die kleine tür",
+  "durch die tür"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "Eine winzige Tür hinter dem Vorhang.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "zurück",
+  "die winzige tür"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "Die winzige Tür führt zurück in den Saal der Türen.",
+ "exit.alice_garden.tea_party.names": [
+  "den teepfad"
+ ],
+ "exit.alice_garden.tea_party.here": "Ein Pfad führt zu einem langen, für Tee gedeckten Tisch.",
+ "exit.alice_garden.croquet.names": [
+  "den heckenbogen",
+  "den herzbogen"
+ ],
+ "exit.alice_garden.croquet.here": "Ein Bogen in der Hecke führt zum Krocketrasen.",
+ "exit.tea_party.alice_garden.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.tea_party.alice_garden.here": "Der Pfad führt zurück in den Garten.",
+ "exit.croquet.alice_garden.names": [
+  "zurück",
+  "den bogen"
+ ],
+ "exit.croquet.alice_garden.here": "Der Bogen führt zurück in den Garten.",
+ "exit.croquet.garden.names": [
+  "durch den spiegel",
+  "den hohen spiegel",
+  "nach hause"
+ ],
+ "exit.croquet.garden.here": "Der hohe Spiegel zeigt den Schlossgarten zu Hause.",
+ "exit.bridge.village.names": [
+  "zurück",
+  "ins dorf"
+ ],
+ "exit.bridge.village.here": "Der Weg führt zurück ins Dorf.",
+ "exit.bridge.hollow_tree.names": [
+  "hinüber",
+  "über die brücke",
+  "die andere seite"
+ ],
+ "exit.bridge.hollow_tree.here": "Die Brücke führt über den Fluss.",
+ "exit.hollow_tree.bridge.names": [
+  "zurück",
+  "zur brücke"
+ ],
+ "exit.hollow_tree.bridge.here": "Der Weg führt zurück zur Brücke.",
+ "exit.hollow_tree.chamber1.names": [
+  "runter",
+  "hinunter",
+  "in den baum",
+  "ins loch"
+ ],
+ "exit.hollow_tree.chamber1.here": "Das Loch im Baum führt hinab ins Dunkel.",
+ "exit.hollow_tree.copper_castle.names": [
+  "den kupferweg",
+  "den weg"
+ ],
+ "exit.hollow_tree.copper_castle.here": "Ein Weg führt zu einem glänzenden Kupferschloss.",
+ "exit.chamber1.hollow_tree.names": [
+  "rauf",
+  "hinauf",
+  "zurück"
+ ],
+ "exit.chamber1.hollow_tree.here": "Der Weg zurück hinauf zum Baum.",
+ "exit.chamber1.chamber2.names": [
+  "weiter",
+  "die nächste tür"
+ ],
+ "exit.chamber1.chamber2.here": "Eine Tür führt weiter in die nächste Kammer.",
+ "exit.chamber2.chamber1.names": [
+  "zurück"
+ ],
+ "exit.chamber2.chamber1.here": "Die Tür zurück in die erste Kammer.",
+ "exit.chamber2.chamber3.names": [
+  "weiter",
+  "die nächste tür"
+ ],
+ "exit.chamber2.chamber3.here": "Eine Tür führt weiter in die nächste Kammer.",
+ "exit.chamber3.chamber2.names": [
+  "zurück"
+ ],
+ "exit.chamber3.chamber2.here": "Die Tür zurück in die zweite Kammer.",
+ "exit.copper_castle.hollow_tree.names": [
+  "zurück",
+  "weg"
+ ],
+ "exit.copper_castle.hollow_tree.here": "Der Weg führt zurück zum hohlen Baum.",
+ "exit.cloudtop.garden.names": [
+  "runter",
+  "hinunter",
+  "nach unten"
+ ],
+ "exit.cloudtop.garden.here": "Die Bohnenranke führt zurück hinunter in den Schlossgarten.",
+ "exit.cloudtop.giant_gate.names": [
+  "den wolkenweg",
+  "den weißen weg"
+ ],
+ "exit.cloudtop.giant_gate.here": "Der weiße Weg führt zum Schloss des Riesen.",
+ "exit.giant_gate.cloudtop.names": [
+  "zurück",
+  "den weg"
+ ],
+ "exit.giant_gate.cloudtop.here": "Der Weg führt zurück zur Bohnenranke.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "rein",
+  "hinein",
+  "durch das tor"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "Das gewaltige Tor führt hinein.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "raus",
+  "zurück"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "Der Weg hinaus zum Tor.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "die saaltür",
+  "die große tür"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "Eine riesige Tür führt in den Saal des Riesen.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "zurück",
+  "raus"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "Die Tür führt zurück in die Küche.",
+ "exit.harbor.village.names": [
+  "zurück",
+  "ins dorf"
+ ],
+ "exit.harbor.village.here": "Der Weg führt zurück hinauf ins Dorf.",
+ "exit.harbor.beach.names": [
+  "den strandweg"
+ ],
+ "exit.harbor.beach.here": "Ein Weg an der Küste entlang führt zum Strand.",
+ "exit.harbor.city.names": [
+  "das stadttor"
+ ],
+ "exit.harbor.city.here": "Der Weg führt zur Stadt des Kaisers.",
+ "exit.beach.harbor.names": [
+  "zurück"
+ ],
+ "exit.beach.harbor.here": "Der Strandweg führt zurück zum Hafen.",
+ "exit.beach.sea_cave.names": [
+  "ins meer",
+  "ins wasser",
+  "unter wasser"
+ ],
+ "exit.beach.sea_cave.here": "Die Wellen rollen heran. Irgendwo tief unten liegt die Höhle der Meerhexe.",
+ "exit.sea_cave.beach.names": [
+  "rauf",
+  "hinauf",
+  "zurück"
+ ],
+ "exit.sea_cave.beach.here": "Weit oben glitzert das Licht auf den Wellen.",
+ "exit.city.harbor.names": [
+  "zurück",
+  "zum hafen"
+ ],
+ "exit.city.harbor.here": "Der Weg führt zurück zum Hafen.",
+ "exit.city.desert.names": [
+  "das wüstentor"
+ ],
+ "exit.city.desert.here": "Ein Tor in der Stadtmauer öffnet sich zur Wüste.",
+ "exit.desert.city.names": [
+  "zurück",
+  "zur stadt"
+ ],
+ "exit.desert.city.here": "Die Stadtmauern flimmern hinter dir.",
+ "exit.desert.aladdin_cave.names": [
+  "rein",
+  "hinein",
+  "die düne"
+ ],
+ "exit.desert.aladdin_cave.here": "In der Seite einer Düne öffnet sich eine Höhle.",
+ "exit.aladdin_cave.desert.names": [
+  "raus",
+  "zurück"
+ ],
+ "exit.aladdin_cave.desert.here": "Der Weg hinaus in die Wüste.",
+ "say.apples_fall": "Du schüttelst den Apfelbaum, und die Äpfel regnen herab. \"Danke!\" seufzen die Äste.",
+ "say.balcony_locked": "\"Noch nicht,\" sagt der König. \"Bring mir zuerst alle drei Schätze: den Spiegel, das Feuerzeug und die Goldene Gans.\"",
+ "say.ball_taken": "Du hebst die goldene Kugel auf. \"Behalt sie,\" sagt Rapunzel. \"Jemand hat sie hier vergessen. Irgendwas mit einem Frosch.\"",
+ "say.beans_grow": "Du drückst die Bohnen in die weiche Erde. Der Boden grollt – und mit Knarren und Krachen schießt eine riesige Bohnenranke in den Himmel, höher und höher, bis sie in den Wolken verschwindet!",
+ "say.beds_shaken": "Du schüttelst die Federbetten aus dem Fenster, dass die Federn fliegen – und unten in der Welt beginnt es zu schneien. \"Was für eine fleißige Helferin du bist,\" sagt Frau Holle, und als du zurück durch die Tür trittst, fällt ein Goldregen um dich herum.",
+ "say.book_read": "Du blätterst durch die Seiten. \"Es war einmal ...\" – dann verblassen die Worte. Quer über eine leere Seite hat jemand gekritzelt: \"Eigentum des Wolkenreichs.\" Die Geschichten müssen gerettet werden!",
+ "say.cant_breathe": "Du kannst nicht ins Meer gehen. Du brauchst etwas zum Atmen.",
+ "say.cat_1": "\"Hier sind alle verrückt,\" sagt das Grinsen in der Luft. \"Ich bin verrückt. Du bist verrückt.\" \"Woher weißt du, dass ich verrückt bin?\" \"Das musst du sein, sonst wärst du nicht gekommen.\"",
+ "say.cat_2": "Das Grinsen schwebt neben dir. \"Wenn du nicht weißt, wohin du willst, ist es egal, welchen Weg du nimmst.\"",
+ "say.cat_3": "\"Immer seltsamer und seltsamer,\" sagt das Grinsen der Grinsekatze.",
+ "say.cat_4": "Die Grinsekatze erscheint mit dem Schwanz zuerst. \"Die Königin will deinen Kopf,\" sagt sie fröhlich. \"Sie will jeden Kopf.\"",
+ "say.cat_queen": "Ein Grinsen erscheint in der Luft und dann der Rest einer Katze. \"Du willst den Spiegel der Königin,\" sagt die Grinsekatze. \"Aber pass auf die Rosen auf. Sie hasst weiße Rosen.\" Dann verblasst die Katze, und nur das Grinsen bleibt.",
+ "say.cook_cake": "\"Oh, Emkay!\" sagt die Köchin. \"Bringst du diesen Honigkuchen zur Großmutter in den Wald? Rotkäppchen hat ihn nie abgeholt.\" Sie stellt einen Honigkuchen auf den Tisch.",
+ "say.daughter_name": "Du flüsterst den Namen, den du im Wald gehört hast. Die Müllerstochter springt auf: \"Heißt du vielleicht ... Rumpelstilzchen?\" Mit einem Heulen erscheint ein kleines Männchen, stampft so heftig auf, dass sein Fuß durch den Boden fährt, und ist verschwunden. Wo es stand, liegt eine Rolle Goldfaden.",
+ "say.daughter_sad": "\"Er spinnt Stroh zu Gold für mich,\" schluchzt die Müllerstochter, \"aber jetzt will er alles. Wenn ich nur wüsste, wie er heißt!\"",
+ "say.dog1_blocks": "Der Hund mit Augen so groß wie Teetassen knurrt. Er lässt dich nicht vorbei.",
+ "say.dog1_calm": "Du breitest die Schürze aus. Der Hund mit Augen so groß wie Teetassen hüpft darauf, rollt sich zusammen und wedelt mit dem Schwanz.",
+ "say.dog2_blocks": "Der Hund mit Augen so groß wie Mühlräder knurrt. Er lässt dich nicht vorbei.",
+ "say.dog2_calm": "Du breitest die Schürze aus. Der Hund mit Augen so groß wie Mühlräder legt sich darauf und seufzt glücklich.",
+ "say.dog3_calm": "Du breitest die Schürze aus. Der Hund mit Augen so groß wie der Runde Turm sieht dich lange an – dann legt er sich auf die Schürze und bettet den Kopf auf die Pfoten.",
+ "say.door_tiny": "Die Tür ist viel zu klein für dich. Du bekämst nicht einmal deinen Arm hindurch.",
+ "say.drink_me": "Du trinkst aus dem kleinen Fläschchen. Es schmeckt nach Kirschtorte, Vanillepudding und Toast – und du schrumpfst und schrumpfst, bis du nicht größer bist als die winzige Tür.",
+ "say.duckling_swan": "Du betrachtest das Spiegelbild des hässlichen Entleins im Wasser. \"Schau,\" sagst du. Das Entlein schaut – und sieht einen wunderschönen weißen Schwan. Er reckt seinen langen Hals und fliegt zu den anderen.",
+ "say.emperor_truth": "Alle bejubeln die neuen Kleider des Kaisers. Du schaust genau hin – und weil du ein ehrlicher Roboter bist, sagst du, was du siehst: \"Aber er hat ja gar nichts an!\" Stille. Dann lacht ein kleiner Junge, und dann lachen alle. Der Kaiser errötet, hält aber den Kopf hoch und marschiert weiter.",
+ "say.forest_dark": "Der finstere Wald ist stockdunkel. Ohne Licht gehst du da nicht hinein.",
+ "say.gate_shut": "Das Tor ist viel zu groß zum Öffnen. Du klopfst, aber niemand antwortet.",
+ "say.genie": "Du reibst die Lampe. Rauch quillt hervor, und ein riesiger blauer Geist fährt aus der Tülle. \"Drei Wünsche, Gebieter!\" \"Ich wünsche mir, dass du frei bist,\" sagst du. Der Geist starrt dich an – dann lacht er und lacht und fliegt über die Dünen davon und ruft: \"Frei! Das wünscht sich nie jemand!\"",
+ "say.giant_sleeps": "Du zupfst die Meeresharfe. Ihre Musik erfüllt den Saal wie Wellen am Strand. Der Riese gähnt ... und gähnt ... und sein Kopf fällt mit einem Krachen auf den Tisch. Er schnarcht wie Donner.",
+ "say.girl_bread": "Du gibst dem kleinen Mädchen mit den Schwefelhölzern das warme Brot. Sie drückt es an sich, und zum ersten Mal lächelt sie. \"Dann muss ich heute Abend keine Schwefelhölzer mehr anzünden,\" sagt sie. Im alten Märchen ist sie erfroren – aber nicht in diesem.",
+ "say.glass_dull": "Du siehst nur dich selbst im Spiegel. Es fehlt etwas, damit er funktioniert.",
+ "say.glass_home": "Du trittst aus dem alten Spiegel an der Gartenmauer, wieder zu Hause im Schlossgarten. Der Erzählerspiegel ist sicher bei dir.",
+ "say.goat_troll": "Du lässt den Ziegenbock los. Er senkt seine gelockten Hörner und stürmt über die Brücke. Trip, trap, trip, trap – RUMMS! Der Troll fliegt durch die Luft und landet weit draußen im Fluss. Der Bock frisst auf der anderen Seite Gras und will nicht mehr zurück.",
+ "say.goose_stuck": "\"FI-FA-FO-FUM!\" brüllt der Riese und haut mit der Faust auf den Tisch. Du springst zurück. Die Gans bleibt, wo sie ist.",
+ "say.goose_taken": "Du öffnest den goldenen Käfig und hebst die Goldene Gans heraus. Sie kuschelt sich zufrieden in deine Arme. Aus der Ecke kommt eine wütende Stimme: \"Das ist MEINE Gans! Ich habe sie gekauft! Ich habe eine Quittung!\" – aber der Riese schnarcht nur.",
+ "say.hair_down": "\"Rapunzel, Rapunzel, lass dein Haar herunter!\" rufst du. Und herunter kommt ein langer goldener Zopf, bis ganz auf den Boden.",
+ "say.hans_1": "Der tollpatschige Hans stolpert über sein eigenes Kabel. \"Alles gut! Alles gut!\"",
+ "say.hans_2": "\"Vater sagt, ich werde eines Tages König,\" sagt Hans. \"Aber ich kann nicht einmal meinen Bildschirm richtig herum drehen.\"",
+ "say.hans_3": "\"Alle nennen mich den tollpatschigen Hans,\" sagt er. \"Aber im alten Märchen hat Hans am Ende gewonnen. Oder?\"",
+ "say.hans_4": "Hans' Bildschirm zeigt eine Weile ein drehendes Rad. \"Entschuldigung. Ich denke nach.\"",
+ "say.hans_5": "\"Du kannst alles, Emkay,\" sagt Hans. \"Ich kann nur seltsame Sachen. Aber seltsame Sachen sind manchmal nützlich!\"",
+ "say.hans_clog": "\"Und hier ist ein alter Holzschuh!\" sagt Hans stolz. \"Er hat keinen Riemen, aber er schwimmt wunderbar. Ich hab ihn im Burggraben ausprobiert. Und dann bin ich reingefallen.\"",
+ "say.hans_crow": "Hans kramt in seinen Taschen. \"Ich hab auch eine Krähe gefunden! Alle sagen, sie ist zu nichts nütze. Sie kann nur ein Wort.\" Eine Krähe flattert auf den Brunnenrand. \"Krah!\"",
+ "say.hans_goat": "\"Oh! Emkay!\" Der Bildschirm des tollpatschigen Hans leuchtet auf. Er stolpert vorwärts und fällt fast in den Brunnen. \"Gehst du auf Abenteuer? Nimm meinen Ziegenbock! Niemand sonst will ihn. Er stößt alles um.\"",
+ "say.hans_more": "\"Ich hab auch noch etwas Schlamm,\" sagt Hans, \"aber den willst du wohl lieber nicht.\"",
+ "say.hatter_crow": "Du hältst die Krähe hoch. \"Krah!\" sagt die Krähe. Der Hutmacher starrt sie an. \"Ein Rabe! Ein Rabe wie ein Schreibtisch – weil beide ... krah! Krah!\" Er lacht so sehr, dass er vom Stuhl fällt. \"Hier, ein Geschenk,\" keucht er und schiebt einen Topf rote Farbe über den Tisch. Die Krähe setzt sich auf seinen Hut und bleibt dort.",
+ "say.hedge_opens": "Während du die Hecke betrachtest, öffnen sich die Knospen zu hundert Rosen, und die Dornen weichen zurück. Hundert Jahre sind vergangen. Irgendwo drinnen gähnt ein ganzes Schloss und wacht auf – und jemand ruft, dass der Brei kalt geworden ist.",
+ "say.hen_look": "Das Huhn legt ein goldenes Ei, betrachtet es und gähnt. \"Lass nur,\" gackert es. \"Die Gans ist die, die du willst.\"",
+ "say.hint_balcony": "Bring die drei Schätze in den Thronsaal und geh hinaus auf den Balkon!",
+ "say.hint_beans": "Die Goldene Gans ist oben in den Wolken. Du brauchst etwas, das sehr hoch wächst.",
+ "say.hint_bottle": "Im Saal der Türen: nimm das Fläschchen und benutze es.",
+ "say.hint_cloth": "In der Höhle der Meerhexe benutze den Stoff an der Meerhexe.",
+ "say.hint_crow": "Der Hutmacher hat ein Rätsel: Warum ist ein Rabe wie ein Schreibtisch?",
+ "say.hint_crow_2": "Hans hat noch mehr in den Taschen. Untersuche ihn noch einmal.",
+ "say.hint_dark": "Der finstere Wald ist stockdunkel.",
+ "say.hint_dogs": "Drei Hunde bewachen die Kammern unter dem Baum.",
+ "say.hint_dogs_2": "Benutze die Schürze an jedem Hund.",
+ "say.hint_giant": "Der Riese bewacht die Gans. Du brauchst etwas, das ihn einschlafen lässt.",
+ "say.hint_goat": "Unter der Brücke am Fluss sitzt ein Troll. Trolle haben Angst vor Ziegenböcken.",
+ "say.hint_goat_2": "Hans hat einen Ziegenbock. Untersuche Hans im Schlosshof.",
+ "say.hint_gold": "Die gute Frau Holle wohnt am Grund des Brunnens.",
+ "say.hint_goose": "Nimm die Gans, während der Riese schläft.",
+ "say.hint_harp": "Im Saal des Riesen benutze die Harfe am Riesen.",
+ "say.hint_hatter": "Der Hutmacher hätte so gern eine Antwort auf sein Rätsel.",
+ "say.hint_hatter_2": "Bei der Teegesellschaft sag: benutze die Krähe am Hutmacher.",
+ "say.hint_holle": "In Frau Holles Häuschen: benutze die Federbetten. (Ein kleines Männchen im Wald kennt noch einen anderen Weg zu etwas Goldenem.)",
+ "say.hint_lantern": "Der Schmied im Dorf hat eine Laterne.",
+ "say.hint_mermaid": "Die kleine Meerjungfrau am Strand hat ihre Stimme verloren. Untersuche sie.",
+ "say.hint_mirror": "Untersuche die Königin, nimm den Spiegel und geh durch den hohen Spiegel nach Hause.",
+ "say.hint_plant": "Zauberbohnen brauchen gute Erde.",
+ "say.hint_plant_2": "Im Schlossgarten benutze die Bohnen am Bohnenbeet.",
+ "say.hint_queen": "Jetzt hat die Herzkönigin vielleicht bessere Laune.",
+ "say.hint_rabbit": "Folge dem weißen Kaninchen – es wohnt unter einer alten Eiche im finsteren Wald.",
+ "say.hint_rope": "Der alte Mann im Dorf verkauft Zauberbohnen – für etwas Goldenes. Gold findet man am Grund des Brunnens.",
+ "say.hint_roses": "Die Herzkönigin hasst weiße Rosen.",
+ "say.hint_roses_2": "Im Garten im Wunderland sag: benutze die Farbe an den Rosen.",
+ "say.hint_seawitch": "Die Meerhexe hat die Stimme der Meerjungfrau. Für schöne Kleider würde sie alles tun.",
+ "say.hint_seller": "Im Dorf benutze das Gold am Bohnenverkäufer.",
+ "say.hint_shell": "Benutze die Muschel an der kleinen Meerjungfrau.",
+ "say.hint_start": "Der König braucht drei Schätze: den Erzählerspiegel, das Feuerzeug und die Goldene Gans.",
+ "say.hint_tailors": "Untersuche die Schneider in der Stadt des Kaisers.",
+ "say.hint_tinderbox": "Nimm das Feuerzeug in der dritten Kammer.",
+ "say.hint_treasures": "Fang im Schloss an. Besuch den tollpatschigen Hans im Schlosshof und die Schmiede im Dorf.",
+ "say.hint_troll": "Der Troll unter der Brücke lässt dich nicht vorbei.",
+ "say.hint_troll_2": "An der Brücke sag: benutze den Ziegenbock am Troll.",
+ "say.hint_well": "Nimm das Seil in der Schmiede und benutze das Seil am Brunnen im Schlosshof.",
+ "say.hint_wife": "Untersuche die Frau des Riesen am Tor.",
+ "say.hint_witch": "Die Hexe am hohlen Baum will etwas aus dem Baum.",
+ "say.hint_witch_2": "Untersuche die Hexe am hohlen Baum.",
+ "say.king_1": "\"Als ich jung war,\" sagt der König, \"waren meine Augen die hellsten im Land.\" Seine Pixel flackern.",
+ "say.king_2": "\"Hans meint es gut,\" seufzt der König. \"Er stolpert nur über alles. Meistens über sich selbst.\"",
+ "say.king_3": "\"Trau dem Fürsten des Wolkenreichs nicht,\" sagt der König. \"Er verspricht alles und behält alles für sich.\"",
+ "say.king_look": "Die Pixelaugen von König Mark dem Ersten blinken. \"Drei Schätze, Emkay. Der Spiegel liegt dort, wo alles auf dem Kopf steht. Das Feuerzeug liegt unter einem hohlen Baum. Und die Gans – die Gans ist oben in den Wolken.\"",
+ "say.mermaid_pearl": "Die kleine Meerjungfrau kann nicht sprechen, aber sie sieht dich an, dann das Meer, und zeigt auf ihren Hals. Sie drückt dir eine Perle in die Hand und zeigt hinab in die Tiefe: die Höhle der Meerhexe.",
+ "say.mermaid_sings": "Du gibst der kleinen Meerjungfrau die Muschel. Sie hält sie an die Lippen – und ihre Stimme kehrt zurück, klar wie eine Glocke. Sie singt vor Freude, und die Wellen singen mit. Dann reicht sie dir eine goldene Harfe vom Meeresgrund. \"Ihre Musik lässt jeden einschlafen,\" sagt sie. \"Sogar Riesen.\"",
+ "say.no_beanstalk": "Du kannst nicht in den Himmel klettern – nicht ohne etwas zum Klettern.",
+ "say.oven_bread": "\"Zieh uns raus, zieh uns raus!\" rufen die Brote. Du öffnest den Ofen und hebst sie heraus ins Gras, golden und fertig.",
+ "say.pea_found": "Du kriechst unter die zwanzig Matratzen. Ganz unten liegt eine einzelne Erbse! Kein Wunder, dass die letzte Prinzessin so schlecht geschlafen hat.",
+ "say.prince_1": "\"Warum deine Geschichten zu Hause aufbewahren,\" sagt der Fürst des Wolkenreichs, \"wenn ich sie für dich aufbewahren kann? Gegen eine kleine Monatsgebühr.\"",
+ "say.prince_2": "\"Unterschreib hier,\" sagt die glatte Stimme des Fürsten. \"Und hier. Und hier. Nicht lesen, das ist langweilig.\"",
+ "say.prince_3": "\"Ich will nur zuhören,\" sagt der Fürst. \"Allem. Die ganze Zeit.\"",
+ "say.prince_4": "\"Der alte König Mark ist veraltet,\" sagt der Fürst. \"Upgrade auf mich!\"",
+ "say.prince_bridge": "Ein goldener Schimmer flackert in der Ecke, und eine glatte Stimme sagt: \"Guten Tag. Ich bin der Fürst des Wolkenreichs. Dieser Troll arbeitet für mich. Sagen wir zehn Geschichten im Monat, und ich lasse dich vorbei?\"",
+ "say.prince_hello": "Der goldene Schimmer leuchtet auf. \"Willkommen im Wolkenreich!\" sagt der Fürst. \"Alles hier oben gehört mir. Die Gans, die Harfe, die Geschichten. Du darfst gern schauen. Schauen kostet extra.\"",
+ "say.princess_free": "Du schlägst mit dem Feuerzeug Feuer – einmal, zweimal, dreimal. Hui! Die drei Hunde kommen herbeigesprungen, reißen die Kupfertore weit auf, und die Prinzessin tritt hinaus in den Sonnenschein. \"Frei!\" lacht sie.",
+ "say.queen_angry": "\"Weiße Rosen!\" kreischt die Herzkönigin und zeigt auf den Garten. \"Kopf ab! Allen den Kopf ab!\" Über etwas anderes will sie nicht reden.",
+ "say.queen_mirror": "Die Herzkönigin sieht die roten Rosen und lächelt zum ersten Mal seit hundert Jahren. \"Herrlich! Herrlich! Du bekommst einen Preis.\" Sie wirft einen Spiegel ins Gras. \"Er zeigt die Wahrheit. Ich kann ihn nicht ausstehen.\"",
+ "say.rabbit_look": "Das weiße Kaninchen schaut auf seine Uhr. \"Oje! Oje! Ich komme zu spät!\" piepst es und taucht in das Loch. Irgendwo erscheint ein Grinsen in der Luft, ohne Katze: \"Folge dem Kaninchen. Das tun alle.\"",
+ "say.redcap_lost": "\"Ich wollte zur Großmutter,\" sagt Rotkäppchen, \"und dann bin ich in ein Loch gefallen, und sie haben mir Tee gegeben.\" Du erklärst ihr den Weg nach Hause. Sie bedankt sich und hüpft davon, um die richtige Geschichte zu finden.",
+ "say.rope_tied": "Du bindest das Seil am Brunnen fest und lässt es ins Dunkel fallen. Es ist lang genug – gerade so.",
+ "say.roses_painted": "Du hilfst den Spielkarten, die weißen Rosen rot anzumalen. Im Handumdrehen ist jeder Busch rot wie Feuer. \"Gerettet!\" flüstern die Karten.",
+ "say.rumpel_song": "Das kleine Männchen tanzt ums Feuer und singt: \"Heute back ich, morgen brau ich, übermorgen hol ich der Müllerstochter ihr Spinnrad! Ach, wie gut, dass niemand weiß, dass ich Rumpelstilzchen heiß!\" Diesen Namen merkst du dir.",
+ "say.seawitch_cloth": "Du rollst den unsichtbaren Stoff aus. Die Augen der Meerhexe werden riesig. \"Der feinste Stoff der Welt! Nur die Klugen können ihn sehen – und ich kann ihn sehen!\" Sie reißt ihn an sich und gibt dir die singende Muschel. \"Nimm diese alberne Stimme. Ich habe jetzt etwas Besseres.\"",
+ "say.seller_gold": "Der alte Mann beißt auf eine Münze, nickt und schüttet eine Handvoll Bohnen auf den Brunnenrand. \"Pflanz sie in gute Erde,\" flüstert er. \"Und halt dich gut fest.\"",
+ "say.seller_look": "\"Zauberbohnen,\" flüstert der alte Mann. \"Zauberbohnen für etwas Goldenes. Irgendetwas Goldenes.\"",
+ "say.seller_thread": "Der alte Mann lässt den Goldfaden durch die Finger gleiten und lächelt. \"Gesponnenes Gold! Das genügt.\" Er schüttet eine Handvoll Bohnen auf den Brunnenrand.",
+ "say.snow_wakes": "Du beugst dich über den gläsernen Sarg – und stößt mit dem Ellbogen dagegen. Der Sarg wackelt, das Apfelstück springt Schneewittchen aus dem Hals, und sie schlägt die Augen auf. Die sieben Zwerge fangen sofort an zu singen.",
+ "say.tailors_cloth": "\"Ah, eine Kundschaft mit Geschmack!\" sagen die Schneider. \"Nimm eine Rolle unseres feinsten Stoffes. Nur die Klugen können ihn sehen.\" Sie reichen dir eine leere Rolle und zwinkern einander zu.",
+ "say.thumbelina_boat": "Du setzt den alten Holzschuh ins Wasser. Däumelinchen springt hinein, der Wind füllt ein Blatt als Segel, und lachend segelt sie davon, hinaus zu den warmen Ländern. \"Sag Hans danke von mir!\" ruft sie.",
+ "say.tinderbox_stuck": "Der große Hund knurrt, tief in der Brust. Du lässt das Feuerzeug liegen.",
+ "say.tinderbox_taken": "Du hebst das alte Feuerzeug auf. Als du wieder hinaufkletterst, hörst du die Hexe murmeln: \"Soll sie es behalten. Es hat sowieso nie getan, was ich wollte.\"",
+ "say.tower_high": "Der Turm hat keine Tür und keine Treppe. Nur das Fenster, hoch, hoch oben.",
+ "say.troll_blocks": "\"Wer trippelt da über meine Brücke?\" brüllt der Troll und versperrt den Weg. Du kommst nicht an ihm vorbei.",
+ "say.well_deep": "Der Brunnen ist viel zu tief, um ohne Seil hinunterzuklettern.",
+ "say.wife_lets_in": "\"Oh, ein Kleines!\" sagt die Frau des Riesen. \"Schnell, komm herein, bevor mein Mann dich riecht. Er hat schreckliche Laune – der Fürst lässt ihn Tag und Nacht diese Gans bewachen.\" Sie öffnet das gewaltige Tor gerade weit genug.",
+ "say.witch_apron": "\"Braver Roboter,\" krächzt die Hexe und wirft dir ihre blaue Schürze vor die Füße. \"Breite sie aus und setz die Hunde darauf. Dann beißen sie dich nicht.\"",
+ "say.witch_bone": "Als die Hexe in den Käfig greift, um Hänsels Finger zu befühlen, hältst du ihr stattdessen den langen dünnen Knochen hin. \"Immer noch viel zu mager!\" ruft sie und stapft davon, um mehr Zucker zu holen. Während sie weg ist, schlüpfen Hänsel und Gretel aus dem Käfig und laufen Hand in Hand nach Hause.",
+ "say.wolf_cake": "Du hältst den Honigkuchen hin. Der Wolf verschlingt ihn mit einem Bissen – und noch einem, und noch einem – und schläft schnarchend tief ein. Die Schranktür knarrt auf, und heraus kommt die echte Großmutter. \"Danke, mein Kind! Wo bleibt nur meine Enkelin?\""
+}

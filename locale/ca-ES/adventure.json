@@ -1,0 +1,1658 @@
+{
+ "title": "La Recerca d'Emkay",
+ "names": [
+  "la recerca d'emkay",
+  "recerca d'emkay",
+  "emkay's quest",
+  "l'aventura dels contes",
+  "el país dels contes",
+  "rei mark"
+ ],
+ "about": "El vell rei Mark Primer s'està apagant a poc a poc, i els contes del País dels Contes s'estan embolicant. La jove Emkay ha de trobar els tres tresors abans que l'última pàgina del gran llibre de contes quedi en blanc.",
+ "intro": [
+  "Hi havia una vegada, al regne del País dels Contes, un vell rei anomenat Mark Primer. Tenia la cara ovalada, dos ulls rodons fets de llumetes i una boca de píxels diminuts.",
+  "Però ara les llumetes del rei parpellegen, i els contes s'embolican. La Caputxeta Vermella ha aparegut en un berenar de bojos, i un trol s'ha anat a viure sota el pont equivocat.",
+  "El pitjor de tot: el Príncep del Regne dels Núvols vol comprar totes les històries i tancar-les on només ell les pugui sentir.",
+  "—Emkay —diu el rei, i els seus ulls de píxels parpellegen—. Ets jove i valenta, i saps fer una mica de tot. Troba els tres tresors: el Mirall del Narrador, l'Encenedor i l'Oca d'Or. Porta-me'ls, i mantén lliures les nostres històries."
+ ],
+ "win": [
+  "Surts al balcó amb el Mirall, l'Encenedor i l'Oca d'Or. A baix hi ha reunit tot el regne: princeses, nans, gegants, bocs i un príncep molt enfangat.",
+  "El Mirall mostra a tothom la veritat, l'Encenedor crida els tres grans gossos, i l'Oca clama d'alegria. Allà dalt, el Príncep del Regne dels Núvols tanca la finestra de cop.",
+  "Els ulls del rei Mark Primer brillen més que en molts anys. —Les nostres històries tornen a ser obertes, lliures i nostres —diu, i et posa una corona al cap. No és d'or. És oberta, perquè tothom pugui veure com funciona.",
+  "En Joan el Maldestre ensopega amb la catifa i aplaudeix més fort que ningú. Visca la reina Emkay! I conte contat, conte acabat."
+ ],
+ "room.throne.name": "la sala del tron",
+ "room.throne.names": [
+  "sala del tron",
+  "la sala del tron",
+  "el tron",
+  "tron"
+ ],
+ "room.throne.description": "La sala del tron del País dels Contes. Estendards vermells pengen de les parets, i en un tron alt seu el vell rei Mark Primer.",
+ "room.balcony.name": "el balcó",
+ "room.balcony.names": [
+  "balcó",
+  "el balcó"
+ ],
+ "room.balcony.description": "El balcó.",
+ "room.hall.name": "el gran saló",
+ "room.hall.names": [
+  "gran saló",
+  "el gran saló",
+  "saló",
+  "el saló"
+ ],
+ "room.hall.description": "El gran saló del castell, amb terra blanc i negre i portes per tots costats. Una escala puja en espiral cap a una torre.",
+ "room.kitchen.name": "la cuina",
+ "room.kitchen.names": [
+  "cuina",
+  "la cuina"
+ ],
+ "room.kitchen.description": "La cuina del castell. Les olles bullen, i fa olor de canyella i sucre cremat.",
+ "room.library.name": "la biblioteca",
+ "room.library.names": [
+  "biblioteca",
+  "la biblioteca"
+ ],
+ "room.library.description": "La biblioteca del castell, plena de llibres de terra a sostre: cada conte que s'ha explicat mai.",
+ "room.guestroom.name": "l'habitació de convidats",
+ "room.guestroom.names": [
+  "habitació de convidats",
+  "l'habitació de convidats",
+  "dormitori",
+  "el dormitori"
+ ],
+ "room.guestroom.description": "Una habitació per a princeses de visita. El llit és tan alt que cal una escala per pujar-hi.",
+ "room.spinroom.name": "la cambra de la torre",
+ "room.spinroom.names": [
+  "cambra de la torre",
+  "la cambra de la torre",
+  "la torre",
+  "torre"
+ ],
+ "room.spinroom.description": "Una cambra rodona dalt de la torre, amb palla a terra i una filosa al costat de la finestra.",
+ "room.courtyard.name": "el pati",
+ "room.courtyard.names": [
+  "pati",
+  "el pati",
+  "el pati del castell",
+  "pati del castell"
+ ],
+ "room.courtyard.description": "El pati del castell. Les gallines picotegen entre les llambordes, i en un racó hi ha un pou vell.",
+ "room.garden.name": "el jardí del castell",
+ "room.garden.names": [
+  "jardí del castell",
+  "el jardí del castell",
+  "jardí",
+  "el jardí"
+ ],
+ "room.garden.description": "El jardí del castell, amb roses, un rellotge de sol i un tros de terra acabada de cavar. Un mirall vell penja de la paret del jardí.",
+ "room.village.name": "el poble",
+ "room.village.names": [
+  "poble",
+  "el poble",
+  "la plaça",
+  "plaça"
+ ],
+ "room.village.description": "La plaça del poble. Casetes tortes es recolzen les unes en les altres, i els camins surten en totes direccions.",
+ "room.smithy.name": "la ferreria",
+ "room.smithy.names": [
+  "ferreria",
+  "la ferreria",
+  "farga",
+  "la farga"
+ ],
+ "room.smithy.description": "La ferreria del ferrer. Les espurnes salten del foc, i de cada paret pengen eines.",
+ "room.well.name": "el fons del pou",
+ "room.well.names": [
+  "fons del pou",
+  "el fons del pou"
+ ],
+ "room.well.description": "El fons del pou, però no és moll. Una llum suau entra per una escletxa entre les pedres, i a l'altra banda canten els ocells.",
+ "room.meadow.name": "el prat de la senyora Holle",
+ "room.meadow.names": [
+  "prat de la senyora holle",
+  "el prat de la senyora holle",
+  "prat",
+  "el prat"
+ ],
+ "room.meadow.description": "Un prat assolellat on creixen flors de tots colors. Hi ha un forn de pa a l'herba, i una pomera carregada de fruita.",
+ "room.holle.name": "la caseta de la senyora Holle",
+ "room.holle.names": [
+  "caseta de la senyora holle",
+  "la caseta de la senyora holle",
+  "caseta",
+  "la caseta"
+ ],
+ "room.holle.description": "Una caseta acollidora amb cortines blanques. Grans edredons gruixuts s'airegen a la finestra.",
+ "room.forest_edge.name": "la vora del bosc",
+ "room.forest_edge.names": [
+  "vora del bosc",
+  "la vora del bosc",
+  "el bosc",
+  "bosc"
+ ],
+ "room.forest_edge.description": "La vora del bosc fosc. El corriol desapareix entre arbres negres enormes.",
+ "room.deep_forest.name": "el bosc fosc",
+ "room.deep_forest.names": [
+  "bosc fosc",
+  "el bosc fosc",
+  "bosc profund",
+  "el bosc profund"
+ ],
+ "room.deep_forest.description": "Al més profund del bosc fosc. Els corriols serpentegen en totes direccions entre els arbres, i els mussols criden a les branques.",
+ "room.grandma.name": "la casa de l'àvia",
+ "room.grandma.names": [
+  "casa de l'àvia",
+  "la casa de l'àvia"
+ ],
+ "room.grandma.description": "La casa de l'àvia, amb un balancí i un llit al racó. Alguna cosa al llit ronca molt fort.",
+ "room.gingerbread.name": "la caseta de xocolata",
+ "room.gingerbread.names": [
+  "caseta de xocolata",
+  "la caseta de xocolata",
+  "casa de pa de pessic",
+  "la casa de la bruixa",
+  "casa de la bruixa"
+ ],
+ "room.gingerbread.description": "Una casa de pa de gingebre, amb teulada de pastís i finestres de sucre transparent. Fa una olor meravellosa, i una mica perillosa.",
+ "room.mine.name": "la mina dels nans",
+ "room.mine.names": [
+  "mina dels nans",
+  "la mina dels nans",
+  "mina",
+  "la mina"
+ ],
+ "room.mine.description": "Una mina plena de gemmes lluents. Set picots petits estan recolzats a la paret.",
+ "room.thornhedge.name": "la bardissa d'espines",
+ "room.thornhedge.names": [
+  "bardissa d'espines",
+  "la bardissa d'espines",
+  "el castell adormit",
+  "castell adormit"
+ ],
+ "room.thornhedge.description": "Un mur d'espines alt com una casa. Al darrere treuen el cap les torres d'un castell adormit.",
+ "room.clearing.name": "la clariana",
+ "room.clearing.names": [
+  "clariana",
+  "la clariana",
+  "la foguera",
+  "foguera"
+ ],
+ "room.clearing.description": "Una petita clariana amb una foguera que espurneja.",
+ "room.rapunzel.name": "el peu de la torre",
+ "room.rapunzel.names": [
+  "peu de la torre",
+  "el peu de la torre",
+  "torre de rapunzel",
+  "la torre de rapunzel",
+  "la torre alta",
+  "torre alta"
+ ],
+ "room.rapunzel.description": "Una torre alta de pedra sense porta i sense escales. Ben amunt hi ha una sola finestra.",
+ "room.rapunzel_top.name": "la cambra de Rapunzel",
+ "room.rapunzel_top.names": [
+  "cambra de rapunzel",
+  "la cambra de rapunzel",
+  "el capdamunt de la torre",
+  "capdamunt de la torre"
+ ],
+ "room.rapunzel_top.description": "La cambra de Rapunzel dalt de la torre. És plena de llibres i dibuixos: ha tingut molt de temps.",
+ "room.rabbit.name": "el cau del conill",
+ "room.rabbit.names": [
+  "cau del conill",
+  "el cau del conill",
+  "cau",
+  "el cau",
+  "el vell roure",
+  "vell roure"
+ ],
+ "room.rabbit.description": "Un vell roure amb un gran forat entre les arrels. Algú hi ha penjat un rètol: «Que tard! Que tard!»",
+ "room.hall_of_doors.name": "la sala de les portes",
+ "room.hall_of_doors.names": [
+  "sala de les portes",
+  "la sala de les portes",
+  "el passadís llarg",
+  "passadís llarg"
+ ],
+ "room.hall_of_doors.description": "Un passadís llarg ple de portes, totes tancades amb clau. Darrere d'una cortina hi ha una porteta diminuta, massa petita per a tu.",
+ "room.alice_garden.name": "el jardí de les meravelles",
+ "room.alice_garden.names": [
+  "jardí de les meravelles",
+  "el jardí de les meravelles",
+  "país de les meravelles",
+  "la rosaleda",
+  "rosaleda"
+ ],
+ "room.alice_garden.description": "El jardí més bonic que has vist mai, amb fonts i parterres. Tot és una mica massa gran, o tu ets una mica massa petita.",
+ "room.tea_party.name": "el berenar de bojos",
+ "room.tea_party.names": [
+  "berenar de bojos",
+  "el berenar de bojos",
+  "berenar",
+  "el berenar",
+  "la taula del te",
+  "taula del te"
+ ],
+ "room.tea_party.description": "Una taula llarga sota un arbre, parada per al te. Hi ha tasses pertot arreu, i ningú no ha rentat els plats en anys.",
+ "room.croquet.name": "el camp de croquet",
+ "room.croquet.names": [
+  "camp de croquet",
+  "el camp de croquet",
+  "croquet",
+  "la gespa de la reina",
+  "gespa de la reina"
+ ],
+ "room.croquet.description": "El camp de croquet de la Reina de Cors. Les boles són eriçons i els malls són flamencs. Un mirall alt s'alça a la vora de la gespa.",
+ "room.bridge.name": "el pont del trol",
+ "room.bridge.names": [
+  "pont del trol",
+  "el pont del trol",
+  "pont",
+  "el pont"
+ ],
+ "room.bridge.description": "Un pont de fusta sobre un riu esvalotat. Trip, trap, trip, trap fan els teus peus sobre els taulons.",
+ "room.hollow_tree.name": "l'arbre buit",
+ "room.hollow_tree.names": [
+  "arbre buit",
+  "l'arbre buit",
+  "el gran arbre",
+  "gran arbre"
+ ],
+ "room.hollow_tree.description": "Un arbre buit enorme al costat del camí. Un forat al costat baixa cap a la foscor.",
+ "room.chamber1.name": "la primera sala",
+ "room.chamber1.names": [
+  "primera sala",
+  "la primera sala",
+  "sala de coure"
+ ],
+ "room.chamber1.description": "Una sala sota l'arbre, il·luminada per cent llums. Al mig hi ha un cofre ple de monedes de coure.",
+ "room.chamber2.name": "la segona sala",
+ "room.chamber2.names": [
+  "segona sala",
+  "la segona sala",
+  "sala de plata"
+ ],
+ "room.chamber2.description": "Una segona sala, encara més gran. Un cofre ple de monedes de plata brilla a la llum dels llums.",
+ "room.chamber3.name": "la tercera sala",
+ "room.chamber3.names": [
+  "tercera sala",
+  "la tercera sala",
+  "sala d'or"
+ ],
+ "room.chamber3.description": "La tercera i més gran de les sales. Aquí hi ha un cofre ple d'or, i alguna cosa petita i vella a terra.",
+ "room.copper_castle.name": "el castell de coure",
+ "room.copper_castle.names": [
+  "castell de coure",
+  "el castell de coure"
+ ],
+ "room.copper_castle.description": "Un castell de coure lluent, amb muralles i torres al voltant. Ningú no hi pot entrar ni sortir.",
+ "room.cloudtop.name": "el cim de la mongetera",
+ "room.cloudtop.names": [
+  "cim de la mongetera",
+  "el cim de la mongetera",
+  "els núvols",
+  "el regne dels núvols",
+  "núvols",
+  "regne dels núvols"
+ ],
+ "room.cloudtop.description": "El cim de la mongetera, molt per sobre dels núvols. Un camí blanc travessa els núvols fins a un castell gegantí.",
+ "room.giant_gate.name": "el portal del castell",
+ "room.giant_gate.names": [
+  "portal del castell",
+  "el portal del castell",
+  "portal del gegant"
+ ],
+ "room.giant_gate.description": "El portal del castell del gegant. El pom és molt per sobre del teu cap.",
+ "room.giant_kitchen.name": "la cuina del gegant",
+ "room.giant_kitchen.names": [
+  "cuina del gegant",
+  "la cuina del gegant",
+  "la gran cuina",
+  "gran cuina"
+ ],
+ "room.giant_kitchen.description": "La cuina del gegant. La taula és gran com una casa, i una sola cullera podria ser el teu vaixell.",
+ "room.giant_hall.name": "la sala del gegant",
+ "room.giant_hall.names": [
+  "sala del gegant",
+  "la sala del gegant",
+  "la gran sala",
+  "gran sala"
+ ],
+ "room.giant_hall.description": "La sala del gegant. Aquí tot és gegantí, i fa olor de mitjons vells.",
+ "room.harbor.name": "el port",
+ "room.harbor.names": [
+  "port",
+  "el port"
+ ],
+ "room.harbor.description": "Un port animat. Les barques de pesca es gronxen a l'aigua, i les gavines xisclen sobre els pals.",
+ "room.beach.name": "la platja",
+ "room.beach.names": [
+  "platja",
+  "la platja",
+  "la costa",
+  "costa"
+ ],
+ "room.beach.description": "Una platja de sorra blanca. Les onades trenquen, i una gran roca sobresurt de l'aigua.",
+ "room.sea_cave.name": "la cova de la bruixa del mar",
+ "room.sea_cave.names": [
+  "cova de la bruixa del mar",
+  "la cova de la bruixa del mar",
+  "la cova submarina",
+  "cova submarina"
+ ],
+ "room.sea_cave.description": "Una cova al fons del mar, plena d'algues i d'estranys peixos lluminosos.",
+ "room.city.name": "la ciutat de l'emperador",
+ "room.city.names": [
+  "ciutat de l'emperador",
+  "la ciutat de l'emperador",
+  "ciutat",
+  "la ciutat"
+ ],
+ "room.city.description": "La ciutat de l'emperador, plena de banderes i trompetes. Hi ha una desfilada en marxa.",
+ "room.desert.name": "el desert",
+ "room.desert.names": [
+  "desert",
+  "el desert",
+  "la sorra",
+  "sorra"
+ ],
+ "room.desert.description": "Sorra ardent fins on arriba la vista. Un camell et mira com si la rara fossis tu.",
+ "room.aladdin_cave.name": "la cova de les meravelles",
+ "room.aladdin_cave.names": [
+  "cova de les meravelles",
+  "la cova de les meravelles",
+  "cova d'aladí",
+  "cova",
+  "la cova"
+ ],
+ "room.aladdin_cave.description": "Una cova plena de tresors: or, gemmes i catifes. Sobre una roca al mig hi ha una vella llàntia d'oli.",
+ "item.king.name": "el rei Mark Primer",
+ "item.king.names": [
+  "rei",
+  "el rei",
+  "rei mark",
+  "mark primer",
+  "mark 1"
+ ],
+ "item.king.description": "El rei Mark Primer: una cara ovalada, dos ulls rodons de dotze llumetes cadascun i una boca de píxels diminuts. De vegades els seus ulls parpellegen, com un llum que es cansa.",
+ "item.king.here": "El rei Mark Primer seu al seu tron.",
+ "item.storybook.name": "el gran llibre de contes",
+ "item.storybook.names": [
+  "gran llibre de contes",
+  "el gran llibre de contes",
+  "llibre de contes",
+  "el llibre de contes",
+  "llibre",
+  "el llibre"
+ ],
+ "item.storybook.description": "El gran llibre de contes del País dels Contes. Moltes pàgines estan descolorides, i algunes ja són completament en blanc.",
+ "item.storybook.here": "El gran llibre de contes és obert sobre un faristol.",
+ "item.cook.name": "la cuinera",
+ "item.cook.names": [
+  "cuinera",
+  "la cuinera"
+ ],
+ "item.cook.description": "La cuinera del castell, rodona i rosada, amb un cullerot darrere l'orella.",
+ "item.cook.here": "La cuinera va amunt i avall entre les olles.",
+ "item.bone.name": "l'os",
+ "item.bone.names": [
+  "os",
+  "l'os",
+  "os de brou",
+  "l'os de brou"
+ ],
+ "item.bone.description": "Un os de brou llarg i prim. Gairebé sembla un dit.",
+ "item.bone.here": "Un os de brou gros és al costat de la porta.",
+ "item.cake.name": "el pastís",
+ "item.cake.names": [
+  "pastís",
+  "el pastís",
+  "pastís de mel",
+  "el pastís de mel"
+ ],
+ "item.cake.description": "Un pastís de mel, encara tebi, amb una targeta: «Per a l'àvia.»",
+ "item.cake.here": "Un pastís de mel es refreda a la taula.",
+ "item.mattresses.name": "els matalassos",
+ "item.mattresses.names": [
+  "matalassos",
+  "els matalassos",
+  "llit",
+  "el llit",
+  "el llit alt",
+  "llit alt"
+ ],
+ "item.mattresses.description": "Vint matalassos amuntegats i vint edredons de plomes a sobre. Alguna cosa fa un petit bony a sota de tot.",
+ "item.pea.name": "el pèsol",
+ "item.pea.names": [
+  "pèsol",
+  "el pèsol",
+  "el peset",
+  "peset"
+ ],
+ "item.pea.description": "Un pèsol petitet i molt dur. No és estrany que la princesa no pogués dormir.",
+ "item.pea.here": "Un pèsol verd és a terra.",
+ "item.daughter.name": "la filla del moliner",
+ "item.daughter.names": [
+  "filla del moliner",
+  "la filla del moliner",
+  "la noia",
+  "noia"
+ ],
+ "item.daughter.description": "La filla del moliner. Un homenet li ha filat en or tota la palla de la cambra, però ara vol la seva filosa, la seva veu i tota la resta, si ella no endevina el seu nom.",
+ "item.daughter.here": "La filla del moliner plora al costat de la finestra.",
+ "item.wheel.name": "la filosa",
+ "item.wheel.names": [
+  "filosa",
+  "la filosa",
+  "torn de filar"
+ ],
+ "item.wheel.description": "Una filosa vella. Encara hi pengen uns fils d'or.",
+ "item.thread.name": "el fil d'or",
+ "item.thread.names": [
+  "fil d'or",
+  "el fil d'or",
+  "fil",
+  "el fil",
+  "el rodet",
+  "rodet"
+ ],
+ "item.thread.description": "Un rodet de fil filat d'or pur.",
+ "item.thread.here": "Un rodet de fil d'or és a terra.",
+ "item.hans.name": "en Joan el Maldestre",
+ "item.hans.names": [
+  "joan el maldestre",
+  "en joan el maldestre",
+  "joan",
+  "en joan",
+  "el príncep",
+  "príncep mark",
+  "mark segon",
+  "mark 2",
+  "el príncep hereu",
+  "príncep",
+  "príncep hereu"
+ ],
+ "item.hans.description": "En Joan el Maldestre: de fet, el príncep hereu Mark Segon. És quadrat, amb una pantalla apaïsada per cara, i mai no ha funcionat del tot com calia. Però té bona intenció, i les seves butxaques són plenes de les coses més estranyes.",
+ "item.hans.here": "En Joan el Maldestre, el príncep hereu, intenta desembolicar-se del seu propi cable.",
+ "item.goat.name": "el boc",
+ "item.goat.names": [
+  "boc",
+  "el boc",
+  "cabra",
+  "la cabra"
+ ],
+ "item.goat.description": "Un boc gran amb banyes recargolades i una mirada molt tossuda.",
+ "item.goat.here": "El boc d'en Joan mossega una flor.",
+ "item.crow.name": "el corb",
+ "item.crow.names": [
+  "corb",
+  "el corb",
+  "gralla",
+  "la gralla"
+ ],
+ "item.crow.description": "Un corb negre que et mira amb un ull brillant i diu «Crac!»",
+ "item.crow.here": "Un corb està posat a la vora del pou.",
+ "item.clog.name": "l'esclop vell",
+ "item.clog.names": [
+  "esclop vell",
+  "l'esclop vell",
+  "esclop",
+  "l'esclop"
+ ],
+ "item.clog.description": "Un esclop vell de fusta. Suraria com un vaixellet.",
+ "item.clog.here": "Un esclop vell és a les llambordes.",
+ "item.well.name": "el pou",
+ "item.well.names": [
+  "pou",
+  "el pou",
+  "el pou vell",
+  "pou vell"
+ ],
+ "item.well.description": "Un pou vell de pedra. És tan profund que no se'n veu el fons.",
+ "item.beanpatch.name": "el bancal",
+ "item.beanpatch.names": [
+  "bancal",
+  "el bancal",
+  "terra",
+  "la terra",
+  "l'hort",
+  "hort"
+ ],
+ "item.beanpatch.description": "Un tros de terra tova acabada de cavar, que només espera que s'hi planti alguna cosa.",
+ "item.beanstalk.name": "la mongetera",
+ "item.beanstalk.names": [
+  "mongetera",
+  "la mongetera",
+  "tija",
+  "la tija",
+  "mongetera màgica",
+  "la mongetera màgica"
+ ],
+ "item.beanstalk.description": "Una mongetera gruixuda com un arbre. Les fulles són grans com paraigües, i puja i puja i puja.",
+ "item.beanstalk.here": "Una mongetera gegantina creix del bancal i desapareix entre els núvols.",
+ "item.smith.name": "el ferrer",
+ "item.smith.names": [
+  "ferrer",
+  "el ferrer"
+ ],
+ "item.smith.description": "El ferrer, amb braços com troncs. —Agafa el que necessitis, petita —remuga—. Els encàrrecs del rei són el primer.",
+ "item.smith.here": "El ferrer martelleja una ferradura.",
+ "item.rope.name": "la corda",
+ "item.rope.names": [
+  "corda",
+  "la corda",
+  "la corda llarga",
+  "corda llarga"
+ ],
+ "item.rope.description": "Una corda llarga i forta.",
+ "item.rope.here": "Una corda llarga penja d'un ganxo.",
+ "item.lantern.name": "el fanal",
+ "item.lantern.names": [
+  "fanal",
+  "el fanal",
+  "llanterna",
+  "la llanterna",
+  "la llum",
+  "llum"
+ ],
+ "item.lantern.description": "Un fanal robust amb una flama tranquil·la.",
+ "item.lantern.here": "Un fanal penja al costat de la porta.",
+ "item.seller.name": "el venedor de mongetes",
+ "item.seller.names": [
+  "venedor de mongetes",
+  "el venedor de mongetes",
+  "vell",
+  "el vell",
+  "venedor",
+  "el venedor"
+ ],
+ "item.seller.description": "Un vell de barba llarga amb una cistella a la falda. —Mongetes màgiques —xiuxiueja—. Mongetes màgiques a canvi d'alguna cosa d'or.",
+ "item.seller.here": "Un vell amb una cistella seu al costat de la font.",
+ "item.beans.name": "les mongetes màgiques",
+ "item.beans.names": [
+  "mongetes màgiques",
+  "les mongetes màgiques",
+  "mongetes",
+  "les mongetes"
+ ],
+ "item.beans.description": "Cinc mongetes clapejades. Són tèbies, com si alguna cosa a dins esperés per créixer.",
+ "item.beans.here": "Un grapat de mongetes és a la vora de la font.",
+ "item.matchgirl.name": "la nena dels llumins",
+ "item.matchgirl.names": [
+  "nena dels llumins",
+  "la nena dels llumins",
+  "venedora de llumins",
+  "la venedora de llumins",
+  "la nena",
+  "nena"
+ ],
+ "item.matchgirl.description": "Una nena amb un vestit prim que ven llumins. Té les mans blaves de fred.",
+ "item.matchgirl.here": "Una nena amb una capsa de llumins tremola en un portal.",
+ "item.oven.name": "el forn",
+ "item.oven.names": [
+  "forn",
+  "el forn",
+  "forn de pa",
+  "el forn de pa"
+ ],
+ "item.oven.description": "Un forn de pa al mig del prat. De dins criden unes veuetes: «Treu-nos! Ja som cuits!»",
+ "item.oven.here": "Hi ha un forn de pa a l'herba.",
+ "item.bread.name": "el pa",
+ "item.bread.names": [
+  "pa",
+  "el pa",
+  "els pans",
+  "pans"
+ ],
+ "item.bread.description": "Un pa calent i daurat.",
+ "item.bread.here": "Hi ha pans acabats de fer a l'herba.",
+ "item.appletree.name": "la pomera",
+ "item.appletree.names": [
+  "pomera",
+  "la pomera",
+  "arbre",
+  "l'arbre"
+ ],
+ "item.appletree.description": "Una pomera tan carregada de pomes que les branques es dobleguen. «Sacseja'm!», sembla que digui.",
+ "item.appletree.here": "A la vora del prat hi ha una pomera.",
+ "item.holle.name": "la senyora Holle",
+ "item.holle.names": [
+  "senyora holle",
+  "la senyora holle",
+  "holle",
+  "l'anciana",
+  "anciana"
+ ],
+ "item.holle.description": "La senyora Holle, una anciana amable amb dents grans i un somriure encara més gran. —Ajuda'm amb els llits, nena —diu—. Quan se sacsegen, a baix al món neva.",
+ "item.holle.here": "La senyora Holle et somriu des de la seva butaca.",
+ "item.featherbed.name": "els edredons",
+ "item.featherbed.names": [
+  "edredons",
+  "els edredons",
+  "edredó",
+  "l'edredó",
+  "els llits",
+  "llits"
+ ],
+ "item.featherbed.description": "Grans edredons gruixuts plens de plomes que volen volar.",
+ "item.gold.name": "l'or",
+ "item.gold.names": [
+  "or",
+  "l'or",
+  "monedes d'or",
+  "les monedes d'or",
+  "pluja d'or"
+ ],
+ "item.gold.description": "Un grapat de monedes d'or lluents.",
+ "item.gold.here": "Monedes d'or brillen a terra.",
+ "item.signpost.name": "el pal indicador",
+ "item.signpost.names": [
+  "pal indicador",
+  "el pal indicador",
+  "rètol",
+  "el rètol"
+ ],
+ "item.signpost.description": "Un pal indicador tort. Cada braç assenyala el bosc, i cadascun diu una cosa diferent: Àvia, Caseta de xocolata, Mina, Torre, Bardissa d'espines, Clariana.",
+ "item.wolf.name": "el llop",
+ "item.wolf.names": [
+  "llop",
+  "el llop",
+  "àvia",
+  "l'àvia",
+  "el llop ferotge",
+  "llop ferotge"
+ ],
+ "item.wolf.description": "L'«àvia», només que té potes peludes, grans ulls grocs i una cua llarga i grisa que treu el cap sota l'edredó. A l'armari algú truca: l'àvia de veritat!",
+ "item.wolf.here": "Al llit hi ha l'«àvia», amb unes orelles molt grans i una boca molt grossa.",
+ "item.witch.name": "la bruixa",
+ "item.witch.names": [
+  "bruixa",
+  "la bruixa",
+  "bruixa vella",
+  "la bruixa vella"
+ ],
+ "item.witch.description": "La bruixa de la caseta de xocolata. Hi veu tan malament que ha d'anar a les palpentes, i no para de palpar dins la gàbia per veure si els nens ja són grassos.",
+ "item.witch.here": "Una bruixa vella d'ulls vermells remena una gran olla.",
+ "item.cage.name": "la gàbia",
+ "item.cage.names": [
+  "gàbia",
+  "la gàbia",
+  "hansel i gretel",
+  "els nens",
+  "gretel",
+  "nens"
+ ],
+ "item.cage.description": "En Hansel i la Gretel, tancats en una gàbia. —Em vol tocar el dit per veure si estic prou gras —xiuxiueja en Hansel.",
+ "item.cage.here": "Dos nens estan tancats en una gàbia.",
+ "item.dwarfs.name": "els set nans",
+ "item.dwarfs.names": [
+  "set nans",
+  "els set nans",
+  "nans",
+  "els nans"
+ ],
+ "item.dwarfs.description": "Set nans petits amb set barrets punxeguts. S'han oblidat del tot de cantar.",
+ "item.dwarfs.here": "Set nans petits ploren al voltant d'un taüt de vidre.",
+ "item.coffin.name": "el taüt de vidre",
+ "item.coffin.names": [
+  "taüt de vidre",
+  "el taüt de vidre",
+  "taüt",
+  "el taüt",
+  "blancaneu"
+ ],
+ "item.coffin.description": "Un taüt de vidre. A dins hi jau la Blancaneu, com si només dormís, amb un trosset de poma encara a la gola.",
+ "item.hedge.name": "les espines",
+ "item.hedge.names": [
+  "espines",
+  "les espines",
+  "bardissa",
+  "la bardissa",
+  "les roses",
+  "roses"
+ ],
+ "item.hedge.description": "Un mur d'espines ple de poncelles que fa cent anys que no floreixen.",
+ "item.rumpel.name": "l'homenet",
+ "item.rumpel.names": [
+  "homenet",
+  "l'homenet",
+  "l'home que balla",
+  "home que balla"
+ ],
+ "item.rumpel.description": "Un homenet amb una barba llarga i un barret gran, que salta a peu coix. Sembla molt satisfet de si mateix.",
+ "item.rumpel.here": "Un homenet balla al voltant de la foguera cantant a crits.",
+ "item.rapunzel.name": "la Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "la rapunzel",
+  "la noia de la finestra",
+  "la finestra",
+  "noia de la finestra",
+  "finestra"
+ ],
+ "item.rapunzel.description": "La Rapunzel. Té els cabells tan llargs que arribarien fins a terra.",
+ "item.rapunzel.here": "Una noia de cabells daurats mira des de la finestra, allà dalt.",
+ "item.ball.name": "la pilota d'or",
+ "item.ball.names": [
+  "pilota d'or",
+  "la pilota d'or",
+  "pilota",
+  "la pilota"
+ ],
+ "item.ball.description": "Una pilota d'or. Una vegada una granota la va treure d'un pou per a una princesa: té una petita petjada verda.",
+ "item.ball.here": "Una pilota d'or és a l'ampit.",
+ "item.whiterabbit.name": "el conill blanc",
+ "item.whiterabbit.names": [
+  "conill blanc",
+  "el conill blanc",
+  "conill",
+  "el conill"
+ ],
+ "item.whiterabbit.description": "Un conill blanc amb armilla que mira un gran rellotge de butxaca.",
+ "item.whiterabbit.here": "Un conill blanc amb armilla fa saltirons nerviosos.",
+ "item.bottle.name": "l'ampolleta",
+ "item.bottle.names": [
+  "ampolleta",
+  "l'ampolleta",
+  "ampolla",
+  "l'ampolla",
+  "flascó",
+  "el flascó"
+ ],
+ "item.bottle.description": "Una ampolleta amb una etiqueta que diu BEU-ME. No hi diu verí.",
+ "item.bottle.here": "Una ampolleta és sobre una tauleta de vidre.",
+ "item.cards.name": "les cartes jardineres",
+ "item.cards.names": [
+  "cartes jardineres",
+  "les cartes jardineres",
+  "jardiners",
+  "els jardiners",
+  "cartes",
+  "les cartes"
+ ],
+ "item.cards.description": "Tres cartes jardineres: el Dos, el Cinc i el Set. —Vam plantar roses blanques per error —diu el Dos tremolant—. La reina les volia vermelles. Si se n'adona, que ens tallin el cap!",
+ "item.cards.here": "Tres cartes treballen atrafegades entre els rosers.",
+ "item.roses.name": "els rosers",
+ "item.roses.names": [
+  "rosers",
+  "els rosers",
+  "roses blanques",
+  "les roses blanques"
+ ],
+ "item.roses.description": "Rosers plens de roses blanques. Algunes estan pintades de vermell a mitges.",
+ "item.hatter.name": "el Barretaire",
+ "item.hatter.names": [
+  "barretaire",
+  "el barretaire",
+  "barretaire boig",
+  "el barretaire boig"
+ ],
+ "item.hatter.description": "El Barretaire Boig, amb un barret enorme. —En què s'assembla un corb a un escriptori? —et pregunta. Ningú no ho ha endevinat mai.",
+ "item.hatter.here": "El Barretaire seu al final de la taula.",
+ "item.redcap.name": "la Caputxeta Vermella",
+ "item.redcap.names": [
+  "caputxeta vermella",
+  "la caputxeta vermella",
+  "caputxeta",
+  "la caputxeta"
+ ],
+ "item.redcap.description": "La Caputxeta Vermella amb la seva cistelleta. És al conte equivocadíssim.",
+ "item.redcap.here": "La Caputxeta Vermella seu entre les tasses, amb cara de perduda.",
+ "item.paint.name": "la pintura vermella",
+ "item.paint.names": [
+  "pintura vermella",
+  "la pintura vermella",
+  "pintura",
+  "la pintura",
+  "pot",
+  "el pot"
+ ],
+ "item.paint.description": "Un pot de pintura vermell viu, la que el Barretaire fa servir per als seus barrets.",
+ "item.paint.here": "Un pot de pintura vermella és a la taula.",
+ "item.queen.name": "la Reina de Cors",
+ "item.queen.names": [
+  "reina de cors",
+  "la reina de cors",
+  "reina",
+  "la reina"
+ ],
+ "item.queen.description": "La Reina de Cors. «Que li tallin el cap!», crida a tothom, tota l'estona.",
+ "item.queen.here": "La Reina de Cors és al mig de la gespa, morada de ràbia.",
+ "item.mirror.name": "el Mirall del Narrador",
+ "item.mirror.names": [
+  "mirall del narrador",
+  "el mirall del narrador",
+  "mirall",
+  "el mirall"
+ ],
+ "item.mirror.description": "El Mirall del Narrador. Mira-hi, i veuràs les coses com són de veritat. Res no s'hi pot amagar: és obert, de banda a banda.",
+ "item.mirror.here": "El Mirall del Narrador brilla a l'herba.",
+ "item.troll.name": "el trol",
+ "item.troll.names": [
+  "trol",
+  "el trol"
+ ],
+ "item.troll.description": "Un trol gegantí amb ulls com platets i un nas com un atiador. —Qui trota pel meu pont? —rugeix—. Et menjaré!",
+ "item.troll.here": "Un trol gegantí seu sota el pont.",
+ "item.tinderwitch.name": "la bruixa vella",
+ "item.tinderwitch.names": [
+  "bruixa vella",
+  "la bruixa vella",
+  "bruixa",
+  "la bruixa"
+ ],
+ "item.tinderwitch.description": "Una bruixa vella amb el llavi de sota penjant fins al pit. —Enfila't a l'arbre —grinyola— i porta'm el vell encenedor que la meva àvia es va oblidar allà baix. Et pots quedar tots els diners que vulguis.",
+ "item.tinderwitch.here": "Una bruixa vella amb el llavi penjant fins al pit espera al costat de l'arbre.",
+ "item.apron.name": "el davantal blau",
+ "item.apron.names": [
+  "davantal blau",
+  "el davantal blau",
+  "davantal",
+  "el davantal"
+ ],
+ "item.apron.description": "El davantal de quadres blaus de la bruixa. «Estén-lo i posa-hi els gossos a sobre», va dir, «i no et faran res.»",
+ "item.apron.here": "Un davantal de quadres blaus és sobre les arrels.",
+ "item.dog1.name": "el gos d'ulls com tasses de te",
+ "item.dog1.names": [
+  "gos",
+  "el gos",
+  "gos d'ulls com tasses de te",
+  "el primer gos",
+  "primer gos"
+ ],
+ "item.dog1.description": "Un gos amb ulls grans com tasses de te, que et mira fixament.",
+ "item.dog1.here": "Sobre el cofre hi ha un gos amb ulls grans com tasses de te.",
+ "item.dog2.name": "el gos d'ulls com moles de molí",
+ "item.dog2.names": [
+  "gos",
+  "el gos",
+  "gos d'ulls com moles de molí",
+  "el segon gos",
+  "segon gos"
+ ],
+ "item.dog2.description": "Un gos amb ulls grans com moles de molí, que giren i giren.",
+ "item.dog2.here": "Sobre el cofre hi ha un gos amb ulls grans com moles de molí.",
+ "item.dog3.name": "el gos d'ulls com la Torre Rodona",
+ "item.dog3.names": [
+  "gos",
+  "el gos",
+  "gos d'ulls com la torre rodona",
+  "el tercer gos",
+  "tercer gos"
+ ],
+ "item.dog3.description": "Un gos amb ulls grans com la Torre Rodona de Copenhaguen. Li donen voltes al cap com rodes.",
+ "item.dog3.here": "Sobre el cofre hi ha un gos amb ulls grans com la Torre Rodona.",
+ "item.tinderbox.name": "l'Encenedor",
+ "item.tinderbox.names": [
+  "encenedor",
+  "l'encenedor",
+  "vell encenedor",
+  "el vell encenedor"
+ ],
+ "item.tinderbox.description": "L'Encenedor. Fes-hi una espurna, i els gossos venen corrent. Ningú no pot tancar una història quan ell és a prop: és lliure.",
+ "item.tinderbox.here": "Un vell encenedor és a terra.",
+ "item.princess.name": "la princesa",
+ "item.princess.names": [
+  "princesa",
+  "la princesa"
+ ],
+ "item.princess.description": "La princesa del castell de coure. El rei la té tancada, perquè una endevina va dir que es casaria amb un simple soldat.",
+ "item.princess.here": "Una princesa mira trista des d'una finestra de coure.",
+ "item.cloudsign.name": "el cartell",
+ "item.cloudsign.names": [
+  "cartell",
+  "el cartell"
+ ],
+ "item.cloudsign.description": "Un gran cartell daurat: EL REGNE DELS NÚVOLS. TOTES LES HISTÒRIES SÓN PROPIETAT DEL PRÍNCEP. ELS NO AUTORITZATS PAGUEN UNA QUOTA MENSUAL.",
+ "item.cloudsign.here": "Un gran cartell s'alça al costat del camí.",
+ "item.wife.name": "la dona del gegant",
+ "item.wife.names": [
+  "dona del gegant",
+  "la dona del gegant",
+  "geganta",
+  "la geganta",
+  "la dona",
+  "dona"
+ ],
+ "item.wife.description": "La dona del gegant, alta com un campanar, però amb una cara amable. Sospira mentre escombra.",
+ "item.wife.here": "La dona del gegant escombra els graons.",
+ "item.hen.name": "la gallina",
+ "item.hen.names": [
+  "gallina",
+  "la gallina",
+  "gallina dels ous d'or",
+  "la gallina dels ous d'or"
+ ],
+ "item.hen.description": "Una gallina que pon ous d'or. Sembla avorrida.",
+ "item.hen.here": "Una gallina és en una cistella sobre la taula.",
+ "item.giant.name": "el gegant",
+ "item.giant.names": [
+  "gegant",
+  "el gegant"
+ ],
+ "item.giant.description": "El gegant, gran com un turó. Ensuma i ensuma. —Fi, fa, fo, fum, sento olor de robot, de robot comú!",
+ "item.giant.here": "El gegant seu a taula i ensuma l'aire.",
+ "item.goose.name": "l'Oca d'Or",
+ "item.goose.names": [
+  "oca d'or",
+  "l'oca d'or",
+  "oca",
+  "l'oca"
+ ],
+ "item.goose.description": "L'Oca d'Or. Les seves plomes brillen com el sol, i qui la toca s'hi queda enganxat: així guarda el que és seu. És privada.",
+ "item.goose.here": "En una gàbia daurada al costat del colze del gegant hi ha una oca d'or.",
+ "item.duckling.name": "l'aneguet lleig",
+ "item.duckling.names": [
+  "aneguet lleig",
+  "l'aneguet lleig",
+  "aneguet",
+  "l'aneguet",
+  "l'ocell",
+  "ocell"
+ ],
+ "item.duckling.description": "Un aneguet lleig, gran i gris. Els altres ànecs no volen jugar amb ell.",
+ "item.duckling.here": "Un ocell gran i gris és tot sol a la vora de l'aigua.",
+ "item.thumbelina.name": "la Polzeta",
+ "item.thumbelina.names": [
+  "polzeta",
+  "la polzeta",
+  "la nena diminuta",
+  "nena diminuta"
+ ],
+ "item.thumbelina.description": "La Polzeta, no més gran que un polze. Vol navegar, però una fulla de nenúfar no és un vaixell.",
+ "item.thumbelina.here": "Una nena no més gran que el teu polze seu sobre una fulla de nenúfar.",
+ "item.mermaid.name": "la sireneta",
+ "item.mermaid.names": [
+  "sireneta",
+  "la sireneta",
+  "sirena",
+  "la sirena"
+ ],
+ "item.mermaid.description": "La sireneta. Obre la boca per parlar, però no en surt cap so. La bruixa del mar li ha pres la veu.",
+ "item.mermaid.here": "Una sireneta seu a la roca mirant les onades.",
+ "item.pearl.name": "la perla",
+ "item.pearl.names": [
+  "perla",
+  "la perla",
+  "la perla blanca",
+  "perla blanca"
+ ],
+ "item.pearl.description": "Una perla blanca i grossa. Quan la tens a la mà, pots respirar sota l'aigua.",
+ "item.pearl.here": "Una perla brilla a la sorra.",
+ "item.harp.name": "l'arpa marina",
+ "item.harp.names": [
+  "arpa marina",
+  "l'arpa marina",
+  "arpa",
+  "l'arpa",
+  "arpa d'or"
+ ],
+ "item.harp.description": "Una arpa d'or del fons del mar. La seva música és tan bonica que qui la sent s'adorm.",
+ "item.harp.here": "Una arpa d'or és sobre la roca.",
+ "item.seawitch.name": "la bruixa del mar",
+ "item.seawitch.names": [
+  "bruixa del mar",
+  "la bruixa del mar",
+  "bruixa",
+  "la bruixa"
+ ],
+ "item.seawitch.description": "La bruixa del mar, vanitosa com un paó. Al coll porta una petxina on canta una veueta. —Donaria qualsevol cosa per roba més bonica que la de ningú —sospira.",
+ "item.seawitch.here": "La bruixa del mar gandula entre les seves anguiles.",
+ "item.shell.name": "la petxina cantaire",
+ "item.shell.names": [
+  "petxina cantaire",
+  "la petxina cantaire",
+  "petxina",
+  "la petxina"
+ ],
+ "item.shell.description": "Una petxina amb la veu de la sireneta a dins.",
+ "item.shell.here": "Una petxina canta suaument al fons del mar.",
+ "item.emperor.name": "l'emperador",
+ "item.emperor.names": [
+  "emperador",
+  "l'emperador"
+ ],
+ "item.emperor.description": "L'emperador amb el seu vestit nou més bonic. Si més no, això diu tothom.",
+ "item.emperor.here": "L'emperador desfila al capdavant.",
+ "item.tailors.name": "els dos sastres",
+ "item.tailors.names": [
+  "dos sastres",
+  "els dos sastres",
+  "sastres",
+  "els sastres",
+  "els teixidors",
+  "teixidors"
+ ],
+ "item.tailors.description": "Dos sastres astuts que teixeixen en un teler on no hi ha res. —La tela més bonica del món —diuen—. Només les persones llestes la poden veure.",
+ "item.tailors.here": "Dos sastres teixeixen amb afany en un teler buit.",
+ "item.cloth.name": "la tela invisible",
+ "item.cloth.names": [
+  "tela invisible",
+  "la tela invisible",
+  "tela",
+  "la tela",
+  "rotllo",
+  "el rotllo"
+ ],
+ "item.cloth.description": "Un rotllo de la tela invisible més bonica. Sembla exactament res.",
+ "item.cloth.here": "Un rotllo buit, de tela invisible, és al banc.",
+ "item.lamp.name": "la llàntia d'oli",
+ "item.lamp.names": [
+  "llàntia d'oli",
+  "la llàntia d'oli",
+  "vella llàntia",
+  "la vella llàntia",
+  "llàntia meravellosa",
+  "llàntia",
+  "la llàntia",
+  "làmpada",
+  "la làmpada"
+ ],
+ "item.lamp.description": "Una vella llàntia d'oli polsosa. No li aniria malament que la freguessin.",
+ "exit.throne.hall.names": [
+  "fora",
+  "el gran saló",
+  "gran saló"
+ ],
+ "exit.throne.hall.here": "Grans portes porten al gran saló.",
+ "exit.throne.balcony.names": [
+  "les portes del balcó",
+  "portes del balcó"
+ ],
+ "exit.throne.balcony.here": "Portes altes porten al balcó.",
+ "exit.hall.throne.names": [
+  "la porta del tron",
+  "porta del tron"
+ ],
+ "exit.hall.throne.here": "Portes daurades porten a la sala del tron.",
+ "exit.hall.kitchen.names": [
+  "la porta de la cuina",
+  "porta de la cuina"
+ ],
+ "exit.hall.kitchen.here": "Una porta que fa olor de dolços porta a la cuina.",
+ "exit.hall.library.names": [
+  "la porta de la biblioteca",
+  "porta de la biblioteca"
+ ],
+ "exit.hall.library.here": "Una porta de roure porta a la biblioteca.",
+ "exit.hall.guestroom.names": [
+  "la porta rosa",
+  "porta rosa"
+ ],
+ "exit.hall.guestroom.here": "Una porta rosa porta a l'habitació de convidats.",
+ "exit.hall.spinroom.names": [
+  "amunt",
+  "l'escala",
+  "escala"
+ ],
+ "exit.hall.spinroom.here": "Una escala de cargol puja a la torre.",
+ "exit.hall.courtyard.names": [
+  "fora",
+  "el portal",
+  "portal"
+ ],
+ "exit.hall.courtyard.here": "El portal del castell porta fora, al pati.",
+ "exit.kitchen.hall.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.kitchen.hall.here": "La porta torna al gran saló.",
+ "exit.library.hall.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.library.hall.here": "La porta torna al gran saló.",
+ "exit.guestroom.hall.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.guestroom.hall.here": "La porta torna al gran saló.",
+ "exit.spinroom.hall.names": [
+  "avall",
+  "enrere"
+ ],
+ "exit.spinroom.hall.here": "L'escala torna a baixar al gran saló.",
+ "exit.courtyard.hall.names": [
+  "dins",
+  "el castell",
+  "castell"
+ ],
+ "exit.courtyard.hall.here": "El portal del castell porta a dins, al gran saló.",
+ "exit.courtyard.garden.names": [
+  "la reixeta",
+  "reixeta"
+ ],
+ "exit.courtyard.garden.here": "Una reixeta petita porta al jardí del castell.",
+ "exit.courtyard.village.names": [
+  "el pont llevadís",
+  "pont llevadís"
+ ],
+ "exit.courtyard.village.here": "El pont llevadís baixa cap al poble.",
+ "exit.courtyard.well.names": [
+  "avall",
+  "la corda",
+  "corda"
+ ],
+ "exit.courtyard.well.here": "La corda penja dins del pou.",
+ "exit.garden.courtyard.names": [
+  "enrere",
+  "la reixeta",
+  "reixeta"
+ ],
+ "exit.garden.courtyard.here": "La reixeta torna al pati.",
+ "exit.garden.cloudtop.names": [
+  "amunt",
+  "enfilar"
+ ],
+ "exit.garden.cloudtop.here": "Podries enfilar-te per la mongetera.",
+ "exit.village.courtyard.names": [
+  "el castell",
+  "el pont llevadís",
+  "castell",
+  "pont llevadís"
+ ],
+ "exit.village.courtyard.here": "El camí puja cap al castell.",
+ "exit.village.smithy.names": [
+  "la porta de la ferreria",
+  "porta de la ferreria"
+ ],
+ "exit.village.smithy.here": "Salten espurnes de la porta oberta de la ferreria.",
+ "exit.village.forest_edge.names": [
+  "el camí del bosc",
+  "el corriol del bosc",
+  "camí del bosc",
+  "corriol del bosc"
+ ],
+ "exit.village.forest_edge.here": "Un corriol porta cap al bosc fosc.",
+ "exit.village.bridge.names": [
+  "el camí del riu",
+  "camí del riu"
+ ],
+ "exit.village.bridge.here": "Un camí baixa fins al riu i el pont.",
+ "exit.village.harbor.names": [
+  "el camí del mar",
+  "el camí del port",
+  "camí del mar",
+  "camí del port"
+ ],
+ "exit.village.harbor.here": "Un camí baixa cap al mar i el port.",
+ "exit.smithy.village.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.smithy.village.here": "La porta torna al poble.",
+ "exit.well.courtyard.names": [
+  "amunt"
+ ],
+ "exit.well.courtyard.here": "La corda penja des de dalt.",
+ "exit.well.meadow.names": [
+  "l'escletxa",
+  "la llum",
+  "escletxa",
+  "llum"
+ ],
+ "exit.well.meadow.here": "La llum entra per una escletxa entre les pedres.",
+ "exit.meadow.well.names": [
+  "enrere",
+  "l'escletxa",
+  "escletxa"
+ ],
+ "exit.meadow.well.here": "L'escletxa entre les pedres torna al pou.",
+ "exit.meadow.holle.names": [
+  "la porta de la casa",
+  "porta de la casa"
+ ],
+ "exit.meadow.holle.here": "Al final del prat hi ha una caseta.",
+ "exit.holle.meadow.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.holle.meadow.here": "La porta torna al prat.",
+ "exit.forest_edge.village.names": [
+  "enrere",
+  "el camí del poble",
+  "camí del poble"
+ ],
+ "exit.forest_edge.village.here": "El corriol torna al poble.",
+ "exit.forest_edge.deep_forest.names": [
+  "dins",
+  "el corriol",
+  "corriol"
+ ],
+ "exit.forest_edge.deep_forest.here": "El corriol s'endinsa al bosc fosc.",
+ "exit.deep_forest.forest_edge.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.deep_forest.forest_edge.here": "Un corriol surt del bosc.",
+ "exit.deep_forest.grandma.names": [
+  "el corriol de l'àvia",
+  "corriol de l'àvia"
+ ],
+ "exit.deep_forest.grandma.here": "Un corriol porta a la casa de l'àvia.",
+ "exit.deep_forest.gingerbread.names": [
+  "el corriol dolç",
+  "corriol dolç"
+ ],
+ "exit.deep_forest.gingerbread.here": "Un corriol que fa olor de gingebre serpenteja entre els arbres.",
+ "exit.deep_forest.mine.names": [
+  "el corriol pedregós",
+  "corriol pedregós"
+ ],
+ "exit.deep_forest.mine.here": "Un corriol pedregós porta a una mina.",
+ "exit.deep_forest.thornhedge.names": [
+  "el corriol de les roses",
+  "corriol de les roses"
+ ],
+ "exit.deep_forest.thornhedge.here": "Un corriol cobert de roses porta a una bardissa d'espines.",
+ "exit.deep_forest.rapunzel.names": [
+  "el corriol de la torre",
+  "corriol de la torre"
+ ],
+ "exit.deep_forest.rapunzel.here": "Un corriol porta a una torre alta.",
+ "exit.deep_forest.clearing.names": [
+  "la resplendor",
+  "el fum",
+  "resplendor",
+  "fum"
+ ],
+ "exit.deep_forest.clearing.here": "La resplendor d'una foguera parpelleja entre els arbres.",
+ "exit.deep_forest.rabbit.names": [
+  "el corriol del conill",
+  "el corriol del roure",
+  "corriol del conill",
+  "corriol del roure"
+ ],
+ "exit.deep_forest.rabbit.here": "Un corriol estret porta a un vell roure.",
+ "exit.grandma.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.grandma.deep_forest.here": "La porta torna al bosc.",
+ "exit.gingerbread.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.gingerbread.deep_forest.here": "El corriol torna al bosc.",
+ "exit.mine.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.mine.deep_forest.here": "El corriol torna al bosc.",
+ "exit.thornhedge.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.thornhedge.deep_forest.here": "El corriol torna al bosc.",
+ "exit.clearing.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.clearing.deep_forest.here": "El corriol torna al bosc.",
+ "exit.rapunzel.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.rapunzel.deep_forest.here": "El corriol torna al bosc.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "amunt",
+  "els cabells",
+  "la trena",
+  "cabells",
+  "trena"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Els cabells daurats de la Rapunzel pengen com una corda.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "avall",
+  "enrere"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Els cabells de la Rapunzel pengen per la finestra.",
+ "exit.rabbit.deep_forest.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.rabbit.deep_forest.here": "El corriol torna al bosc.",
+ "exit.rabbit.hall_of_doors.names": [
+  "avall",
+  "el forat",
+  "forat"
+ ],
+ "exit.rabbit.hall_of_doors.here": "El cau baixa, baixa, baixa.",
+ "exit.hall_of_doors.rabbit.names": [
+  "amunt",
+  "enrere"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Molt amunt veus un cerclet de llum del dia.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "la porteta",
+  "porteta"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "Una porteta diminuta darrere la cortina.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "enrere",
+  "la porteta",
+  "porteta"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "La porteta torna a la sala de les portes.",
+ "exit.alice_garden.tea_party.names": [
+  "el corriol del te",
+  "corriol del te"
+ ],
+ "exit.alice_garden.tea_party.here": "Un corriol porta a una taula llarga parada per al te.",
+ "exit.alice_garden.croquet.names": [
+  "l'arc de la tanca",
+  "l'arc de cors",
+  "arc de la tanca",
+  "arc de cors"
+ ],
+ "exit.alice_garden.croquet.here": "Un arc a la tanca porta al camp de croquet.",
+ "exit.tea_party.alice_garden.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.tea_party.alice_garden.here": "El corriol torna al jardí.",
+ "exit.croquet.alice_garden.names": [
+  "enrere",
+  "l'arc",
+  "arc"
+ ],
+ "exit.croquet.alice_garden.here": "L'arc torna al jardí.",
+ "exit.croquet.garden.names": [
+  "a través del mirall",
+  "el mirall alt",
+  "a casa",
+  "mirall alt"
+ ],
+ "exit.croquet.garden.here": "El mirall alt mostra el jardí del castell, a casa.",
+ "exit.bridge.village.names": [
+  "enrere",
+  "el camí del poble",
+  "camí del poble"
+ ],
+ "exit.bridge.village.here": "El camí torna al poble.",
+ "exit.bridge.hollow_tree.names": [
+  "travessa el pont",
+  "l'altra riba",
+  "travessar",
+  "altra riba"
+ ],
+ "exit.bridge.hollow_tree.here": "El pont travessa el riu.",
+ "exit.hollow_tree.bridge.names": [
+  "enrere",
+  "el pont",
+  "pont"
+ ],
+ "exit.hollow_tree.bridge.here": "El camí torna al pont.",
+ "exit.hollow_tree.chamber1.names": [
+  "avall",
+  "el forat",
+  "forat"
+ ],
+ "exit.hollow_tree.chamber1.here": "El forat de l'arbre baixa cap a la foscor.",
+ "exit.hollow_tree.copper_castle.names": [
+  "el camí de coure",
+  "el camí",
+  "camí de coure",
+  "camí"
+ ],
+ "exit.hollow_tree.copper_castle.here": "Un camí porta a un castell de coure lluent.",
+ "exit.chamber1.hollow_tree.names": [
+  "amunt",
+  "enrere"
+ ],
+ "exit.chamber1.hollow_tree.here": "El camí torna a pujar cap a l'arbre.",
+ "exit.chamber1.chamber2.names": [
+  "endavant",
+  "la porta següent",
+  "porta següent"
+ ],
+ "exit.chamber1.chamber2.here": "Una porta porta a la sala següent.",
+ "exit.chamber2.chamber1.names": [
+  "enrere"
+ ],
+ "exit.chamber2.chamber1.here": "La porta torna a la primera sala.",
+ "exit.chamber2.chamber3.names": [
+  "endavant",
+  "la porta següent",
+  "porta següent"
+ ],
+ "exit.chamber2.chamber3.here": "Una porta porta a la sala següent.",
+ "exit.chamber3.chamber2.names": [
+  "enrere"
+ ],
+ "exit.chamber3.chamber2.here": "La porta torna a la segona sala.",
+ "exit.copper_castle.hollow_tree.names": [
+  "enrere"
+ ],
+ "exit.copper_castle.hollow_tree.here": "El camí torna a l'arbre buit.",
+ "exit.cloudtop.garden.names": [
+  "avall"
+ ],
+ "exit.cloudtop.garden.here": "La mongetera torna a baixar al jardí del castell.",
+ "exit.cloudtop.giant_gate.names": [
+  "el camí dels núvols",
+  "el camí blanc",
+  "camí dels núvols",
+  "camí blanc"
+ ],
+ "exit.cloudtop.giant_gate.here": "El camí blanc porta al castell del gegant.",
+ "exit.giant_gate.cloudtop.names": [
+  "enrere",
+  "el camí",
+  "camí"
+ ],
+ "exit.giant_gate.cloudtop.here": "El camí torna a la mongetera.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "dins"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "El portal gegantí porta a dins.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "fora",
+  "enrere"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "La sortida, cap al portal.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "la gran porta",
+  "gran porta"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "Una porta gegantina porta a la sala del gegant.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "La porta torna a la cuina.",
+ "exit.harbor.village.names": [
+  "enrere",
+  "el camí del poble",
+  "camí del poble"
+ ],
+ "exit.harbor.village.here": "El camí torna a pujar al poble.",
+ "exit.harbor.beach.names": [
+  "la sorra",
+  "el corriol de la platja",
+  "sorra",
+  "corriol de la platja"
+ ],
+ "exit.harbor.beach.here": "Un corriol vora la costa porta a la platja.",
+ "exit.harbor.city.names": [
+  "la porta de la ciutat",
+  "el camí de la ciutat",
+  "porta de la ciutat",
+  "camí de la ciutat"
+ ],
+ "exit.harbor.city.here": "El camí porta a la ciutat de l'emperador.",
+ "exit.beach.harbor.names": [
+  "enrere"
+ ],
+ "exit.beach.harbor.here": "El corriol de la platja torna al port.",
+ "exit.beach.sea_cave.names": [
+  "al mar",
+  "a l'aigua",
+  "el mar",
+  "sota l'aigua",
+  "mar",
+  "aigua"
+ ],
+ "exit.beach.sea_cave.here": "Les onades trenquen. En algun lloc allà baix hi ha la cova de la bruixa del mar.",
+ "exit.sea_cave.beach.names": [
+  "amunt",
+  "enrere"
+ ],
+ "exit.sea_cave.beach.here": "Molt amunt, la llum brilla sobre les onades.",
+ "exit.city.harbor.names": [
+  "enrere",
+  "el camí del port",
+  "camí del port"
+ ],
+ "exit.city.harbor.here": "El camí torna al port.",
+ "exit.city.desert.names": [
+  "la porta del desert",
+  "el camí del desert",
+  "porta del desert",
+  "camí del desert"
+ ],
+ "exit.city.desert.here": "Una porta a la muralla dona al desert.",
+ "exit.desert.city.names": [
+  "enrere"
+ ],
+ "exit.desert.city.here": "Les muralles de la ciutat tremolen darrere teu amb la calor.",
+ "exit.desert.aladdin_cave.names": [
+  "dins",
+  "la duna",
+  "duna"
+ ],
+ "exit.desert.aladdin_cave.here": "Una cova s'obre al costat d'una duna.",
+ "exit.aladdin_cave.desert.names": [
+  "fora",
+  "enrere"
+ ],
+ "exit.aladdin_cave.desert.here": "La sortida, cap al desert.",
+ "say.apples_fall": "Sacseges la pomera, i les pomes plouen. —Gràcies! —sospiren les branques.",
+ "say.balcony_locked": "—Encara no —diu el rei—. Primer porta'm els tres tresors: el Mirall, l'Encenedor i l'Oca d'Or.",
+ "say.ball_taken": "Agafes la pilota d'or. —Queda-te-la —diu la Rapunzel—. Algú se la va deixar aquí. Una cosa d'una granota.",
+ "say.beans_grow": "Enfonses les mongetes a la terra tova. El terra retruny i, amb cruixits i espetecs, una mongetera gegantina surt disparada cap al cel, més i més amunt, fins que desapareix entre els núvols!",
+ "say.beds_shaken": "Sacseges els edredons per la finestra, les plomes volen, i a baix al món comença a nevar. —Quina bona ajudant que ets —diu la senyora Holle, i quan tornes a passar per la porta, una pluja d'or cau al teu voltant.",
+ "say.book_read": "Fulleges les pàgines. «Hi havia una vegada...», i després les paraules s'esvaeixen. En una pàgina en blanc algú ha gargotejat: «Propietat del Regne dels Núvols.» Cal salvar les històries!",
+ "say.cant_breathe": "No et pots ficar al mar. Necessites alguna cosa per respirar.",
+ "say.cat_1": "—Aquí tots estem bojos —diu el somriure a l'aire—. Jo estic boig. Tu estàs boja. —Com saps que estic boja? —Ho has d'estar, o no hauries vingut.",
+ "say.cat_2": "El somriure sura al teu costat. —Si no saps on vols anar, tant se val quin camí agafis.",
+ "say.cat_3": "—Cada vegada més curiós! —diu el somriure del Gat de Cheshire.",
+ "say.cat_4": "El Gat de Cheshire apareix començant per la cua. —La reina vol el teu cap —diu alegre—. Vol el cap de tothom.",
+ "say.cat_queen": "Un somriure apareix a l'aire, i després la resta d'un gat. —Vols el mirall de la reina —diu el Gat de Cheshire—. Però compte amb les roses. Odia les roses blanques. —Després el gat s'esvaeix, i només queda el somriure.",
+ "say.cook_cake": "—Ai, Emkay! —diu la cuinera—. Portaries aquest pastís de mel a l'àvia del bosc? La Caputxeta Vermella no el va venir a buscar mai. —Posa un pastís de mel a la taula.",
+ "say.daughter_name": "Xiuxiueges el nom que vas sentir al bosc. La filla del moliner s'aixeca d'un salt: —Potser et dius... Rumpelstiltskin? —Amb un xiscle apareix un homenet, pica de peus tan fort que travessa el terra, i desapareix. On era hi ha un rodet de fil d'or.",
+ "say.daughter_sad": "—Em fila la palla en or —sanglota la filla del moliner—, però ara ho vol tot. Si sabés com es diu!",
+ "say.dog1_blocks": "El gos d'ulls com tasses de te gruny. No et deixa passar.",
+ "say.dog1_calm": "Estens el davantal. El gos d'ulls com tasses de te hi salta a sobre, s'arrauleix i mou la cua.",
+ "say.dog2_blocks": "El gos d'ulls com moles de molí gruny. No et deixa passar.",
+ "say.dog2_calm": "Estens el davantal. El gos d'ulls com moles de molí s'hi estira a sobre i sospira content.",
+ "say.dog3_calm": "Estens el davantal. El gos d'ulls com la Torre Rodona et mira una bona estona; després s'estira sobre el davantal i recolza el cap a les potes.",
+ "say.door_tiny": "La porteta és massa petita per a tu. Ni tan sols t'hi cap el braç.",
+ "say.drink_me": "Beus de l'ampolleta. Té gust de pastís de cireres, crema i pa torrat, i t'encongeixes i t'encongeixes fins que no ets més gran que la porteta.",
+ "say.duckling_swan": "Mires el reflex de l'aneguet lleig a l'aigua. —Mira —dius. L'aneguet mira i veu un cigne blanc preciós. Estira el seu coll llarg i vola amb els altres.",
+ "say.emperor_truth": "Tothom aclama el vestit nou de l'emperador. Mires bé i, com que ets una robot honrada, dius el que veus: —Però si va despullat! —Silenci. Després un nen riu, i després riu tothom. L'emperador es posa vermell, però manté el cap alt i continua desfilant.",
+ "say.forest_dark": "El bosc fosc és negre com la gola del llop. Sense llum no hi entres.",
+ "say.gate_shut": "El portal és massa gran per obrir-lo. Truques, però ningú no respon.",
+ "say.genie": "Frègues la llàntia. En surt fum, i un geni blau enorme sorgeix del bec. —Tres desitjos, mestressa! —Desitjo que siguis lliure —dius. El geni et mira fixament; després riu i riu i se'n va volant per sobre les dunes cridant: —Lliure! Ningú no desitja mai això!",
+ "say.giant_sleeps": "Pessigues les cordes de l'arpa marina. La música omple la sala com les onades a la platja. El gegant badalla... i badalla... i el seu cap cau sobre la taula amb un cop. Ronca com un tro.",
+ "say.girl_bread": "Dones el pa calent a la nena dels llumins. L'abraça i, per primer cop, somriu. —Llavors aquesta nit no hauré d'encendre llumins —diu. Al conte antic es moria de fred, però no en aquest.",
+ "say.glass_dull": "Al mirall només et veus a tu mateixa. Hi falta alguna cosa perquè funcioni.",
+ "say.glass_home": "Surts del mirall vell de la paret del jardí, de tornada al jardí del castell. El Mirall del Narrador és a salvo amb tu.",
+ "say.goat_troll": "Deixes anar el boc. Abaixa les banyes recargolades i carrega pel pont. Trip, trap, trip, trap... PATAPAM! El trol surt volant i cau lluny, al riu. El boc pastura a l'altra riba i no vol tornar.",
+ "say.goose_stuck": "—FI, FA, FO, FUM! —rugeix el gegant, picant la taula amb el puny. Fas un salt enrere. L'oca es queda on és.",
+ "say.goose_taken": "Obres la gàbia daurada i treus l'Oca d'Or. S'arrauleix contenta als teus braços. D'un racó arriba una veu furiosa: —Aquesta és la MEVA oca! La vaig comprar! Tinc el rebut! —Però el gegant només ronca.",
+ "say.hair_down": "—Rapunzel, Rapunzel, deixa anar els cabells! —crides. I baixa una trena llarga i daurada, fins a terra.",
+ "say.hans_1": "En Joan el Maldestre ensopega amb el seu propi cable. —No passa res! No passa res!",
+ "say.hans_2": "—El pare diu que algun dia seré rei —diu en Joan—. Però ni tan sols aconsegueixo posar la pantalla del dret.",
+ "say.hans_3": "—Tothom em diu Joan el Maldestre —diu—. Però al conte antic, en Joan guanyava al final. Oi?",
+ "say.hans_4": "La pantalla d'en Joan mostra una rodeta que gira una estona. —Perdona. Estic pensant.",
+ "say.hans_5": "—Tu ho saps fer tot, Emkay —diu en Joan—. Jo només sé fer coses estranyes. Però les coses estranyes de vegades serveixen!",
+ "say.hans_clog": "—I aquí tens un esclop vell! —diu en Joan orgullós—. No té corretja, però sura de meravella. El vaig provar al fossat. I després hi vaig caure.",
+ "say.hans_crow": "En Joan remena les butxaques. —També he trobat un corb! Tothom diu que no serveix per a res. Només sap una paraula. —Un corb vola fins a la vora del pou—. Crac!",
+ "say.hans_goat": "—Oh! Emkay! —La pantalla d'en Joan el Maldestre s'il·lumina. Ensopega cap endavant i gairebé cau al pou—. Te'n vas d'aventura? Emporta't el meu boc! Ningú més no el vol. Ho tomba tot.",
+ "say.hans_more": "—També tinc fang —diu en Joan—, però segur que no en vols.",
+ "say.hatter_crow": "Aixeques el corb. —Crac! —diu el corb. El Barretaire el mira fixament. —Un corb! Un corb com un escriptori, perquè tots dos... crac! Crac! —Riu tant que cau de la cadira—. Té, un regal —panteixa, i empeny un pot de pintura vermella per la taula. El corb es posa al seu barret i s'hi queda.",
+ "say.hedge_opens": "Mentre mires la bardissa, les poncelles s'obren en cent roses, i les espines s'aparten. Han passat cent anys. En algun lloc a dins, tot un castell badalla i es desperta, i algú es queixa que les farinetes s'han refredat.",
+ "say.hen_look": "La gallina pon un ou d'or, el mira i badalla. —Deixa-ho estar —cloqueja—. El que necessites és l'oca.",
+ "say.hint_balcony": "Porta els tres tresors a la sala del tron i surt al balcó!",
+ "say.hint_beans": "L'Oca d'Or és allà dalt, als núvols. Necessites alguna cosa que creixi molt amunt.",
+ "say.hint_bottle": "A la sala de les portes: agafa l'ampolleta i utilitza-la.",
+ "say.hint_cloth": "A la cova de la bruixa del mar, utilitza la tela amb la bruixa del mar.",
+ "say.hint_crow": "El Barretaire té una endevinalla: en què s'assembla un corb a un escriptori?",
+ "say.hint_crow_2": "En Joan té més coses a les butxaques. Mira'l una altra vegada.",
+ "say.hint_dark": "El bosc fosc és negre com la gola del llop.",
+ "say.hint_dogs": "Tres gossos vigilen les sales sota l'arbre.",
+ "say.hint_dogs_2": "Utilitza el davantal amb cada gos.",
+ "say.hint_giant": "El gegant vigila l'oca. Necessites alguna cosa per adormir-lo.",
+ "say.hint_goat": "Sota el pont del riu hi viu un trol. Els trols tenen por dels bocs.",
+ "say.hint_goat_2": "En Joan té un boc. Mira en Joan al pati.",
+ "say.hint_gold": "L'amable senyora Holle viu al fons del pou.",
+ "say.hint_goose": "Agafa l'oca mentre el gegant dorm.",
+ "say.hint_harp": "A la sala del gegant, utilitza l'arpa amb el gegant.",
+ "say.hint_hatter": "Al Barretaire li encantaria una resposta a la seva endevinalla.",
+ "say.hint_hatter_2": "Al berenar de bojos, digues: utilitza el corb amb el barretaire.",
+ "say.hint_holle": "A la caseta de la senyora Holle: utilitza els edredons. (Un homenet del bosc coneix una altra manera d'aconseguir alguna cosa d'or.)",
+ "say.hint_lantern": "El ferrer del poble té un fanal.",
+ "say.hint_mermaid": "La sireneta de la platja ha perdut la veu. Mira-la.",
+ "say.hint_mirror": "Mira la reina, agafa el mirall i torna a casa a través del mirall alt.",
+ "say.hint_plant": "Les mongetes màgiques necessiten bona terra.",
+ "say.hint_plant_2": "Al jardí del castell, utilitza les mongetes amb el bancal.",
+ "say.hint_queen": "Ara potser la Reina de Cors està de millor humor.",
+ "say.hint_rabbit": "Segueix el conill blanc: viu sota un vell roure al bosc fosc.",
+ "say.hint_rope": "El vell del poble ven mongetes màgiques a canvi d'alguna cosa d'or. Hi ha or al fons del pou.",
+ "say.hint_roses": "La Reina de Cors odia les roses blanques.",
+ "say.hint_roses_2": "Al jardí de les meravelles, digues: utilitza la pintura amb els rosers.",
+ "say.hint_seawitch": "La bruixa del mar té la veu de la sirena. Faria qualsevol cosa per roba bonica.",
+ "say.hint_seller": "Al poble, utilitza l'or amb el venedor de mongetes.",
+ "say.hint_shell": "Utilitza la petxina amb la sireneta.",
+ "say.hint_start": "El rei necessita tres tresors: el Mirall del Narrador, l'Encenedor i l'Oca d'Or.",
+ "say.hint_tailors": "Mira els sastres a la ciutat de l'emperador.",
+ "say.hint_tinderbox": "Agafa l'encenedor a la tercera sala.",
+ "say.hint_treasures": "Comença al castell. Ves a veure en Joan el Maldestre al pati i la ferreria del poble.",
+ "say.hint_troll": "El trol sota el pont no et deixa passar.",
+ "say.hint_troll_2": "Al pont, digues: utilitza el boc amb el trol.",
+ "say.hint_well": "Agafa la corda a la ferreria, i utilitza la corda amb el pou del pati.",
+ "say.hint_wife": "Mira la dona del gegant al portal.",
+ "say.hint_witch": "La bruixa al costat de l'arbre buit vol alguna cosa de dins de l'arbre.",
+ "say.hint_witch_2": "Mira la bruixa al costat de l'arbre buit.",
+ "say.king_1": "—Quan era jove —diu el rei—, els meus ulls eren els més brillants del país. —Els seus píxels parpellegen.",
+ "say.king_2": "—En Joan té bona intenció —sospira el rei—. Només que ensopega amb tot. Sobretot amb ell mateix.",
+ "say.king_3": "—No et fiïs del Príncep del Regne dels Núvols —diu el rei—. Ho promet tot i s'ho queda tot.",
+ "say.king_look": "Els ulls de píxels del rei Mark Primer parpellegen. —Tres tresors, Emkay. El Mirall és on tot està de cap per avall. L'Encenedor és sota un arbre buit. I l'Oca... l'Oca és allà dalt, als núvols.",
+ "say.mermaid_pearl": "La sireneta no pot parlar, però et mira, després mira el mar, i assenyala la seva gola. Et posa una perla a la mà i assenyala les profunditats: la cova de la bruixa del mar.",
+ "say.mermaid_sings": "Dones la petxina a la sireneta. Se l'acosta als llavis, i la seva veu torna, clara com una campana. Canta d'alegria, i les onades canten amb ella. Després et dona una arpa d'or del fons del mar. —La seva música adorm qualsevol —diu—. Fins i tot els gegants.",
+ "say.no_beanstalk": "No pots enfilar-te al cel, no sense alguna cosa per on enfilar-te.",
+ "say.oven_bread": "—Treu-nos, treu-nos! —criden els pans. Obres el forn i els treus a l'herba, daurats i a punt.",
+ "say.pea_found": "T'arrossegues sota els vint matalassos. A sota de tot hi ha un pèsol! No és estrany que l'última princesa dormís tan malament.",
+ "say.prince_1": "—Per què guardar les teves històries a casa —diu el Príncep del Regne dels Núvols— si jo te les puc guardar? Per una petita quota mensual.",
+ "say.prince_2": "—Signa aquí —diu la veu melosa del Príncep—. I aquí. I aquí. No ho llegeixis, és avorrit.",
+ "say.prince_3": "—Jo només vull escoltar —diu el Príncep—. Tot. Tota l'estona.",
+ "say.prince_4": "—El vell rei Mark està antiquat —diu el Príncep—. Actualitza't a mi!",
+ "say.prince_bridge": "Una resplendor daurada parpelleja en un racó, i una veu melosa diu: —Bona tarda. Soc el Príncep del Regne dels Núvols. Aquest trol treballa per a mi. Diguem deu històries al mes, i et deixo passar?",
+ "say.prince_hello": "La resplendor daurada s'encén. —Benvinguda al Regne dels Núvols! —diu el Príncep—. Tot aquí dalt és meu. L'oca, l'arpa, les històries. Pots mirar. Mirar costa un extra.",
+ "say.princess_free": "Fas espurnes amb l'encenedor: un, dos, tres cops. Fuuuf! Els tres gossos arriben corrents, obren de bat a bat les portes de coure, i la princesa surt al sol. —Lliure! —riu.",
+ "say.queen_angry": "—Roses blanques! —xiscla la Reina de Cors assenyalant el jardí—. Que els tallin el cap! Que tallin el cap a tothom! —No vol parlar de res més.",
+ "say.queen_mirror": "La Reina de Cors veu les roses vermelles i somriu per primer cop en cent anys. —Esplèndid! Esplèndid! Et mereixes un premi. —Llança un mirall a l'herba—. Mostra la veritat. No el suporto.",
+ "say.rabbit_look": "El conill blanc mira el rellotge. —Ai, ai! Que tard que arribaré! —xiscla, i es capbussa al cau. En algun lloc apareix un somriure a l'aire, sense gat: «Segueix el conill. Tothom ho fa.»",
+ "say.redcap_lost": "—Anava a casa de l'àvia —diu la Caputxeta Vermella—, i després vaig caure per un forat i em van donar te. —Li ensenyes el camí de tornada. Et dona les gràcies i se'n va fent saltirons a buscar el conte correcte.",
+ "say.rope_tied": "Lligues la corda al pou i la deixes caure a la foscor. És prou llarga, just just.",
+ "say.roses_painted": "Ajudes les cartes a pintar de vermell les roses blanques. En un tres i no res cada roser és vermell com el foc. —Salvats! —xiuxiuegen les cartes.",
+ "say.rumpel_song": "L'homenet balla al voltant de la foguera i canta: «Avui fornejo, demà cervesa, i després m'emporto la filosa de la filla del moliner! Quina sort que ningú no sàpiga que em dic Rumpelstiltskin!» Aquest nom te'l recordes.",
+ "say.seawitch_cloth": "Desenrotlles la tela invisible. Els ulls de la bruixa del mar s'obren com plats. —La tela més bonica del món! Només les persones llestes la poden veure, i jo la veig! —Te l'arrabassa i et dona la petxina cantaire—. Queda't aquesta veu ximple. Ara tinc una cosa millor.",
+ "say.seller_gold": "El vell mossega una moneda, assenteix i aboca un grapat de mongetes a la vora de la font. —Planta-les en bona terra —xiuxiueja—. I agafa't fort.",
+ "say.seller_look": "—Mongetes màgiques —xiuxiueja el vell—. Mongetes màgiques a canvi d'alguna cosa d'or. El que sigui, mentre sigui d'or.",
+ "say.seller_thread": "El vell fa lliscar el fil d'or entre els dits i somriu. —Or filat! Això val. —Aboca un grapat de mongetes a la vora de la font.",
+ "say.snow_wakes": "T'inclines sobre el taüt de vidre i li dones un cop amb el colze. El taüt trontolla, el trosset de poma surt disparat de la gola de la Blancaneu, i ella obre els ulls. Els set nans es posen a cantar de seguida.",
+ "say.tailors_cloth": "—Ah, una clienta amb bon gust! —diuen els sastres—. Emporta't un rotllo de la nostra tela més bonica. Només les persones llestes la poden veure. —Et donen un rotllo buit i es piquen l'ullet.",
+ "say.thumbelina_boat": "Poses l'esclop vell a l'aigua. La Polzeta hi salta a dins, el vent infla una fulla com a vela, i entre rialles salpa cap als països càlids. —Dona les gràcies a en Joan de part meva! —crida.",
+ "say.tinderbox_stuck": "El gos gran gruny, des del fons del pit. Deixes l'encenedor on és.",
+ "say.tinderbox_taken": "Agafes el vell encenedor. Mentre puges, sents la bruixa remugar: —Que se'l quedi. Mai no va fer el que jo volia.",
+ "say.tower_high": "La torre no té porta ni escales. Només la finestra, molt, molt amunt.",
+ "say.troll_blocks": "—Qui trota pel meu pont? —rugeix el trol tallant-te el pas. No pots passar.",
+ "say.well_deep": "El pou és massa profund per baixar-hi sense una corda.",
+ "say.wife_lets_in": "—Ai, una petitona! —diu la dona del gegant—. Ràpid, entra abans que el meu home t'ensumi. Està d'un humor terrible: el Príncep li fa vigilar aquella oca dia i nit. —Entreobre el portal gegantí el just.",
+ "say.witch_apron": "—Bona robot —grinyola la bruixa, i et llança el seu davantal blau als peus—. Estén-lo i posa-hi els gossos a sobre. Així no et mossegaran.",
+ "say.witch_bone": "Quan la bruixa fica la mà a la gàbia per tocar el dit d'en Hansel, li acostes l'os llarg i prim. —Encara massa magre! —xiscla, i se'n va a buscar més sucre. Mentre no hi és, en Hansel i la Gretel s'escapen de la gàbia i corren cap a casa agafats de la mà.",
+ "say.wolf_cake": "Li ofereixes el pastís de mel. El llop se l'empassa d'un mos, i un altre, i un altre, i cau en un son profund, roncant. La porta de l'armari grinyola, i en surt l'àvia de veritat. —Gràcies, nena! Però on s'ha ficat la meva néta?"
+}

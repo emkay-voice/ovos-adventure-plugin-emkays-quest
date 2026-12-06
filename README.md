@@ -64,8 +64,9 @@ Kingdom and bossa by the sea – and pop when you are crowned.
 
 ## Languages
 
-English and Danish, more on the way. Everything except English and Danish is machine translated and only
-loosely read through by a native Dane – corrections are very welcome. The tests win the game, with every
+Catalan, Danish, Dutch, English, French, Galician, German, Italian, Norwegian (bokmål), Portuguese
+(Brazil and Portugal), Spanish, Swedish and Basque. Everything except English and Danish is machine
+translated and only loosely read through by a native Dane – corrections are very welcome. The tests win the game, with every
 point, in every language.
 
 ## Category

@@ -1,0 +1,1561 @@
+{
+ "title": "Emkays Avontuur",
+ "names": [
+  "emkays avontuur",
+  "emkay's quest",
+  "het sprookjesavontuur",
+  "sprookjesland",
+  "koning mark"
+ ],
+ "about": "De oude koning Mark de Eerste dooft langzaam uit, en de sprookjes van Sprookjesland raken in de war. De jonge Emkay moet de drie schatten vinden voordat de laatste bladzijde van het grote sprookjesboek leeg is.",
+ "intro": [
+  "Er was eens, in het koninkrijk Sprookjesland, een oude koning die Mark de Eerste heette. Hij had een ovaal gezicht, twee ronde ogen van kleine lampjes en een mond van piepkleine pixels.",
+  "Maar nu flikkeren de lampjes van de koning, en de sprookjes raken in de war. Roodkapje is opgedoken op een gekke theepartij, en een trol is onder de verkeerde brug gaan wonen.",
+  "Het ergste van alles: de Vorst van het Wolkenrijk wil alle verhalen kopen en opsluiten, waar alleen hij ze kan horen.",
+  "\"Emkay,\" zegt de koning, en zijn pixelogen knipperen. \"Je bent jong en dapper en kunt van alles een beetje. Vind de drie schatten: de Vertellersspiegel, de Tondeldoos en de Gouden Gans. Breng ze bij mij – en houd onze verhalen vrij.\""
+ ],
+ "win": [
+  "Je stapt het balkon op met de Spiegel, de Tondeldoos en de Gouden Gans. Beneden is het hele rijk verzameld – prinsessen, dwergen, reuzen, bokken en één heel modderige prins.",
+  "De Spiegel laat iedereen de waarheid zien, de Tondeldoos roept de drie grote honden, en de Gans snatert van blijdschap. Hoog in de lucht slaat de Vorst van het Wolkenrijk zijn raam dicht.",
+  "De ogen van koning Mark de Eerste stralen feller dan in jaren. \"Onze verhalen zijn weer open, vrij en van onszelf,\" zegt hij, en hij zet een kroon op je hoofd. Hij is niet van goud. Hij is open, zodat iedereen kan zien hoe hij werkt.",
+  "Domme Hans struikelt over het tapijt en juicht het hardst van allemaal. Lang leve koningin Emkay – en ze leefden nog lang en gelukkig."
+ ],
+ "room.throne.name": "de troonzaal",
+ "room.throne.names": [
+  "troonzaal",
+  "de troonzaal",
+  "zaal van de koning"
+ ],
+ "room.throne.description": "De troonzaal van Sprookjesland. Rode banieren hangen aan de muren, en op een hoge troon zit de oude koning Mark de Eerste.",
+ "room.balcony.name": "het balkon",
+ "room.balcony.names": [
+  "balkon",
+  "het balkon"
+ ],
+ "room.balcony.description": "Het balkon.",
+ "room.hall.name": "de ridderzaal",
+ "room.hall.names": [
+  "ridderzaal",
+  "de ridderzaal",
+  "grote zaal",
+  "de grote zaal",
+  "de hal"
+ ],
+ "room.hall.description": "De grote ridderzaal van het kasteel, met een zwart-witte vloer en deuren aan alle kanten. Een trap kronkelt omhoog een toren in.",
+ "room.kitchen.name": "de keuken",
+ "room.kitchen.names": [
+  "keuken",
+  "de keuken",
+  "kasteelkeuken"
+ ],
+ "room.kitchen.description": "De kasteelkeuken. De pannen pruttelen, en het ruikt naar kaneel en aangebrande suiker.",
+ "room.library.name": "de bibliotheek",
+ "room.library.names": [
+  "bibliotheek",
+  "de bibliotheek"
+ ],
+ "room.library.description": "De kasteelbibliotheek, vol boeken van de vloer tot het plafond – elk sprookje dat ooit verteld is.",
+ "room.guestroom.name": "de logeerkamer",
+ "room.guestroom.names": [
+  "logeerkamer",
+  "de logeerkamer",
+  "slaapkamer"
+ ],
+ "room.guestroom.description": "Een logeerkamer voor prinsessen op bezoek. Het bed is zo hoog dat je een ladder nodig hebt om erin te komen.",
+ "room.spinroom.name": "de torenkamer",
+ "room.spinroom.names": [
+  "torenkamer",
+  "de torenkamer",
+  "spinkamer",
+  "de toren"
+ ],
+ "room.spinroom.description": "Een ronde kamer boven in de toren, met stro op de vloer en een spinnewiel bij het raam.",
+ "room.courtyard.name": "de binnenplaats",
+ "room.courtyard.names": [
+  "binnenplaats",
+  "de binnenplaats",
+  "het plein van het kasteel"
+ ],
+ "room.courtyard.description": "De binnenplaats van het kasteel. Kippen pikken tussen de keien, en in de hoek staat een oude put.",
+ "room.garden.name": "de kasteeltuin",
+ "room.garden.names": [
+  "kasteeltuin",
+  "de kasteeltuin",
+  "tuin",
+  "de tuin"
+ ],
+ "room.garden.description": "De kasteeltuin, met rozen, een zonnewijzer en een stuk vers omgespitte aarde. Aan de tuinmuur hangt een oude spiegel.",
+ "room.village.name": "het dorp",
+ "room.village.names": [
+  "dorp",
+  "het dorp",
+  "dorpsplein"
+ ],
+ "room.village.description": "Het dorpsplein. Kleine scheve huisjes leunen tegen elkaar, en wegen gaan alle kanten op.",
+ "room.smithy.name": "de smidse",
+ "room.smithy.names": [
+  "smidse",
+  "de smidse",
+  "smederij"
+ ],
+ "room.smithy.description": "De smidse van de smid. Vonken spatten uit het vuur, en aan elke muur hangt gereedschap.",
+ "room.well.name": "de bodem van de put",
+ "room.well.names": [
+  "bodem van de put",
+  "de bodem van de put"
+ ],
+ "room.well.description": "De bodem van de put – maar hij is niet nat. Een zacht licht schijnt door een spleet tussen de stenen, en aan de andere kant hoor je vogels zingen.",
+ "room.meadow.name": "Vrouw Holles weide",
+ "room.meadow.names": [
+  "vrouw holles weide",
+  "weide",
+  "de weide"
+ ],
+ "room.meadow.description": "Een zonnige weide waar bloemen in alle kleuren groeien. Er staat een bakoven in het gras, en een appelboom hangt vol vruchten.",
+ "room.holle.name": "Vrouw Holles huisje",
+ "room.holle.names": [
+  "vrouw holles huisje",
+  "huisje",
+  "het huisje"
+ ],
+ "room.holle.description": "Een knus huisje met witte gordijnen. Grote, dikke dekbedden hangen te luchten in het raam.",
+ "room.forest_edge.name": "de bosrand",
+ "room.forest_edge.names": [
+  "bosrand",
+  "de bosrand",
+  "het bos"
+ ],
+ "room.forest_edge.description": "De rand van het donkere bos. Het pad verdwijnt tussen reusachtige zwarte bomen.",
+ "room.deep_forest.name": "het donkere bos",
+ "room.deep_forest.names": [
+  "donkere bos",
+  "het donkere bos",
+  "diepe bos",
+  "het diepe bos"
+ ],
+ "room.deep_forest.description": "Diep in het donkere bos. Paden kronkelen alle kanten op tussen de bomen, en uilen roepen in de takken.",
+ "room.grandma.name": "grootmoeders huisje",
+ "room.grandma.names": [
+  "grootmoeders huisje",
+  "oma's huisje",
+  "grootmoeders huis"
+ ],
+ "room.grandma.description": "Grootmoeders huisje, met een schommelstoel en een bed in de hoek. Iets in het bed snurkt heel hard.",
+ "room.gingerbread.name": "het peperkoekhuisje",
+ "room.gingerbread.names": [
+  "peperkoekhuisje",
+  "het peperkoekhuisje",
+  "snoephuisje",
+  "het snoephuisje",
+  "het heksenhuis"
+ ],
+ "room.gingerbread.description": "Een huis van peperkoek, met een dak van taart en ramen van helder suiker. Het ruikt heerlijk – en een beetje gevaarlijk.",
+ "room.mine.name": "de mijn van de dwergen",
+ "room.mine.names": [
+  "mijn van de dwergen",
+  "mijn",
+  "de mijn"
+ ],
+ "room.mine.description": "Een mijn vol fonkelende edelstenen. Zeven kleine houwelen staan tegen de muur.",
+ "room.thornhedge.name": "de doornenhaag",
+ "room.thornhedge.names": [
+  "doornenhaag",
+  "de doornenhaag",
+  "rozenhaag",
+  "het slapende kasteel"
+ ],
+ "room.thornhedge.description": "Een muur van doornen, zo hoog als een huis. Erachter steken de torens van een slapend kasteel uit.",
+ "room.clearing.name": "de open plek",
+ "room.clearing.names": [
+  "open plek",
+  "de open plek",
+  "het vuur"
+ ],
+ "room.clearing.description": "Een kleine open plek met een knetterend vuur.",
+ "room.rapunzel.name": "de voet van de toren",
+ "room.rapunzel.names": [
+  "voet van de toren",
+  "rapunzels toren",
+  "de hoge toren",
+  "toren",
+  "de toren"
+ ],
+ "room.rapunzel.description": "Een hoge stenen toren zonder deur en zonder trap. Helemaal bovenin zit één enkel raam.",
+ "room.rapunzel_top.name": "Rapunzels kamer",
+ "room.rapunzel_top.names": [
+  "rapunzels kamer",
+  "de kamer bovenin",
+  "de top van de toren"
+ ],
+ "room.rapunzel_top.description": "Rapunzels kamer bovenin de toren. Hij ligt vol boeken en tekeningen – ze heeft veel tijd gehad.",
+ "room.rabbit.name": "het konijnenhol",
+ "room.rabbit.names": [
+  "konijnenhol",
+  "het konijnenhol",
+  "de oude eik"
+ ],
+ "room.rabbit.description": "Een oude eik met een groot hol tussen de wortels. Iemand heeft er een bordje aan gehangen: \"Te laat! Te laat!\"",
+ "room.hall_of_doors.name": "de zaal van deuren",
+ "room.hall_of_doors.names": [
+  "zaal van deuren",
+  "de zaal van deuren",
+  "de lange zaal"
+ ],
+ "room.hall_of_doors.description": "Een lange zaal vol deuren, allemaal op slot. Achter een gordijn zit één piepklein deurtje – veel te klein voor jou.",
+ "room.alice_garden.name": "de tuin van Wonderland",
+ "room.alice_garden.names": [
+  "tuin van wonderland",
+  "wonderland",
+  "de mooie tuin",
+  "de rozentuin"
+ ],
+ "room.alice_garden.description": "De mooiste tuin die je ooit hebt gezien, met fonteinen en bloemperken. Alles is een beetje te groot – of jij bent een beetje te klein.",
+ "room.tea_party.name": "de gekke theepartij",
+ "room.tea_party.names": [
+  "gekke theepartij",
+  "de gekke theepartij",
+  "theepartij",
+  "de theepartij",
+  "de theetafel"
+ ],
+ "room.tea_party.description": "Een lange tafel onder een boom, gedekt voor de thee. Overal theekopjes, en niemand heeft in jaren afgewassen.",
+ "room.croquet.name": "het croquetveld",
+ "room.croquet.names": [
+  "croquetveld",
+  "het croquetveld",
+  "het gazon van de koningin"
+ ],
+ "room.croquet.description": "Het croquetveld van de Hartenkoningin. De ballen zijn egels en de hamers zijn flamingo's. Aan de rand van het gazon staat een hoge spiegel.",
+ "room.bridge.name": "de trollenbrug",
+ "room.bridge.names": [
+  "trollenbrug",
+  "de trollenbrug",
+  "brug",
+  "de brug"
+ ],
+ "room.bridge.description": "Een houten brug over een kolkende rivier. Trip, trap, trip, trap doen je voeten op de planken.",
+ "room.hollow_tree.name": "de holle boom",
+ "room.hollow_tree.names": [
+  "holle boom",
+  "de holle boom",
+  "de grote boom"
+ ],
+ "room.hollow_tree.description": "Een reusachtige holle boom langs de weg. Een gat in de zijkant leidt naar beneden, het donker in.",
+ "room.chamber1.name": "de eerste kamer",
+ "room.chamber1.names": [
+  "eerste kamer",
+  "de eerste kamer",
+  "koperkamer"
+ ],
+ "room.chamber1.description": "Een kamer onder de boom, verlicht door honderd lampen. In het midden staat een kist vol koperen munten.",
+ "room.chamber2.name": "de tweede kamer",
+ "room.chamber2.names": [
+  "tweede kamer",
+  "de tweede kamer",
+  "zilverkamer"
+ ],
+ "room.chamber2.description": "Een tweede kamer, nog groter. Een kist vol zilveren munten glinstert in het lamplicht.",
+ "room.chamber3.name": "de derde kamer",
+ "room.chamber3.names": [
+  "derde kamer",
+  "de derde kamer",
+  "goudkamer"
+ ],
+ "room.chamber3.description": "De derde en grootste kamer. Hier staat een kist vol goud – en iets kleins en ouds ligt op de vloer.",
+ "room.copper_castle.name": "het koperen kasteel",
+ "room.copper_castle.names": [
+  "koperen kasteel",
+  "het koperen kasteel",
+  "kasteel van koper"
+ ],
+ "room.copper_castle.description": "Een kasteel van glanzend koper, met muren en torens rondom. Niemand mag erin of eruit.",
+ "room.cloudtop.name": "de top van de bonenstaak",
+ "room.cloudtop.names": [
+  "top van de bonenstaak",
+  "de wolken",
+  "het wolkenrijk",
+  "wolkenrijk"
+ ],
+ "room.cloudtop.description": "De top van de bonenstaak, hoog boven de wolken. Een witte weg loopt over de wolken naar een reusachtig kasteel.",
+ "room.giant_gate.name": "de kasteelpoort",
+ "room.giant_gate.names": [
+  "kasteelpoort",
+  "de kasteelpoort",
+  "poort van de reus"
+ ],
+ "room.giant_gate.description": "De poort van het kasteel van de reus. De deurklink zit hoog boven je hoofd.",
+ "room.giant_kitchen.name": "de keuken van de reus",
+ "room.giant_kitchen.names": [
+  "keuken van de reus",
+  "de keuken van de reus",
+  "de grote keuken"
+ ],
+ "room.giant_kitchen.description": "De keuken van de reus. De tafel is zo groot als een huis, en één lepel zou je boot kunnen zijn.",
+ "room.giant_hall.name": "de zaal van de reus",
+ "room.giant_hall.names": [
+  "zaal van de reus",
+  "de zaal van de reus",
+  "de grote kamer"
+ ],
+ "room.giant_hall.description": "De zaal van de reus. Alles hier is reusachtig, en er hangt een lucht van oude sokken.",
+ "room.harbor.name": "de haven",
+ "room.harbor.names": [
+  "haven",
+  "de haven"
+ ],
+ "room.harbor.description": "Een drukke haven. Vissersboten deinen op het water, en meeuwen krijsen boven de masten.",
+ "room.beach.name": "het strand",
+ "room.beach.names": [
+  "strand",
+  "het strand",
+  "de kust"
+ ],
+ "room.beach.description": "Een strand van wit zand. De golven rollen aan, en een grote rots steekt uit het water.",
+ "room.sea_cave.name": "de grot van de zeeheks",
+ "room.sea_cave.names": [
+  "grot van de zeeheks",
+  "de grot van de zeeheks",
+  "de onderwatergrot"
+ ],
+ "room.sea_cave.description": "Een grot diep onder de zee, vol zeewier en vreemde lichtgevende vissen.",
+ "room.city.name": "de stad van de keizer",
+ "room.city.names": [
+  "stad van de keizer",
+  "de stad van de keizer",
+  "stad",
+  "de stad"
+ ],
+ "room.city.description": "De stad van de keizer, vol vlaggen en trompetten. Er is een optocht aan de gang.",
+ "room.desert.name": "de woestijn",
+ "room.desert.names": [
+  "woestijn",
+  "de woestijn",
+  "het zand"
+ ],
+ "room.desert.description": "Heet zand zo ver als je kunt kijken. Een kameel kijkt je aan alsof jij heel vreemd bent.",
+ "room.aladdin_cave.name": "de grot der wonderen",
+ "room.aladdin_cave.names": [
+  "grot der wonderen",
+  "de grot der wonderen",
+  "aladdins grot",
+  "grot",
+  "de grot"
+ ],
+ "room.aladdin_cave.description": "Een grot vol schatten – goud, edelstenen en tapijten. Op een rots in het midden ligt een oude olielamp.",
+ "item.king.name": "koning Mark de Eerste",
+ "item.king.names": [
+  "koning",
+  "de koning",
+  "koning mark",
+  "mark de eerste",
+  "mark 1"
+ ],
+ "item.king.description": "Koning Mark de Eerste: een ovaal gezicht, twee ronde ogen van elk twaalf kleine lampjes en een mond van piepkleine pixels. Zijn ogen flikkeren soms, als een lamp die moe wordt.",
+ "item.king.here": "Koning Mark de Eerste zit op zijn troon.",
+ "item.storybook.name": "het grote sprookjesboek",
+ "item.storybook.names": [
+  "grote sprookjesboek",
+  "het grote sprookjesboek",
+  "sprookjesboek",
+  "het sprookjesboek",
+  "boek",
+  "het boek"
+ ],
+ "item.storybook.description": "Het grote sprookjesboek van Sprookjesland. Veel bladzijden zijn verbleekt, en sommige zijn al helemaal leeg.",
+ "item.storybook.here": "Het grote sprookjesboek ligt open op een lessenaar.",
+ "item.cook.name": "de kokkin",
+ "item.cook.names": [
+  "kokkin",
+  "de kokkin",
+  "kok",
+  "de kok"
+ ],
+ "item.cook.description": "De kasteelkokkin, rond en blozend, met een pollepel achter haar oor.",
+ "item.cook.here": "De kokkin draaft heen en weer tussen de pannen.",
+ "item.bone.name": "het bot",
+ "item.bone.names": [
+  "bot",
+  "het bot",
+  "soepbot",
+  "het soepbot"
+ ],
+ "item.bone.description": "Een lang, dun soepbot. Het lijkt bijna op een vinger.",
+ "item.bone.here": "Een groot soepbot ligt bij de deur.",
+ "item.cake.name": "de koek",
+ "item.cake.names": [
+  "koek",
+  "de koek",
+  "honingkoek",
+  "de honingkoek"
+ ],
+ "item.cake.description": "Een honingkoek, nog warm, met een kaartje erop: \"Voor grootmoeder.\"",
+ "item.cake.here": "Een honingkoek staat af te koelen op tafel.",
+ "item.mattresses.name": "de matrassen",
+ "item.mattresses.names": [
+  "matrassen",
+  "de matrassen",
+  "bed",
+  "het bed",
+  "het hoge bed"
+ ],
+ "item.mattresses.description": "Twintig matrassen op elkaar en twintig donzen dekbedden daarbovenop. Iets maakt een kleine bult helemaal onderin.",
+ "item.pea.name": "de erwt",
+ "item.pea.names": [
+  "erwt",
+  "de erwt",
+  "de kleine erwt"
+ ],
+ "item.pea.description": "Eén kleine, heel harde erwt. Geen wonder dat de prinses niet kon slapen.",
+ "item.pea.here": "Eén groene erwt ligt op de vloer.",
+ "item.daughter.name": "de molenaarsdochter",
+ "item.daughter.names": [
+  "molenaarsdochter",
+  "de molenaarsdochter",
+  "het meisje"
+ ],
+ "item.daughter.description": "De molenaarsdochter. Een klein mannetje heeft al het stro in de kamer voor haar tot goud gesponnen – maar nu wil hij haar spinnewiel, haar stem en al het andere, tenzij ze zijn naam kan raden.",
+ "item.daughter.here": "De molenaarsdochter zit bij het raam te huilen.",
+ "item.wheel.name": "het spinnewiel",
+ "item.wheel.names": [
+  "spinnewiel",
+  "het spinnewiel"
+ ],
+ "item.wheel.description": "Een oud spinnewiel. Er hangen nog een paar gouden draadjes in.",
+ "item.thread.name": "de gouden draad",
+ "item.thread.names": [
+  "gouden draad",
+  "de gouden draad",
+  "draad",
+  "de draad",
+  "gouddraad"
+ ],
+ "item.thread.description": "Een klos draad, gesponnen van puur goud.",
+ "item.thread.here": "Een klos gouden draad ligt op de vloer.",
+ "item.hans.name": "Domme Hans",
+ "item.hans.names": [
+  "domme hans",
+  "hans",
+  "de prins",
+  "prins mark",
+  "mark de tweede",
+  "mark 2",
+  "de kroonprins"
+ ],
+ "item.hans.description": "Domme Hans – eigenlijk kroonprins Mark de Tweede. Hij is vierkant, met een liggend scherm als gezicht, en hij heeft nooit helemaal gewerkt zoals het hoorde. Maar hij bedoelt het goed, en zijn zakken zitten vol met de vreemdste dingen.",
+ "item.hans.here": "Domme Hans, de kroonprins, probeert zich los te maken uit zijn eigen snoer.",
+ "item.goat.name": "de bok",
+ "item.goat.names": [
+  "bok",
+  "de bok",
+  "geitenbok",
+  "de geitenbok",
+  "geit",
+  "de geit"
+ ],
+ "item.goat.description": "Een grote bok met krullende hoorns en een heel koppige blik.",
+ "item.goat.here": "De bok van Hans knabbelt aan een bloem.",
+ "item.crow.name": "de kraai",
+ "item.crow.names": [
+  "kraai",
+  "de kraai",
+  "raaf",
+  "de raaf"
+ ],
+ "item.crow.description": "Een zwarte kraai die je met één glanzend oog aankijkt en \"Kra!\" zegt.",
+ "item.crow.here": "Een kraai zit op de rand van de put.",
+ "item.clog.name": "de oude klomp",
+ "item.clog.names": [
+  "oude klomp",
+  "de oude klomp",
+  "klomp",
+  "de klomp"
+ ],
+ "item.clog.description": "Een oude houten klomp. Hij zou drijven als een bootje.",
+ "item.clog.here": "Een oude klomp ligt op de keien.",
+ "item.well.name": "de put",
+ "item.well.names": [
+  "put",
+  "de put",
+  "de oude put"
+ ],
+ "item.well.description": "Een oude stenen put. Hij is zo diep dat je de bodem niet ziet.",
+ "item.beanpatch.name": "het bonenbed",
+ "item.beanpatch.names": [
+  "bonenbed",
+  "het bonenbed",
+  "aarde",
+  "de aarde",
+  "bed met aarde"
+ ],
+ "item.beanpatch.description": "Een stuk zachte, vers omgespitte aarde, dat alleen maar wacht tot er iets in wordt geplant.",
+ "item.beanstalk.name": "de bonenstaak",
+ "item.beanstalk.names": [
+  "bonenstaak",
+  "de bonenstaak",
+  "staak",
+  "de staak"
+ ],
+ "item.beanstalk.description": "Een bonenstaak zo dik als een boom. De bladeren zijn zo groot als paraplu's, en hij gaat omhoog en omhoog en omhoog.",
+ "item.beanstalk.here": "Een reusachtige bonenstaak groeit uit het bonenbed omhoog en verdwijnt in de wolken.",
+ "item.smith.name": "de smid",
+ "item.smith.names": [
+  "smid",
+  "de smid"
+ ],
+ "item.smith.description": "De smid, met armen als boomstammen. \"Neem wat je nodig hebt, kleintje,\" bromt hij. \"De opdrachten van de koning gaan voor.\"",
+ "item.smith.here": "De smid hamert op een hoefijzer.",
+ "item.rope.name": "het touw",
+ "item.rope.names": [
+  "touw",
+  "het touw",
+  "het lange touw"
+ ],
+ "item.rope.description": "Een lang, sterk touw.",
+ "item.rope.here": "Een lang touw hangt aan een haak.",
+ "item.lantern.name": "de lantaarn",
+ "item.lantern.names": [
+  "lantaarn",
+  "de lantaarn",
+  "het licht"
+ ],
+ "item.lantern.description": "Een stevige lantaarn met een rustige vlam.",
+ "item.lantern.here": "Een lantaarn hangt bij de deur.",
+ "item.seller.name": "de bonenverkoper",
+ "item.seller.names": [
+  "bonenverkoper",
+  "de bonenverkoper",
+  "oude man",
+  "de oude man",
+  "verkoper",
+  "de verkoper"
+ ],
+ "item.seller.description": "Een oude man met een lange baard en een mand op schoot. \"Toverbonen,\" fluistert hij. \"Toverbonen voor iets van goud.\"",
+ "item.seller.here": "Een oude man met een mand zit bij de fontein.",
+ "item.beans.name": "de toverbonen",
+ "item.beans.names": [
+  "toverbonen",
+  "de toverbonen",
+  "bonen",
+  "de bonen"
+ ],
+ "item.beans.description": "Vijf gespikkelde bonen. Ze voelen warm aan, alsof er binnenin iets wacht om te groeien.",
+ "item.beans.here": "Een handvol bonen ligt op de rand van de fontein.",
+ "item.matchgirl.name": "het meisje met de zwavelstokjes",
+ "item.matchgirl.names": [
+  "meisje met de zwavelstokjes",
+  "het meisje met de zwavelstokjes",
+  "lucifermeisje",
+  "het lucifermeisje",
+  "het kleine meisje"
+ ],
+ "item.matchgirl.description": "Een klein meisje in een dun jurkje dat zwavelstokjes verkoopt. Haar handen zijn blauw van de kou.",
+ "item.matchgirl.here": "Een klein meisje met een doosje zwavelstokjes zit te rillen in een portiek.",
+ "item.oven.name": "de bakoven",
+ "item.oven.names": [
+  "bakoven",
+  "de bakoven",
+  "oven",
+  "de oven"
+ ],
+ "item.oven.description": "Een bakoven midden in de weide. Van binnen roepen kleine stemmetjes: \"Haal ons eruit! We zijn klaar!\"",
+ "item.oven.here": "Er staat een bakoven in het gras.",
+ "item.bread.name": "het brood",
+ "item.bread.names": [
+  "brood",
+  "het brood",
+  "de broden"
+ ],
+ "item.bread.description": "Een warm, goudbruin brood.",
+ "item.bread.here": "Verse broden liggen in het gras.",
+ "item.appletree.name": "de appelboom",
+ "item.appletree.names": [
+  "appelboom",
+  "de appelboom",
+  "boom",
+  "de boom"
+ ],
+ "item.appletree.description": "Een appelboom zo vol appels dat de takken buigen. \"Schud me!\" lijkt hij te zeggen.",
+ "item.appletree.here": "Aan de rand van de weide staat een appelboom.",
+ "item.holle.name": "Vrouw Holle",
+ "item.holle.names": [
+  "vrouw holle",
+  "holle",
+  "de oude vrouw"
+ ],
+ "item.holle.description": "Vrouw Holle, een vriendelijke oude vrouw met grote tanden en een nog grotere glimlach. \"Help me met de bedden, kindje,\" zegt ze. \"Als ze worden uitgeschud, sneeuwt het beneden in de wereld.\"",
+ "item.holle.here": "Vrouw Holle glimlacht naar je vanuit haar leunstoel.",
+ "item.featherbed.name": "de dekbedden",
+ "item.featherbed.names": [
+  "dekbedden",
+  "de dekbedden",
+  "dekbed",
+  "het dekbed",
+  "de bedden",
+  "veren bedden"
+ ],
+ "item.featherbed.description": "Grote, dikke dekbedden vol veren die graag willen vliegen.",
+ "item.gold.name": "het goud",
+ "item.gold.names": [
+  "goud",
+  "het goud",
+  "gouden munten",
+  "de gouden munten",
+  "goudregen"
+ ],
+ "item.gold.description": "Een handvol glanzende gouden munten.",
+ "item.gold.here": "Gouden munten liggen te glinsteren op de vloer.",
+ "item.signpost.name": "de wegwijzer",
+ "item.signpost.names": [
+  "wegwijzer",
+  "de wegwijzer",
+  "bordje",
+  "het bordje"
+ ],
+ "item.signpost.description": "Een scheve wegwijzer. Elke arm wijst het bos in, en elke arm zegt iets anders: Grootmoeder, Peperkoekhuisje, Mijn, Toren, Doornenhaag, Open plek.",
+ "item.wolf.name": "de wolf",
+ "item.wolf.names": [
+  "wolf",
+  "de wolf",
+  "grootmoeder",
+  "oma",
+  "de grote boze wolf"
+ ],
+ "item.wolf.description": "\"Grootmoeder\" – alleen heeft ze harige poten, grote gele ogen en een lange grijze staart die onder het dekbed uitsteekt. In de kast klopt iemand: de echte grootmoeder!",
+ "item.wolf.here": "In bed ligt \"grootmoeder\", met heel grote oren en een heel grote mond.",
+ "item.witch.name": "de heks",
+ "item.witch.names": [
+  "heks",
+  "de heks",
+  "oude heks",
+  "de oude heks",
+  "peperkoekheks"
+ ],
+ "item.witch.description": "De peperkoekheks. Haar ogen zijn zo slecht dat ze op de tast moet lopen – en ze port steeds in de kooi om te voelen of de kinderen al dik zijn.",
+ "item.witch.here": "Een oude heks met rode ogen roert in een grote ketel.",
+ "item.cage.name": "de kooi",
+ "item.cage.names": [
+  "kooi",
+  "de kooi",
+  "hans en grietje",
+  "de kinderen",
+  "grietje"
+ ],
+ "item.cage.description": "Hans en Grietje, opgesloten in een kooi. \"Ze wil aan mijn vinger voelen of ik dik genoeg ben,\" fluistert Hans.",
+ "item.cage.here": "Twee kinderen zitten opgesloten in een kooi.",
+ "item.dwarfs.name": "de zeven dwergen",
+ "item.dwarfs.names": [
+  "zeven dwergen",
+  "de zeven dwergen",
+  "dwergen",
+  "de dwergen"
+ ],
+ "item.dwarfs.description": "Zeven kleine dwergen met zeven puntmutsen. Ze zijn het zingen helemaal vergeten.",
+ "item.dwarfs.here": "Zeven kleine dwergen staan huilend om een glazen kist.",
+ "item.coffin.name": "de glazen kist",
+ "item.coffin.names": [
+  "glazen kist",
+  "de glazen kist",
+  "kist",
+  "de kist",
+  "sneeuwwitje"
+ ],
+ "item.coffin.description": "Een glazen kist. Daarin ligt Sneeuwwitje, alsof ze alleen maar slaapt – met een stukje appel nog in haar keel.",
+ "item.hedge.name": "de doornen",
+ "item.hedge.names": [
+  "doornen",
+  "de doornen",
+  "haag",
+  "de haag",
+  "de rozen"
+ ],
+ "item.hedge.description": "Een muur van doornen, vol knoppen die al honderd jaar niet hebben gebloeid.",
+ "item.rumpel.name": "het kleine mannetje",
+ "item.rumpel.names": [
+  "kleine mannetje",
+  "het kleine mannetje",
+  "mannetje",
+  "het mannetje",
+  "de dansende man"
+ ],
+ "item.rumpel.description": "Een klein mannetje met een lange baard en een grote hoed, dat op één been rondhuppelt. Hij lijkt heel tevreden met zichzelf.",
+ "item.rumpel.here": "Een klein mannetje danst rond en rond het vuur en zingt uit volle borst.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "het meisje in het raam",
+  "het raam"
+ ],
+ "item.rapunzel.description": "Rapunzel. Haar haar is zo lang dat het tot op de grond zou reiken.",
+ "item.rapunzel.here": "Een meisje met gouden haar kijkt hoog boven uit het raam.",
+ "item.ball.name": "de gouden bal",
+ "item.ball.names": [
+  "gouden bal",
+  "de gouden bal",
+  "bal",
+  "de bal"
+ ],
+ "item.ball.description": "Een gouden bal. Een kikker heeft hem ooit uit een put opgedoken voor een prinses – er zit een kleine groene vingerafdruk op.",
+ "item.ball.here": "Een gouden bal ligt op de vensterbank.",
+ "item.whiterabbit.name": "het witte konijn",
+ "item.whiterabbit.names": [
+  "witte konijn",
+  "het witte konijn",
+  "konijn",
+  "het konijn"
+ ],
+ "item.whiterabbit.description": "Een wit konijn in een vest dat op een groot zakhorloge kijkt.",
+ "item.whiterabbit.here": "Een wit konijn in een vest huppelt zenuwachtig rond.",
+ "item.bottle.name": "het flesje",
+ "item.bottle.names": [
+  "flesje",
+  "het flesje",
+  "fles",
+  "de fles"
+ ],
+ "item.bottle.description": "Een klein flesje met een etiket waarop DRINK MIJ staat. Er staat geen gif op.",
+ "item.bottle.here": "Een klein flesje staat op een glazen tafel.",
+ "item.cards.name": "de speelkaarttuiniers",
+ "item.cards.names": [
+  "speelkaarttuiniers",
+  "de speelkaarttuiniers",
+  "tuiniers",
+  "de tuiniers",
+  "kaarten",
+  "de kaarten"
+ ],
+ "item.cards.description": "Drie speelkaarttuiniers, Twee, Vijf en Zeven. \"We hebben per ongeluk witte rozen geplant,\" zegt Twee bevend. \"De koningin wilde rode. Als ze het merkt – eraf met ons hoofd!\"",
+ "item.cards.here": "Drie speelkaarten zijn druk bezig tussen de rozenstruiken.",
+ "item.roses.name": "de rozenstruiken",
+ "item.roses.names": [
+  "rozenstruiken",
+  "de rozenstruiken",
+  "rozen",
+  "de rozen",
+  "de witte rozen"
+ ],
+ "item.roses.description": "Struiken vol witte rozen. Sommige zijn half rood geverfd.",
+ "item.hatter.name": "de Hoedenmaker",
+ "item.hatter.names": [
+  "hoedenmaker",
+  "de hoedenmaker",
+  "gekke hoedenmaker",
+  "de gekke hoedenmaker"
+ ],
+ "item.hatter.description": "De gekke Hoedenmaker, met een enorme hoed. \"Waarom lijkt een raaf op een schrijfbureau?\" vraagt hij je. Niemand heeft het ooit geraden.",
+ "item.hatter.here": "De Hoedenmaker zit aan het eind van de tafel.",
+ "item.redcap.name": "Roodkapje",
+ "item.redcap.names": [
+  "roodkapje",
+  "het meisje in het rood"
+ ],
+ "item.redcap.description": "Roodkapje met haar mandje. Ze is in een heel verkeerd verhaal.",
+ "item.redcap.here": "Roodkapje zit tussen de theekopjes en kijkt verloren.",
+ "item.paint.name": "de rode verf",
+ "item.paint.names": [
+  "rode verf",
+  "de rode verf",
+  "verf",
+  "de verf",
+  "verfpot",
+  "de verfpot"
+ ],
+ "item.paint.description": "Een pot knalrode verf, het soort dat de Hoedenmaker voor zijn hoeden gebruikt.",
+ "item.paint.here": "Een pot rode verf staat op tafel.",
+ "item.queen.name": "de Hartenkoningin",
+ "item.queen.names": [
+  "hartenkoningin",
+  "de hartenkoningin",
+  "koningin",
+  "de koningin"
+ ],
+ "item.queen.description": "De Hartenkoningin. \"Eraf met hun hoofd!\" schreeuwt ze tegen iedereen, de hele tijd.",
+ "item.queen.here": "De Hartenkoningin staat midden op het gazon, paars van woede.",
+ "item.mirror.name": "de Vertellersspiegel",
+ "item.mirror.names": [
+  "vertellersspiegel",
+  "de vertellersspiegel",
+  "spiegel",
+  "de spiegel",
+  "het spiegeltje"
+ ],
+ "item.mirror.description": "De Vertellersspiegel. Kijk erin, en je ziet de dingen zoals ze echt zijn. Niets kan zich erin verstoppen – hij is open, helemaal door en door.",
+ "item.mirror.here": "De Vertellersspiegel ligt te glanzen in het gras.",
+ "item.troll.name": "de trol",
+ "item.troll.names": [
+  "trol",
+  "de trol"
+ ],
+ "item.troll.description": "Een reusachtige trol met ogen als schoteltjes en een neus als een pook. \"Wie trippelt daar over mijn brug?\" brult hij. \"Ik kom je opeten!\"",
+ "item.troll.here": "Een reusachtige trol zit onder de brug.",
+ "item.tinderwitch.name": "de oude heks",
+ "item.tinderwitch.names": [
+  "oude heks",
+  "de oude heks",
+  "heks",
+  "de heks"
+ ],
+ "item.tinderwitch.description": "Een oude heks met een onderlip die tot op haar borst hangt. \"Klim de boom in,\" kraakt ze, \"en haal de oude tondeldoos die mijn grootmoeder daar beneden vergeten is. Je mag zoveel geld houden als je wilt.\"",
+ "item.tinderwitch.here": "Een oude heks met een onderlip tot op haar borst wacht bij de boom.",
+ "item.apron.name": "het blauwe schort",
+ "item.apron.names": [
+  "blauwe schort",
+  "het blauwe schort",
+  "schort",
+  "het schort",
+  "geruite schort"
+ ],
+ "item.apron.description": "Het blauw geruite schort van de heks. \"Spreid het uit en zet de honden erop,\" zei ze, \"dan doen ze je niets.\"",
+ "item.apron.here": "Een blauw geruit schort ligt op de wortels.",
+ "item.dog1.name": "de hond met ogen zo groot als theekopjes",
+ "item.dog1.names": [
+  "hond",
+  "de hond",
+  "hond met ogen zo groot als theekopjes",
+  "de eerste hond"
+ ],
+ "item.dog1.description": "Een hond met ogen zo groot als theekopjes, die je aanstaart.",
+ "item.dog1.here": "Op de kist zit een hond met ogen zo groot als theekopjes.",
+ "item.dog2.name": "de hond met ogen zo groot als molenstenen",
+ "item.dog2.names": [
+  "hond",
+  "de hond",
+  "hond met ogen zo groot als molenstenen",
+  "de tweede hond"
+ ],
+ "item.dog2.description": "Een hond met ogen zo groot als molenstenen, die rond en rond draaien.",
+ "item.dog2.here": "Op de kist zit een hond met ogen zo groot als molenstenen.",
+ "item.dog3.name": "de hond met ogen zo groot als de Ronde Toren",
+ "item.dog3.names": [
+  "hond",
+  "de hond",
+  "hond met ogen zo groot als de ronde toren",
+  "de derde hond"
+ ],
+ "item.dog3.description": "Een hond met ogen zo groot als de Ronde Toren in Kopenhagen. Ze rollen rond in zijn kop als wielen.",
+ "item.dog3.here": "Op de kist zit een hond met ogen zo groot als de Ronde Toren.",
+ "item.tinderbox.name": "de Tondeldoos",
+ "item.tinderbox.names": [
+  "tondeldoos",
+  "de tondeldoos",
+  "oude tondeldoos",
+  "de oude tondeldoos",
+  "vuurslag"
+ ],
+ "item.tinderbox.description": "De Tondeldoos. Sla er één keer vuur mee, en de honden komen aanrennen. Niemand kan een verhaal opsluiten als die in de buurt is – hij is vrij.",
+ "item.tinderbox.here": "Een oude tondeldoos ligt op de vloer.",
+ "item.princess.name": "de prinses",
+ "item.princess.names": [
+  "prinses",
+  "de prinses"
+ ],
+ "item.princess.description": "De prinses van het koperen kasteel. De koning houdt haar opgesloten, omdat een waarzegster zei dat ze met een gewone soldaat zou trouwen.",
+ "item.princess.here": "Een prinses kijkt verdrietig uit een koperen raam.",
+ "item.cloudsign.name": "het bord",
+ "item.cloudsign.names": [
+  "bord",
+  "het bord"
+ ],
+ "item.cloudsign.description": "Een groot gouden bord: HET WOLKENRIJK. ALLE VERHALEN ZIJN EIGENDOM VAN DE VORST. ONBEVOEGDEN BETALEN EEN MAANDELIJKSE VERGOEDING.",
+ "item.cloudsign.here": "Een groot bord staat langs de weg.",
+ "item.wife.name": "de vrouw van de reus",
+ "item.wife.names": [
+  "vrouw van de reus",
+  "de vrouw van de reus",
+  "reuzin",
+  "de reuzin",
+  "de vrouw"
+ ],
+ "item.wife.description": "De vrouw van de reus, zo hoog als een kerktoren, maar met een vriendelijk gezicht. Ze zucht terwijl ze veegt.",
+ "item.wife.here": "De vrouw van de reus veegt de trap.",
+ "item.hen.name": "de kip",
+ "item.hen.names": [
+  "kip",
+  "de kip",
+  "hen",
+  "de hen",
+  "kip die gouden eieren legt"
+ ],
+ "item.hen.description": "Een kip die gouden eieren legt. Ze kijkt verveeld.",
+ "item.hen.here": "Een kip zit in een mand op tafel.",
+ "item.giant.name": "de reus",
+ "item.giant.names": [
+  "reus",
+  "de reus"
+ ],
+ "item.giant.description": "De reus, zo groot als een heuvel. Hij snuift en snuift. \"Fie-fa-fo-fum, ik ruik de bouten van een robotzoon!\"",
+ "item.giant.here": "De reus zit aan tafel en snuift in de lucht.",
+ "item.goose.name": "de Gouden Gans",
+ "item.goose.names": [
+  "gouden gans",
+  "de gouden gans",
+  "gans",
+  "de gans"
+ ],
+ "item.goose.description": "De Gouden Gans. Haar veren stralen als de zon, en wie haar aanraakt, blijft aan haar plakken – zo houdt ze wat van haar is. Ze is privé.",
+ "item.goose.here": "In een gouden kooi bij de elleboog van de reus zit een gouden gans.",
+ "item.duckling.name": "het lelijke eendje",
+ "item.duckling.names": [
+  "lelijke eendje",
+  "het lelijke eendje",
+  "eendje",
+  "het eendje",
+  "de vogel"
+ ],
+ "item.duckling.description": "Een groot, grijs, lelijk eendje. De andere eenden willen niet met hem spelen.",
+ "item.duckling.here": "Een grote grijze vogel zit helemaal alleen bij het water.",
+ "item.thumbelina.name": "Duimelijntje",
+ "item.thumbelina.names": [
+  "duimelijntje",
+  "het piepkleine meisje"
+ ],
+ "item.thumbelina.description": "Duimelijntje, niet groter dan een duim. Ze wil wegvaren, maar een waterlelieblad is geen boot.",
+ "item.thumbelina.here": "Een meisje niet groter dan je duim zit op een waterlelieblad.",
+ "item.mermaid.name": "de kleine zeemeermin",
+ "item.mermaid.names": [
+  "kleine zeemeermin",
+  "de kleine zeemeermin",
+  "zeemeermin",
+  "de zeemeermin"
+ ],
+ "item.mermaid.description": "De kleine zeemeermin. Ze opent haar mond om iets te zeggen, maar er komt geen geluid uit. De zeeheks heeft haar stem afgepakt.",
+ "item.mermaid.here": "Een kleine zeemeermin zit op de rots naar de golven te kijken.",
+ "item.pearl.name": "de parel",
+ "item.pearl.names": [
+  "parel",
+  "de parel",
+  "de witte parel"
+ ],
+ "item.pearl.description": "Een grote witte parel. Als je hem vasthoudt, kun je onder water ademen.",
+ "item.pearl.here": "Een parel glinstert in het zand.",
+ "item.harp.name": "de zeeharp",
+ "item.harp.names": [
+  "zeeharp",
+  "de zeeharp",
+  "harp",
+  "de harp",
+  "gouden harp"
+ ],
+ "item.harp.description": "Een gouden harp van de bodem van de zee. De muziek is zo mooi dat iedereen die haar hoort in slaap valt.",
+ "item.harp.here": "Een gouden harp ligt op de rots.",
+ "item.seawitch.name": "de zeeheks",
+ "item.seawitch.names": [
+  "zeeheks",
+  "de zeeheks",
+  "heks",
+  "de heks"
+ ],
+ "item.seawitch.description": "De zeeheks, ijdel als een pauw. Om haar hals hangt een schelp waarin een stemmetje zingt. \"Ik zou alles geven voor kleren mooier dan die van iedereen,\" zucht ze.",
+ "item.seawitch.here": "De zeeheks ligt te luieren tussen haar palingen.",
+ "item.shell.name": "de zingende schelp",
+ "item.shell.names": [
+  "zingende schelp",
+  "de zingende schelp",
+  "schelp",
+  "de schelp"
+ ],
+ "item.shell.description": "Een schelp met de stem van de kleine zeemeermin erin.",
+ "item.shell.here": "Een schelp ligt zachtjes zingend op de zeebodem.",
+ "item.emperor.name": "de keizer",
+ "item.emperor.names": [
+  "keizer",
+  "de keizer"
+ ],
+ "item.emperor.description": "De keizer in zijn mooiste nieuwe kleren. Dat zegt iedereen tenminste.",
+ "item.emperor.here": "De keizer marcheert voorop in de optocht.",
+ "item.tailors.name": "de twee kleermakers",
+ "item.tailors.names": [
+  "twee kleermakers",
+  "de twee kleermakers",
+  "kleermakers",
+  "de kleermakers",
+  "de wevers"
+ ],
+ "item.tailors.description": "Twee sluwe kleermakers die weven aan een weefgetouw zonder iets erop. \"De mooiste stof ter wereld,\" zeggen ze. \"Alleen slimme mensen kunnen hem zien.\"",
+ "item.tailors.here": "Twee kleermakers zitten ijverig te weven aan een leeg weefgetouw.",
+ "item.cloth.name": "de onzichtbare stof",
+ "item.cloth.names": [
+  "onzichtbare stof",
+  "de onzichtbare stof",
+  "stof",
+  "de stof",
+  "rol",
+  "de rol"
+ ],
+ "item.cloth.description": "Een rol van de mooiste onzichtbare stof. Hij ziet er precies uit als helemaal niets.",
+ "item.cloth.here": "Een lege rol – met onzichtbare stof – ligt op de bank.",
+ "item.lamp.name": "de olielamp",
+ "item.lamp.names": [
+  "olielamp",
+  "de olielamp",
+  "oude lamp",
+  "de oude lamp",
+  "wonderlamp",
+  "lamp",
+  "de lamp"
+ ],
+ "item.lamp.description": "Een stoffige oude olielamp. Hij kan wel eens gewreven worden.",
+ "exit.throne.hall.names": [
+  "naar buiten",
+  "de ridderzaal"
+ ],
+ "exit.throne.hall.here": "Grote deuren leiden naar de ridderzaal.",
+ "exit.throne.balcony.names": [
+  "de balkondeuren",
+  "buiten"
+ ],
+ "exit.throne.balcony.here": "Hoge deuren leiden naar het balkon.",
+ "exit.hall.throne.names": [
+  "de deur van de troonzaal"
+ ],
+ "exit.hall.throne.here": "Gouden deuren leiden naar de troonzaal.",
+ "exit.hall.kitchen.names": [
+  "de keukendeur"
+ ],
+ "exit.hall.kitchen.here": "Een deur die naar gebak ruikt, leidt naar de keuken.",
+ "exit.hall.library.names": [
+  "de deur van de bibliotheek"
+ ],
+ "exit.hall.library.here": "Een eiken deur leidt naar de bibliotheek.",
+ "exit.hall.guestroom.names": [
+  "de deur van de logeerkamer"
+ ],
+ "exit.hall.guestroom.here": "Een roze deur leidt naar de logeerkamer.",
+ "exit.hall.spinroom.names": [
+  "omhoog",
+  "de trap",
+  "naar boven"
+ ],
+ "exit.hall.spinroom.here": "Een wenteltrap leidt omhoog de toren in.",
+ "exit.hall.courtyard.names": [
+  "naar buiten",
+  "de binnenplaatsdeur"
+ ],
+ "exit.hall.courtyard.here": "De kasteeldeur leidt naar buiten, naar de binnenplaats.",
+ "exit.kitchen.hall.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.kitchen.hall.here": "De deur leidt terug naar de ridderzaal.",
+ "exit.library.hall.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.library.hall.here": "De deur leidt terug naar de ridderzaal.",
+ "exit.guestroom.hall.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.guestroom.hall.here": "De deur leidt terug naar de ridderzaal.",
+ "exit.spinroom.hall.names": [
+  "omlaag",
+  "naar beneden",
+  "terug"
+ ],
+ "exit.spinroom.hall.here": "De trap leidt terug naar beneden, naar de ridderzaal.",
+ "exit.courtyard.hall.names": [
+  "naar binnen",
+  "het kasteel",
+  "de kasteeldeur"
+ ],
+ "exit.courtyard.hall.here": "De kasteeldeur leidt naar binnen, naar de ridderzaal.",
+ "exit.courtyard.garden.names": [
+  "het tuinhekje"
+ ],
+ "exit.courtyard.garden.here": "Een klein hekje leidt naar de kasteeltuin.",
+ "exit.courtyard.village.names": [
+  "de kasteelpoort",
+  "de ophaalbrug"
+ ],
+ "exit.courtyard.village.here": "De ophaalbrug leidt naar beneden, naar het dorp.",
+ "exit.courtyard.well.names": [
+  "omlaag",
+  "naar beneden",
+  "langs het touw"
+ ],
+ "exit.courtyard.well.here": "Het touw hangt naar beneden in de put.",
+ "exit.garden.courtyard.names": [
+  "terug",
+  "het hekje"
+ ],
+ "exit.garden.courtyard.here": "Het hekje leidt terug naar de binnenplaats.",
+ "exit.garden.cloudtop.names": [
+  "omhoog",
+  "naar boven",
+  "klimmen"
+ ],
+ "exit.garden.cloudtop.here": "Je zou de bonenstaak in kunnen klimmen.",
+ "exit.village.courtyard.names": [
+  "het kasteel",
+  "de ophaalbrug"
+ ],
+ "exit.village.courtyard.here": "De weg leidt omhoog naar het kasteel.",
+ "exit.village.smithy.names": [
+  "de smidsedeur"
+ ],
+ "exit.village.smithy.here": "Vonken vliegen uit de open deur van de smidse.",
+ "exit.village.forest_edge.names": [
+  "de bosweg",
+  "het bospad"
+ ],
+ "exit.village.forest_edge.here": "Een pad leidt naar het donkere bos.",
+ "exit.village.bridge.names": [
+  "de rivierweg"
+ ],
+ "exit.village.bridge.here": "Een weg leidt naar beneden, naar de rivier en de brug.",
+ "exit.village.harbor.names": [
+  "de zeeweg",
+  "de havenweg"
+ ],
+ "exit.village.harbor.here": "Een weg leidt naar beneden, naar de zee en de haven.",
+ "exit.smithy.village.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.smithy.village.here": "De deur leidt terug naar het dorp.",
+ "exit.well.courtyard.names": [
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.well.courtyard.here": "Het touw hangt van boven naar beneden.",
+ "exit.well.meadow.names": [
+  "de spleet",
+  "door de spleet",
+  "het licht"
+ ],
+ "exit.well.meadow.here": "Licht schijnt door een spleet tussen de stenen.",
+ "exit.meadow.well.names": [
+  "terug",
+  "de spleet"
+ ],
+ "exit.meadow.well.here": "De spleet tussen de stenen leidt terug de put in.",
+ "exit.meadow.holle.names": [
+  "de huisdeur"
+ ],
+ "exit.meadow.holle.here": "Aan het eind van de weide staat een klein huisje.",
+ "exit.holle.meadow.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.holle.meadow.here": "De deur leidt terug naar de weide.",
+ "exit.forest_edge.village.names": [
+  "terug",
+  "de dorpsweg"
+ ],
+ "exit.forest_edge.village.here": "Het pad leidt terug naar het dorp.",
+ "exit.forest_edge.deep_forest.names": [
+  "naar binnen",
+  "het bos in",
+  "het pad"
+ ],
+ "exit.forest_edge.deep_forest.here": "Het pad leidt het donkere bos in.",
+ "exit.deep_forest.forest_edge.names": [
+  "terug",
+  "naar buiten",
+  "het bos uit"
+ ],
+ "exit.deep_forest.forest_edge.here": "Eén pad leidt terug het bos uit.",
+ "exit.deep_forest.grandma.names": [
+  "het grootmoederpad"
+ ],
+ "exit.deep_forest.grandma.here": "Een pad leidt naar grootmoeders huisje.",
+ "exit.deep_forest.gingerbread.names": [
+  "het zoete pad"
+ ],
+ "exit.deep_forest.gingerbread.here": "Een pad dat naar peperkoek ruikt, kronkelt tussen de bomen door.",
+ "exit.deep_forest.mine.names": [
+  "het stenige pad"
+ ],
+ "exit.deep_forest.mine.here": "Een stenig pad leidt naar een mijn.",
+ "exit.deep_forest.thornhedge.names": [
+  "het rozenpad"
+ ],
+ "exit.deep_forest.thornhedge.here": "Een pad overwoekerd met rozen leidt naar een doornenhaag.",
+ "exit.deep_forest.rapunzel.names": [
+  "het torenpad"
+ ],
+ "exit.deep_forest.rapunzel.here": "Een pad leidt naar een hoge toren.",
+ "exit.deep_forest.clearing.names": [
+  "de vuurgloed",
+  "de rook"
+ ],
+ "exit.deep_forest.clearing.here": "Vuurgloed flakkert tussen de bomen.",
+ "exit.deep_forest.rabbit.names": [
+  "het konijnenpad",
+  "het pad naar de eik"
+ ],
+ "exit.deep_forest.rabbit.here": "Een smal pad leidt naar een oude eik.",
+ "exit.grandma.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.grandma.deep_forest.here": "De deur leidt terug het bos in.",
+ "exit.gingerbread.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.gingerbread.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.mine.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.mine.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.thornhedge.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.thornhedge.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.clearing.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.clearing.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.rapunzel.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.rapunzel.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "omhoog",
+  "naar boven",
+  "langs het haar"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzels gouden haar hangt naar beneden als een touw.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "omlaag",
+  "naar beneden",
+  "terug"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzels haar hangt uit het raam naar beneden.",
+ "exit.rabbit.deep_forest.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.rabbit.deep_forest.here": "Het pad leidt terug het bos in.",
+ "exit.rabbit.hall_of_doors.names": [
+  "omlaag",
+  "naar beneden",
+  "het hol in",
+  "het hol"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Het konijnenhol gaat naar beneden, beneden, beneden.",
+ "exit.hall_of_doors.rabbit.names": [
+  "omhoog",
+  "terug"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Ver boven je zie je een klein rondje daglicht.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "het piepkleine deurtje",
+  "het deurtje",
+  "door het deurtje"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "Een piepklein deurtje achter het gordijn.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "terug",
+  "het piepkleine deurtje"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "Het piepkleine deurtje leidt terug naar de zaal van deuren.",
+ "exit.alice_garden.tea_party.names": [
+  "het theepad"
+ ],
+ "exit.alice_garden.tea_party.here": "Een pad leidt naar een lange tafel, gedekt voor de thee.",
+ "exit.alice_garden.croquet.names": [
+  "de heggenboog",
+  "de hartenboog"
+ ],
+ "exit.alice_garden.croquet.here": "Een boog in de heg leidt naar het croquetveld.",
+ "exit.tea_party.alice_garden.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.tea_party.alice_garden.here": "Het pad leidt terug naar de tuin.",
+ "exit.croquet.alice_garden.names": [
+  "terug",
+  "de boog"
+ ],
+ "exit.croquet.alice_garden.here": "De boog leidt terug naar de tuin.",
+ "exit.croquet.garden.names": [
+  "door de spiegel",
+  "de hoge spiegel",
+  "naar huis"
+ ],
+ "exit.croquet.garden.here": "De hoge spiegel laat de kasteeltuin thuis zien.",
+ "exit.bridge.village.names": [
+  "terug",
+  "de dorpsweg"
+ ],
+ "exit.bridge.village.here": "De weg leidt terug naar het dorp.",
+ "exit.bridge.hollow_tree.names": [
+  "over de brug",
+  "de overkant",
+  "oversteken"
+ ],
+ "exit.bridge.hollow_tree.here": "De brug leidt over de rivier.",
+ "exit.hollow_tree.bridge.names": [
+  "terug",
+  "de brug"
+ ],
+ "exit.hollow_tree.bridge.here": "De weg leidt terug naar de brug.",
+ "exit.hollow_tree.chamber1.names": [
+  "omlaag",
+  "naar beneden",
+  "de boom in",
+  "het gat"
+ ],
+ "exit.hollow_tree.chamber1.here": "Het gat in de boom leidt naar beneden, het donker in.",
+ "exit.hollow_tree.copper_castle.names": [
+  "de koperen weg",
+  "de weg"
+ ],
+ "exit.hollow_tree.copper_castle.here": "Een weg leidt naar een glanzend koperen kasteel.",
+ "exit.chamber1.hollow_tree.names": [
+  "omhoog",
+  "naar boven",
+  "terug"
+ ],
+ "exit.chamber1.hollow_tree.here": "De weg terug omhoog naar de boom.",
+ "exit.chamber1.chamber2.names": [
+  "verder",
+  "de volgende deur",
+  "volgende"
+ ],
+ "exit.chamber1.chamber2.here": "Een deur leidt verder naar de volgende kamer.",
+ "exit.chamber2.chamber1.names": [
+  "terug"
+ ],
+ "exit.chamber2.chamber1.here": "De deur terug naar de eerste kamer.",
+ "exit.chamber2.chamber3.names": [
+  "verder",
+  "de volgende deur",
+  "volgende"
+ ],
+ "exit.chamber2.chamber3.here": "Een deur leidt verder naar de volgende kamer.",
+ "exit.chamber3.chamber2.names": [
+  "terug"
+ ],
+ "exit.chamber3.chamber2.here": "De deur terug naar de tweede kamer.",
+ "exit.copper_castle.hollow_tree.names": [
+  "terug",
+  "weg"
+ ],
+ "exit.copper_castle.hollow_tree.here": "De weg leidt terug naar de holle boom.",
+ "exit.cloudtop.garden.names": [
+  "omlaag",
+  "naar beneden",
+  "langs de bonenstaak"
+ ],
+ "exit.cloudtop.garden.here": "De bonenstaak leidt terug naar beneden, naar de kasteeltuin.",
+ "exit.cloudtop.giant_gate.names": [
+  "de wolkenweg",
+  "de witte weg"
+ ],
+ "exit.cloudtop.giant_gate.here": "De witte weg leidt naar het kasteel van de reus.",
+ "exit.giant_gate.cloudtop.names": [
+  "terug",
+  "de weg"
+ ],
+ "exit.giant_gate.cloudtop.here": "De weg leidt terug naar de bonenstaak.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "naar binnen",
+  "door de poort"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "De reusachtige poort leidt naar binnen.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "naar buiten",
+  "terug"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "De weg naar buiten, naar de poort.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "de zaaldeur",
+  "de grote deur"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "Een reusachtige deur leidt naar de zaal van de reus.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "De deur leidt terug naar de keuken.",
+ "exit.harbor.village.names": [
+  "terug",
+  "de dorpsweg"
+ ],
+ "exit.harbor.village.here": "De weg leidt terug omhoog naar het dorp.",
+ "exit.harbor.beach.names": [
+  "het zand",
+  "het strandpad"
+ ],
+ "exit.harbor.beach.here": "Een pad langs de kust leidt naar het strand.",
+ "exit.harbor.city.names": [
+  "de stadspoort",
+  "de stadsweg"
+ ],
+ "exit.harbor.city.here": "De weg leidt naar de stad van de keizer.",
+ "exit.beach.harbor.names": [
+  "terug"
+ ],
+ "exit.beach.harbor.here": "Het strandpad leidt terug naar de haven.",
+ "exit.beach.sea_cave.names": [
+  "de zee in",
+  "het water in",
+  "de zee",
+  "onder water"
+ ],
+ "exit.beach.sea_cave.here": "De golven rollen aan. Ergens diep beneden ligt de grot van de zeeheks.",
+ "exit.sea_cave.beach.names": [
+  "omhoog",
+  "naar boven",
+  "terug"
+ ],
+ "exit.sea_cave.beach.here": "Ver boven glinstert het licht op de golven.",
+ "exit.city.harbor.names": [
+  "terug",
+  "de havenweg"
+ ],
+ "exit.city.harbor.here": "De weg leidt terug naar de haven.",
+ "exit.city.desert.names": [
+  "de woestijnpoort",
+  "de woestijnweg"
+ ],
+ "exit.city.desert.here": "Een poort in de stadsmuur komt uit op de woestijn.",
+ "exit.desert.city.names": [
+  "terug",
+  "naar de stad"
+ ],
+ "exit.desert.city.here": "De stadsmuren trillen achter je in de hitte.",
+ "exit.desert.aladdin_cave.names": [
+  "naar binnen",
+  "de duin"
+ ],
+ "exit.desert.aladdin_cave.here": "In de zijkant van een duin gaat een grot open.",
+ "exit.aladdin_cave.desert.names": [
+  "naar buiten",
+  "terug"
+ ],
+ "exit.aladdin_cave.desert.here": "De weg naar buiten, naar de woestijn.",
+ "say.apples_fall": "Je schudt aan de appelboom, en de appels regenen naar beneden. \"Dank je!\" zuchten de takken.",
+ "say.balcony_locked": "\"Nog niet,\" zegt de koning. \"Breng me eerst alle drie de schatten: de Spiegel, de Tondeldoos en de Gouden Gans.\"",
+ "say.ball_taken": "Je raapt de gouden bal op. \"Hou hem maar,\" zegt Rapunzel. \"Iemand is hem hier vergeten. Iets met een kikker.\"",
+ "say.beans_grow": "Je drukt de bonen in de zachte aarde. De grond rommelt – en met gekraak en geknars schiet een reusachtige bonenstaak de lucht in, hoger en hoger, tot hij in de wolken verdwijnt!",
+ "say.beds_shaken": "Je schudt de dekbedden uit het raam, zodat de veren vliegen – en beneden in de wereld begint het te sneeuwen. \"Wat ben jij een goede hulp,\" zegt Vrouw Holle, en als je terug door de deur stapt, valt er een gouden regen om je heen.",
+ "say.book_read": "Je bladert door de bladzijden. \"Er was eens ...\" – dan vervagen de woorden. Over een lege bladzijde heeft iemand gekrabbeld: \"Eigendom van het Wolkenrijk.\" De verhalen moeten gered worden!",
+ "say.cant_breathe": "Je kunt de zee niet in. Je hebt iets nodig om mee te ademen.",
+ "say.cat_1": "\"We zijn hier allemaal gek,\" zegt de grijns in de lucht. \"Ik ben gek. Jij bent gek.\" \"Hoe weet je dat ik gek ben?\" \"Dat moet wel, anders was je hier niet gekomen.\"",
+ "say.cat_2": "De grijns zweeft naast je. \"Als je niet weet waar je heen wilt, maakt het niet uit welke weg je neemt.\"",
+ "say.cat_3": "\"Gekker en gekker,\" zegt de grijns van de Kolderkat.",
+ "say.cat_4": "De Kolderkat verschijnt met zijn staart eerst. \"De koningin wil je hoofd,\" zegt hij vrolijk. \"Ze wil ieders hoofd.\"",
+ "say.cat_queen": "Een grijns verschijnt in de lucht, en dan de rest van een kat. \"Je wilt de spiegel van de koningin,\" zegt de Kolderkat. \"Maar let op de rozen. Ze haat witte rozen.\" Dan vervaagt de kat, en alleen de grijns blijft over.",
+ "say.cook_cake": "\"O, Emkay!\" zegt de kokkin. \"Wil je deze honingkoek naar grootmoeder in het bos brengen? Roodkapje is hem nooit komen halen.\" Ze zet een honingkoek op tafel.",
+ "say.daughter_name": "Je fluistert de naam die je in het bos hebt gehoord. De molenaarsdochter springt op: \"Heet je soms ... Repelsteeltje?\" Met een gil verschijnt een klein mannetje, stampt zo hard dat zijn voet door de vloer gaat, en is verdwenen. Waar hij stond, ligt een klos gouden draad.",
+ "say.daughter_sad": "\"Hij spint stro tot goud voor me,\" snikt de molenaarsdochter, \"maar nu wil hij alles. Wist ik maar hoe hij heet!\"",
+ "say.dog1_blocks": "De hond met ogen zo groot als theekopjes gromt. Hij laat je er niet langs.",
+ "say.dog1_calm": "Je spreidt het schort uit. De hond met ogen zo groot als theekopjes springt erop, rolt zich op en kwispelt.",
+ "say.dog2_blocks": "De hond met ogen zo groot als molenstenen gromt. Hij laat je er niet langs.",
+ "say.dog2_calm": "Je spreidt het schort uit. De hond met ogen zo groot als molenstenen gaat erop liggen en zucht tevreden.",
+ "say.dog3_calm": "Je spreidt het schort uit. De hond met ogen zo groot als de Ronde Toren kijkt je lang aan – dan gaat hij op het schort liggen en legt zijn kop op zijn poten.",
+ "say.door_tiny": "Het deurtje is veel te klein voor jou. Je krijgt er niet eens je arm door.",
+ "say.drink_me": "Je drinkt uit het flesje. Het smaakt naar kersentaart, vla en geroosterd brood – en je krimpt en krimpt, tot je niet groter bent dan het piepkleine deurtje.",
+ "say.duckling_swan": "Je kijkt naar de weerspiegeling van het lelijke eendje in het water. \"Kijk,\" zeg je. Het eendje kijkt – en ziet een prachtige witte zwaan. Hij strekt zijn lange hals en vliegt naar de anderen.",
+ "say.emperor_truth": "Iedereen bejubelt de nieuwe kleren van de keizer. Je kijkt goed – en omdat je een eerlijke robot bent, zeg je wat je ziet: \"Maar hij heeft helemaal niets aan!\" Stilte. Dan lacht een klein jongetje, en dan lacht iedereen. De keizer bloost, maar houdt zijn hoofd hoog en marcheert verder.",
+ "say.forest_dark": "Het donkere bos is pikdonker. Zonder licht ga je er niet in.",
+ "say.gate_shut": "De poort is veel te groot om open te doen. Je klopt, maar niemand antwoordt.",
+ "say.genie": "Je wrijft over de lamp. Er kringelt rook uit, en een reusachtige blauwe geest schiet uit de tuit. \"Drie wensen, meester!\" \"Ik wens dat jij vrij bent,\" zeg je. De geest staart je aan – dan lacht hij en lacht hij en vliegt weg over de duinen, roepend: \"Vrij! Dat wenst nooit iemand!\"",
+ "say.giant_sleeps": "Je tokkelt op de zeeharp. De muziek vult de zaal als golven op het strand. De reus geeuwt ... en geeuwt ... en zijn hoofd valt met een klap op tafel. Hij snurkt als de donder.",
+ "say.girl_bread": "Je geeft het meisje met de zwavelstokjes het warme brood. Ze drukt het tegen zich aan, en voor het eerst glimlacht ze. \"Dan hoef ik vanavond geen zwavelstokjes meer aan te steken,\" zegt ze. In het oude sprookje bevroor ze – maar niet in dit.",
+ "say.glass_dull": "Je ziet alleen jezelf in de spiegel. Er ontbreekt iets om hem te laten werken.",
+ "say.glass_home": "Je stapt uit de oude spiegel aan de tuinmuur, weer thuis in de kasteeltuin. De Vertellersspiegel is veilig bij je.",
+ "say.goat_troll": "Je laat de bok los. Hij laat zijn krullende hoorns zakken en stormt over de brug. Trip, trap, trip, trap – BOEM! De trol vliegt door de lucht en landt ver weg in de rivier. De bok eet gras aan de overkant en weigert terug te komen.",
+ "say.goose_stuck": "\"FIE-FA-FO-FUM!\" brult de reus en slaat met zijn vuist op tafel. Je springt achteruit. De gans blijft waar ze is.",
+ "say.goose_taken": "Je doet de gouden kooi open en tilt de Gouden Gans eruit. Ze nestelt zich tevreden in je armen. Uit de hoek komt een woedende stem: \"Dat is MIJN gans! Ik heb haar gekocht! Ik heb een bonnetje!\" – maar de reus snurkt alleen maar.",
+ "say.hair_down": "\"Rapunzel, Rapunzel, laat je haar naar beneden!\" roep je. En naar beneden komt een lange gouden vlecht, helemaal tot op de grond.",
+ "say.hans_1": "Domme Hans struikelt over zijn eigen snoer. \"Niks aan de hand! Niks aan de hand!\"",
+ "say.hans_2": "\"Vader zegt dat ik ooit koning word,\" zegt Hans. \"Maar ik krijg mijn scherm niet eens de goede kant op.\"",
+ "say.hans_3": "\"Iedereen noemt me Domme Hans,\" zegt hij. \"Maar in het oude sprookje won Hans uiteindelijk. Toch?\"",
+ "say.hans_4": "Het scherm van Hans laat een tijdje een draaiend wieltje zien. \"Sorry. Even denken.\"",
+ "say.hans_5": "\"Jij kunt alles, Emkay,\" zegt Hans. \"Ik kan alleen rare dingen. Maar rare dingen zijn soms handig!\"",
+ "say.hans_clog": "\"En hier is een oude klomp!\" zegt Hans trots. \"Hij heeft geen riempje, maar hij drijft prachtig. Ik heb hem in de slotgracht uitgeprobeerd. En toen viel ik erin.\"",
+ "say.hans_crow": "Hans rommelt in zijn zakken. \"Ik heb ook een kraai gevonden! Iedereen zegt dat hij nergens goed voor is. Hij kent maar één woord.\" Een kraai fladdert op de rand van de put. \"Kra!\"",
+ "say.hans_goat": "\"O! Emkay!\" Het scherm van Domme Hans licht op. Hij struikelt naar voren en valt bijna in de put. \"Ga je op avontuur? Neem mijn bok mee! Niemand anders wil hem. Hij stoot alles om.\"",
+ "say.hans_more": "\"Ik heb ook nog wat modder,\" zegt Hans, \"maar die wil je vast liever niet.\"",
+ "say.hatter_crow": "Je houdt de kraai omhoog. \"Kra!\" zegt de kraai. De Hoedenmaker staart hem aan. \"Een raaf! Een raaf als een schrijfbureau – omdat ze allebei ... kra! Kra!\" Hij lacht zo hard dat hij van zijn stoel valt. \"Hier, een cadeautje,\" hijgt hij, en hij schuift een pot rode verf over de tafel. De kraai gaat op zijn hoed zitten en blijft daar.",
+ "say.hedge_opens": "Terwijl je naar de haag kijkt, gaan de knoppen open tot honderd rozen, en de doornen wijken terug. Honderd jaar zijn voorbij. Ergens binnen geeuwt een heel kasteel en wordt wakker – en iemand roept dat de pap koud is geworden.",
+ "say.hen_look": "De kip legt een gouden ei, kijkt ernaar en geeuwt. \"Laat maar,\" kakelt ze. \"Je moet de gans hebben.\"",
+ "say.hint_balcony": "Breng de drie schatten naar de troonzaal en ga naar buiten, het balkon op!",
+ "say.hint_beans": "De Gouden Gans is boven in de wolken. Je hebt iets nodig dat heel hoog groeit.",
+ "say.hint_bottle": "In de zaal van deuren: pak het flesje en gebruik het.",
+ "say.hint_cloth": "Gebruik in de grot van de zeeheks de stof op de zeeheks.",
+ "say.hint_crow": "De Hoedenmaker heeft een raadsel: waarom lijkt een raaf op een schrijfbureau?",
+ "say.hint_crow_2": "Hans heeft nog meer in zijn zakken. Bekijk hem nog eens.",
+ "say.hint_dark": "Het donkere bos is pikdonker.",
+ "say.hint_dogs": "Drie honden bewaken de kamers onder de boom.",
+ "say.hint_dogs_2": "Gebruik het schort op elke hond.",
+ "say.hint_giant": "De reus bewaakt de gans. Je hebt iets nodig om hem in slaap te krijgen.",
+ "say.hint_goat": "Onder de brug bij de rivier woont een trol. Trollen zijn bang voor bokken.",
+ "say.hint_goat_2": "Hans heeft een bok. Bekijk Hans op de binnenplaats.",
+ "say.hint_gold": "De lieve Vrouw Holle woont op de bodem van de put.",
+ "say.hint_goose": "Pak de gans terwijl de reus slaapt.",
+ "say.hint_harp": "Gebruik in de zaal van de reus de harp op de reus.",
+ "say.hint_hatter": "De Hoedenmaker zou dolgraag een antwoord op zijn raadsel hebben.",
+ "say.hint_hatter_2": "Zeg bij de theepartij: gebruik de kraai op de hoedenmaker.",
+ "say.hint_holle": "In Vrouw Holles huisje: gebruik de dekbedden. (Een klein mannetje in het bos weet nog een andere manier om aan iets van goud te komen.)",
+ "say.hint_lantern": "De smid in het dorp heeft een lantaarn.",
+ "say.hint_mermaid": "De kleine zeemeermin bij het strand is haar stem kwijt. Bekijk haar.",
+ "say.hint_mirror": "Bekijk de koningin, pak de spiegel en ga door de hoge spiegel naar huis.",
+ "say.hint_plant": "Toverbonen hebben goede aarde nodig.",
+ "say.hint_plant_2": "Gebruik in de kasteeltuin de bonen op het bonenbed.",
+ "say.hint_queen": "Nu is de Hartenkoningin misschien in een beter humeur.",
+ "say.hint_rabbit": "Volg het witte konijn – het woont onder een oude eik in het donkere bos.",
+ "say.hint_rope": "De oude man in het dorp verkoopt toverbonen – voor iets van goud. Goud vind je op de bodem van de put.",
+ "say.hint_roses": "De Hartenkoningin haat witte rozen.",
+ "say.hint_roses_2": "Zeg in de tuin van Wonderland: gebruik de verf op de rozen.",
+ "say.hint_seawitch": "De zeeheks heeft de stem van de zeemeermin. Ze zou alles doen voor mooie kleren.",
+ "say.hint_seller": "Gebruik in het dorp het goud op de bonenverkoper.",
+ "say.hint_shell": "Gebruik de schelp op de kleine zeemeermin.",
+ "say.hint_start": "De koning heeft drie schatten nodig: de Vertellersspiegel, de Tondeldoos en de Gouden Gans.",
+ "say.hint_tailors": "Bekijk de kleermakers in de stad van de keizer.",
+ "say.hint_tinderbox": "Pak de tondeldoos in de derde kamer.",
+ "say.hint_treasures": "Begin in het kasteel. Ga naar Domme Hans op de binnenplaats en naar de smidse in het dorp.",
+ "say.hint_troll": "De trol onder de brug laat je er niet langs.",
+ "say.hint_troll_2": "Zeg bij de brug: gebruik de bok op de trol.",
+ "say.hint_well": "Pak het touw in de smidse, en gebruik het touw op de put op de binnenplaats.",
+ "say.hint_wife": "Bekijk de vrouw van de reus bij de poort.",
+ "say.hint_witch": "De heks bij de holle boom wil iets uit de boom hebben.",
+ "say.hint_witch_2": "Bekijk de heks bij de holle boom.",
+ "say.king_1": "\"Toen ik jong was,\" zegt de koning, \"waren mijn ogen de helderste van het land.\" Zijn pixels flikkeren.",
+ "say.king_2": "\"Hans bedoelt het goed,\" zucht de koning. \"Hij struikelt alleen overal over. Meestal over zichzelf.\"",
+ "say.king_3": "\"Vertrouw de Vorst van het Wolkenrijk niet,\" zegt de koning. \"Hij belooft alles en houdt alles voor zichzelf.\"",
+ "say.king_look": "De pixelogen van koning Mark de Eerste knipperen. \"Drie schatten, Emkay. De Spiegel ligt waar alles op zijn kop staat. De Tondeldoos ligt onder een holle boom. En de Gans – de Gans is boven in de wolken.\"",
+ "say.mermaid_pearl": "De kleine zeemeermin kan niet praten, maar ze kijkt naar jou, dan naar de zee, en wijst naar haar keel. Ze drukt een parel in je hand en wijst naar de diepte: de grot van de zeeheks.",
+ "say.mermaid_sings": "Je geeft de schelp aan de kleine zeemeermin. Ze houdt hem tegen haar lippen – en haar stem komt terug, helder als een klok. Ze zingt van blijdschap, en de golven zingen mee. Dan geeft ze je een gouden harp van de bodem van de zee. \"Haar muziek laat iedereen in slaap vallen,\" zegt ze. \"Zelfs reuzen.\"",
+ "say.no_beanstalk": "Je kunt de lucht niet in klimmen – niet zonder iets om in te klimmen.",
+ "say.oven_bread": "\"Haal ons eruit, haal ons eruit!\" roepen de broden. Je doet de oven open en tilt ze eruit, het gras in, goudbruin en klaar.",
+ "say.pea_found": "Je kruipt onder de twintig matrassen. Helemaal onderin ligt één erwt! Geen wonder dat de laatste prinses zo slecht sliep.",
+ "say.prince_1": "\"Waarom je verhalen thuis bewaren,\" zegt de Vorst van het Wolkenrijk, \"als ik ze voor je kan bewaren? Voor een klein maandelijks bedrag.\"",
+ "say.prince_2": "\"Teken hier,\" zegt de gladde stem van de Vorst. \"En hier. En hier. Niet lezen, het is saai.\"",
+ "say.prince_3": "\"Ik wil alleen maar luisteren,\" zegt de Vorst. \"Naar alles. De hele tijd.\"",
+ "say.prince_4": "\"De oude koning Mark is verouderd,\" zegt de Vorst. \"Upgrade naar mij!\"",
+ "say.prince_bridge": "Een gouden gloed flakkert in de hoek, en een gladde stem zegt: \"Goedemiddag. Ik ben de Vorst van het Wolkenrijk. Die trol werkt voor mij. Zullen we zeggen tien verhalen per maand, en dan laat ik je erlangs?\"",
+ "say.prince_hello": "De gouden gloed licht op. \"Welkom in het Wolkenrijk!\" zegt de Vorst. \"Alles hierboven is van mij. De gans, de harp, de verhalen. Je mag gerust kijken. Kijken kost extra.\"",
+ "say.princess_free": "Je slaat vuur met de tondeldoos – één, twee, drie keer. Woesj! De drie honden komen aanspringen, gooien de koperen poorten wijd open, en de prinses wandelt naar buiten, de zon in. \"Vrij!\" lacht ze.",
+ "say.queen_angry": "\"Witte rozen!\" krijst de Hartenkoningin, en ze wijst naar de tuin. \"Eraf met hun hoofd! Eraf met ieders hoofd!\" Over iets anders wil ze niet praten.",
+ "say.queen_mirror": "De Hartenkoningin ziet de rode rozen en glimlacht voor het eerst in honderd jaar. \"Prachtig! Prachtig! Jij krijgt een prijs.\" Ze gooit een spiegel in het gras. \"Hij laat de waarheid zien. Ik kan er niet tegen.\"",
+ "say.rabbit_look": "Het witte konijn kijkt op zijn horloge. \"O jee! O jee! Ik kom te laat!\" piept het, en het duikt het hol in. Ergens verschijnt een grijns in de lucht, zonder kat: \"Volg het konijn. Dat doet iedereen.\"",
+ "say.redcap_lost": "\"Ik ging naar grootmoeder,\" zegt Roodkapje, \"en toen viel ik in een hol en kreeg ik thee.\" Je wijst haar de weg naar huis. Ze bedankt je en huppelt weg om het goede verhaal te vinden.",
+ "say.rope_tied": "Je knoopt het touw aan de put vast en laat het in het donker vallen. Het is lang genoeg – net.",
+ "say.roses_painted": "Je helpt de speelkaarten de witte rozen rood te verven. In een mum van tijd is elke struik rood als vuur. \"Gered!\" fluisteren de kaarten.",
+ "say.rumpel_song": "Het kleine mannetje danst om het vuur en zingt: \"Vandaag bak ik, morgen brouw ik, en dan haal ik het spinnewiel van de molenaarsdochter! O, wat fijn dat niemand weet dat ik Repelsteeltje heet!\" Die naam onthoud je.",
+ "say.seawitch_cloth": "Je rolt de onzichtbare stof uit. De ogen van de zeeheks worden enorm. \"De mooiste stof ter wereld! Alleen slimme mensen kunnen hem zien – en ik kan hem zien!\" Ze grist hem weg en geeft je de zingende schelp. \"Neem die domme stem maar. Ik heb nu iets beters.\"",
+ "say.seller_gold": "De oude man bijt op een munt, knikt en schudt een handvol bonen op de rand van de fontein. \"Plant ze in goede aarde,\" fluistert hij. \"En houd je goed vast.\"",
+ "say.seller_look": "\"Toverbonen,\" fluistert de oude man. \"Toverbonen voor iets van goud. Wat dan ook, als het maar van goud is.\"",
+ "say.seller_thread": "De oude man laat de gouden draad door zijn vingers glijden en glimlacht. \"Gesponnen goud! Dat is goed.\" Hij schudt een handvol bonen op de rand van de fontein.",
+ "say.snow_wakes": "Je buigt je over de glazen kist – en stoot er met je elleboog tegenaan. De kist wiebelt, het stukje appel schiet uit Sneeuwwitjes keel, en ze slaat haar ogen op. De zeven dwergen beginnen meteen te zingen.",
+ "say.tailors_cloth": "\"Ah, een klant met smaak!\" zeggen de kleermakers. \"Neem een rol van onze mooiste stof. Alleen slimme mensen kunnen hem zien.\" Ze geven je een lege rol en knipogen naar elkaar.",
+ "say.thumbelina_boat": "Je zet de oude klomp in het water. Duimelijntje springt erin, de wind vult een blad als zeil, en lachend vaart ze weg naar de warme landen. \"Bedank Hans van mij!\" roept ze.",
+ "say.tinderbox_stuck": "De grote hond gromt, diep in zijn borst. Je laat de tondeldoos liggen.",
+ "say.tinderbox_taken": "Je raapt de oude tondeldoos op. Als je weer omhoog klimt, hoor je de heks mompelen: \"Laat haar hem maar houden. Hij deed toch nooit wat ik wilde.\"",
+ "say.tower_high": "De toren heeft geen deur en geen trap. Alleen het raam, hoog, hoog boven.",
+ "say.troll_blocks": "\"Wie trippelt daar over mijn brug?\" brult de trol en verspert de weg. Je komt er niet langs.",
+ "say.well_deep": "De put is veel te diep om zonder touw naar beneden te klimmen.",
+ "say.wife_lets_in": "\"O, een kleintje!\" zegt de vrouw van de reus. \"Vlug, kom binnen voordat mijn man je ruikt. Hij is in een vreselijk humeur – de Vorst laat hem dag en nacht die gans bewaken.\" Ze doet de reusachtige poort net ver genoeg open.",
+ "say.witch_apron": "\"Brave robot,\" kraakt de heks, en ze gooit haar blauwe schort voor je voeten. \"Spreid het uit en zet de honden erop. Dan bijten ze je niet.\"",
+ "say.witch_bone": "Als de heks haar hand in de kooi steekt om aan Hans' vinger te voelen, steek je haar het lange dunne bot toe. \"Nog veel te mager!\" roept ze, en ze stampt weg om meer suiker te halen. Terwijl ze weg is, glippen Hans en Grietje uit de kooi en rennen hand in hand naar huis.",
+ "say.wolf_cake": "Je houdt de honingkoek voor. De wolf schrokt hem in één hap op – en nog één, en nog één – en valt snurkend in een diepe slaap. De kastdeur kraakt open, en de echte grootmoeder stapt naar buiten. \"Dank je wel, kindje! Waar blijft mijn kleindochter toch?\""
+}

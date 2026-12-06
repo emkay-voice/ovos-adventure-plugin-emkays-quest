@@ -1,0 +1,1416 @@
+{
+ "title": "Emkays Äventyr",
+ "names": [
+  "emkays äventyr",
+  "emkay's quest",
+  "äventyret",
+  "sagolandet",
+  "kung mark"
+ ],
+ "about": "Gamle kung Mark den Förste håller på att slockna, och sagorna i Sagolandet blandas ihop. Unga Emkay måste hitta de tre skatterna innan sista sidan i den stora sagoboken blir tom.",
+ "intro": [
+  "Det var en gång, i kungariket Sagolandet, en gammal kung som hette Mark den Förste. Han hade ett ovalt ansikte, två runda ögon av små lampor och en mun av pyttesmå pixlar.",
+  "Men nu fladdrar kungens ljus, och sagorna blandas ihop. Rödluvan har dykt upp på ett galet tekalas, och ett troll har flyttat in under fel bro.",
+  "Värst av allt: Fursten från Molnriket vill köpa alla berättelser och låsa in dem där bara han kan höra dem.",
+  "\"Emkay,\" säger kungen, och hans pixelögon blinkar. \"Du är ung och modig och kan lite av allt. Hitta de tre skatterna: Berättarspegeln, Elddonet och Guldgåsen. Ge dem till mig – och håll våra berättelser fria.\""
+ ],
+ "win": [
+  "Du kliver ut på balkongen med Spegeln, Elddonet och Guldgåsen. Nedanför är hela riket samlat – prinsessor, dvärgar, jättar, getabockar och en mycket lerig prins.",
+  "Spegeln visar alla sanningen, Elddonet kallar på de tre stora hundarna, och Gåsen kacklar av glädje. Långt uppe i himlen smäller Fursten från Molnriket igen sitt fönster.",
+  "Kung Mark den Förstes ögon lyser klarare än på många år. \"Våra berättelser är öppna, fria och våra egna igen,\" säger han och sätter en krona på ditt huvud. Den är inte av guld. Den är öppen, så att alla kan se hur den fungerar.",
+  "Klumpige Hans snubblar på mattan och ropar hurra högst av alla. Länge leve drottning Emkay – och så levde de lyckliga i alla sina dagar. Snipp, snapp, snut."
+ ],
+ "room.throne.name": "tronsalen",
+ "room.throne.names": [
+  "tronsalen",
+  "kungens sal"
+ ],
+ "room.throne.description": "Sagolandets tronsal. Röda fanor hänger från väggarna, och på en hög tron sitter gamle kung Mark den Förste.",
+ "room.balcony.name": "balkongen",
+ "room.balcony.names": [
+  "balkongen"
+ ],
+ "room.balcony.description": "Balkongen.",
+ "room.hall.name": "riddarsalen",
+ "room.hall.names": [
+  "riddarsalen",
+  "den stora salen",
+  "slottssalen",
+  "salen"
+ ],
+ "room.hall.description": "Slottets stora riddarsal med svart och vitt golv och dörrar åt alla håll. En trappa slingrar sig upp i ett torn.",
+ "room.kitchen.name": "köket",
+ "room.kitchen.names": [
+  "köket",
+  "slottsköket"
+ ],
+ "room.kitchen.description": "Slottsköket. Grytorna bubblar, och det doftar kanel och bränt socker.",
+ "room.library.name": "biblioteket",
+ "room.library.names": [
+  "biblioteket"
+ ],
+ "room.library.description": "Slottets bibliotek, fullt av böcker från golv till tak – alla sagor som någonsin har berättats.",
+ "room.guestroom.name": "gästrummet",
+ "room.guestroom.names": [
+  "gästrummet",
+  "sovrummet"
+ ],
+ "room.guestroom.description": "Ett gästrum för prinsessor på besök. Sängen är så hög att man behöver en stege för att komma upp i den.",
+ "room.spinroom.name": "tornkammaren",
+ "room.spinroom.names": [
+  "tornkammaren",
+  "spinnkammaren",
+  "tornet"
+ ],
+ "room.spinroom.description": "En rund kammare högst upp i tornet, med halm på golvet och en spinnrock vid fönstret.",
+ "room.courtyard.name": "slottsgården",
+ "room.courtyard.names": [
+  "slottsgården",
+  "gården"
+ ],
+ "room.courtyard.description": "Slottsgården. Hönor pickar mellan kullerstenarna, och en gammal brunn står i hörnet.",
+ "room.garden.name": "slottsträdgården",
+ "room.garden.names": [
+  "slottsträdgården",
+  "trädgården"
+ ],
+ "room.garden.description": "Slottsträdgården med rosor, ett solur och en fläck nygrävd jord. En gammal spegel hänger på trädgårdsmuren.",
+ "room.village.name": "byn",
+ "room.village.names": [
+  "byn",
+  "torget"
+ ],
+ "room.village.description": "Byns torg. Små sneda hus lutar sig mot varandra, och vägar leder åt alla håll.",
+ "room.smithy.name": "smedjan",
+ "room.smithy.names": [
+  "smedjan"
+ ],
+ "room.smithy.description": "Smedens smedja. Gnistorna flyger från ässjan, och det hänger verktyg på alla väggar.",
+ "room.well.name": "brunnens botten",
+ "room.well.names": [
+  "brunnens botten",
+  "botten av brunnen"
+ ],
+ "room.well.description": "Brunnens botten – men den är inte blöt. Ett mjukt ljus skiner genom en springa mellan stenarna, och du hör fåglar sjunga på andra sidan.",
+ "room.meadow.name": "Mor Huldas äng",
+ "room.meadow.names": [
+  "mor huldas äng",
+  "ängen"
+ ],
+ "room.meadow.description": "En solig äng där blommor växer i alla färger. En bakugn står i gräset, och ett äppelträd dignar av frukt.",
+ "room.holle.name": "Mor Huldas stuga",
+ "room.holle.names": [
+  "mor huldas stuga",
+  "stugan",
+  "det lilla huset"
+ ],
+ "room.holle.description": "En mysig liten stuga med vita gardiner. Stora, fluffiga täcken hänger på vädring i fönstret.",
+ "room.forest_edge.name": "skogsbrynet",
+ "room.forest_edge.names": [
+  "skogsbrynet",
+  "skogens kant",
+  "skogen"
+ ],
+ "room.forest_edge.description": "Kanten av den mörka skogen. Stigen försvinner mellan jättelika svarta träd.",
+ "room.deep_forest.name": "den mörka skogen",
+ "room.deep_forest.names": [
+  "den mörka skogen",
+  "djupt inne i skogen",
+  "skogens djup"
+ ],
+ "room.deep_forest.description": "Djupt inne i den mörka skogen. Stigar slingrar sig mellan träden åt alla håll, och ugglor hoar i grenarna.",
+ "room.grandma.name": "mormors stuga",
+ "room.grandma.names": [
+  "mormors stuga",
+  "farmors stuga",
+  "mormors hus"
+ ],
+ "room.grandma.description": "Mormors lilla stuga med en gungstol och en säng i hörnet. Något i sängen snarkar väldigt högt.",
+ "room.gingerbread.name": "pepparkakshuset",
+ "room.gingerbread.names": [
+  "pepparkakshuset",
+  "kakhuset",
+  "häxans hus"
+ ],
+ "room.gingerbread.description": "Ett hus byggt av pepparkakor, med tak av tårta och fönster av klart socker. Det doftar underbart – och lite farligt.",
+ "room.mine.name": "dvärgarnas gruva",
+ "room.mine.names": [
+  "dvärgarnas gruva",
+  "gruvan"
+ ],
+ "room.mine.description": "En gruva som glittrar av juveler. Sju små hackor står lutade mot väggen.",
+ "room.thornhedge.name": "törnhäcken",
+ "room.thornhedge.names": [
+  "törnhäcken",
+  "rosenhäcken",
+  "det sovande slottet"
+ ],
+ "room.thornhedge.description": "En mur av törne hög som ett hus. Bakom den tittar tornen på ett sovande slott fram.",
+ "room.clearing.name": "gläntan",
+ "room.clearing.names": [
+  "gläntan",
+  "elden"
+ ],
+ "room.clearing.description": "En liten glänta med en sprakande eld.",
+ "room.rapunzel.name": "tornets fot",
+ "room.rapunzel.names": [
+  "tornets fot",
+  "rapunzels torn",
+  "det höga tornet",
+  "tornet"
+ ],
+ "room.rapunzel.description": "Ett högt stentorn utan dörr och utan trappor. Högt uppe finns ett enda fönster.",
+ "room.rapunzel_top.name": "Rapunzels rum",
+ "room.rapunzel_top.names": [
+  "rapunzels rum",
+  "rummet högst upp",
+  "toppen av tornet"
+ ],
+ "room.rapunzel_top.description": "Rapunzels rum högst upp i tornet. Det är fullt av böcker och teckningar – hon har haft gott om tid.",
+ "room.rabbit.name": "kaninhålet",
+ "room.rabbit.names": [
+  "kaninhålet",
+  "den gamla eken"
+ ],
+ "room.rabbit.description": "En gammal ek med ett stort hål mellan rötterna. Någon har hängt en liten skylt på den: \"Sent! Sent!\"",
+ "room.hall_of_doors.name": "dörrarnas sal",
+ "room.hall_of_doors.names": [
+  "dörrarnas sal",
+  "den långa salen"
+ ],
+ "room.hall_of_doors.description": "En lång sal full av dörrar, alla låsta. Bakom ett draperi finns en pytteliten dörr – alldeles för liten för dig.",
+ "room.alice_garden.name": "Underlandets trädgård",
+ "room.alice_garden.names": [
+  "underlandets trädgård",
+  "underlandet",
+  "den vackra trädgården",
+  "rosenträdgården"
+ ],
+ "room.alice_garden.description": "Den vackraste trädgård du någonsin sett, med fontäner och rabatter. Allt är lite för stort – eller så är du lite för liten.",
+ "room.tea_party.name": "det galna tekalaset",
+ "room.tea_party.names": [
+  "det galna tekalaset",
+  "tekalaset",
+  "tebordet"
+ ],
+ "room.tea_party.description": "Ett långt bord dukat för te under ett träd. Tekoppar överallt, och ingen har diskat på åratal.",
+ "room.croquet.name": "krocketplanen",
+ "room.croquet.names": [
+  "krocketplanen",
+  "drottningens gräsmatta",
+  "krocketbanan"
+ ],
+ "room.croquet.description": "Hjärter Dams krocketplan. Klotet är igelkottar och klubborna är flamingor. En hög spegel står vid kanten av gräsmattan.",
+ "room.bridge.name": "trollbron",
+ "room.bridge.names": [
+  "trollbron",
+  "bron"
+ ],
+ "room.bridge.description": "En träbro över en forsande älv. Tripp, trapp, tripp, trapp säger dina fötter på plankorna.",
+ "room.hollow_tree.name": "det ihåliga trädet",
+ "room.hollow_tree.names": [
+  "det ihåliga trädet",
+  "det stora trädet"
+ ],
+ "room.hollow_tree.description": "Ett jättelikt ihåligt träd vid vägkanten. Ett hål i sidan leder ner i mörkret.",
+ "room.chamber1.name": "den första kammaren",
+ "room.chamber1.names": [
+  "den första kammaren",
+  "kopparkammaren"
+ ],
+ "room.chamber1.description": "En kammare under trädet, upplyst av hundra lampor. En kista full av kopparslantar står i mitten.",
+ "room.chamber2.name": "den andra kammaren",
+ "room.chamber2.names": [
+  "den andra kammaren",
+  "silverkammaren"
+ ],
+ "room.chamber2.description": "En andra kammare, ännu större. En kista full av silvermynt glittrar i lampljuset.",
+ "room.chamber3.name": "den tredje kammaren",
+ "room.chamber3.names": [
+  "den tredje kammaren",
+  "guldkammaren"
+ ],
+ "room.chamber3.description": "Den tredje och största kammaren. En kista full av guld står här – och något litet och gammalt på golvet.",
+ "room.copper_castle.name": "kopparslottet",
+ "room.copper_castle.names": [
+  "kopparslottet",
+  "slottet av koppar"
+ ],
+ "room.copper_castle.description": "Ett slott av skinande koppar med murar och torn runt omkring. Ingen får komma in eller ut.",
+ "room.cloudtop.name": "toppen av bönstjälken",
+ "room.cloudtop.names": [
+  "toppen av bönstjälken",
+  "molnen",
+  "molnriket"
+ ],
+ "room.cloudtop.description": "Toppen av bönstjälken, högt över molnen. En vit väg leder över molnen till ett jättelikt slott.",
+ "room.giant_gate.name": "slottsporten",
+ "room.giant_gate.names": [
+  "slottsporten",
+  "jättens port"
+ ],
+ "room.giant_gate.description": "Porten till jättens slott. Dörrhandtaget sitter högt över ditt huvud.",
+ "room.giant_kitchen.name": "jättens kök",
+ "room.giant_kitchen.names": [
+  "jättens kök",
+  "det stora köket"
+ ],
+ "room.giant_kitchen.description": "Jättens kök. Bordet är stort som ett hus, och en enda sked skulle kunna bli din båt.",
+ "room.giant_hall.name": "jättens sal",
+ "room.giant_hall.names": [
+  "jättens sal",
+  "det stora rummet"
+ ],
+ "room.giant_hall.description": "Jättens sal. Allt här inne är jättestort, och det hänger en lukt av gamla strumpor i luften.",
+ "room.harbor.name": "hamnen",
+ "room.harbor.names": [
+  "hamnen"
+ ],
+ "room.harbor.description": "En livlig hamn. Fiskebåtar guppar på vattnet, och måsarna skriker över masterna.",
+ "room.beach.name": "stranden",
+ "room.beach.names": [
+  "stranden",
+  "kusten"
+ ],
+ "room.beach.description": "En strand med vit sand. Vågorna rullar in, och en stor sten sticker upp ur vattnet.",
+ "room.sea_cave.name": "havshäxans grotta",
+ "room.sea_cave.names": [
+  "havshäxans grotta",
+  "grottan under havet",
+  "undervattensgrottan"
+ ],
+ "room.sea_cave.description": "En grotta djupt under havet, full av tång och konstiga lysande fiskar.",
+ "room.city.name": "kejsarens stad",
+ "room.city.names": [
+  "kejsarens stad",
+  "staden"
+ ],
+ "room.city.description": "Kejsarens stad, full av flaggor och trumpeter. Ett festtåg pågår.",
+ "room.desert.name": "öknen",
+ "room.desert.names": [
+  "öknen",
+  "sanden"
+ ],
+ "room.desert.description": "Het sand så långt ögat når. En kamel tittar på dig som om du vore mycket konstig.",
+ "room.aladdin_cave.name": "undrens grotta",
+ "room.aladdin_cave.names": [
+  "undrens grotta",
+  "aladdins grotta",
+  "skattgrottan"
+ ],
+ "room.aladdin_cave.description": "En grotta full av skatter – guld, juveler och mattor. På en sten i mitten ligger en gammal oljelampa.",
+ "item.king.name": "kung Mark den Förste",
+ "item.king.names": [
+  "kungen",
+  "kung mark",
+  "kung mark den förste",
+  "mark den förste",
+  "mark 1"
+ ],
+ "item.king.description": "Kung Mark den Förste: ett ovalt ansikte, två runda ögon av tolv små lampor var och en mun av pyttesmå pixlar. Ögonen fladdrar ibland, som en lampa som börjar bli trött.",
+ "item.king.here": "Kung Mark den Förste sitter på sin tron.",
+ "item.storybook.name": "den stora sagoboken",
+ "item.storybook.names": [
+  "den stora sagoboken",
+  "sagoboken",
+  "boken"
+ ],
+ "item.storybook.description": "Sagolandets stora sagobok. Många av sidorna har bleknat, och några är redan helt tomma.",
+ "item.storybook.here": "Den stora sagoboken ligger uppslagen på ett ställ.",
+ "item.cook.name": "kokerskan",
+ "item.cook.names": [
+  "kokerskan",
+  "kocken"
+ ],
+ "item.cook.description": "Slottets kokerska, rund och rosig, med en träslev bakom örat.",
+ "item.cook.here": "Kokerskan far runt mellan grytorna.",
+ "item.bone.name": "benet",
+ "item.bone.names": [
+  "benet",
+  "soppbenet",
+  "knoten"
+ ],
+ "item.bone.description": "Ett långt, smalt soppben. Det ser nästan ut som ett finger.",
+ "item.bone.here": "Ett stort soppben ligger vid dörren.",
+ "item.cake.name": "kakan",
+ "item.cake.names": [
+  "kakan",
+  "honungskakan"
+ ],
+ "item.cake.description": "En honungskaka, fortfarande ljummen, med ett litet kort på: \"Till mormor.\"",
+ "item.cake.here": "En honungskaka står och svalnar på bordet.",
+ "item.mattresses.name": "madrasserna",
+ "item.mattresses.names": [
+  "madrasserna",
+  "sängen",
+  "den höga sängen"
+ ],
+ "item.mattresses.description": "Tjugo madrasser ovanpå varandra och tjugo ejderdunstäcken ovanpå dem. Något gör en liten bula i botten.",
+ "item.pea.name": "ärten",
+ "item.pea.names": [
+  "ärten",
+  "den lilla ärten"
+ ],
+ "item.pea.description": "En enda, liten, mycket hård ärta. Inte konstigt att prinsessan inte kunde sova.",
+ "item.pea.here": "En enda grön ärta ligger på golvet.",
+ "item.daughter.name": "mjölnarens dotter",
+ "item.daughter.names": [
+  "mjölnarens dotter",
+  "flickan",
+  "den unga kvinnan"
+ ],
+ "item.daughter.description": "Mjölnarens dotter. En liten gubbe spann all halm i kammaren till guld åt henne – men nu vill han ha hennes spinnrock, hennes röst och allt annat, om hon inte kan gissa hans namn.",
+ "item.daughter.here": "Mjölnarens dotter sitter vid fönstret och gråter.",
+ "item.wheel.name": "spinnrocken",
+ "item.wheel.names": [
+  "spinnrocken",
+  "rocken"
+ ],
+ "item.wheel.description": "En gammal spinnrock. Några gyllene trådar sitter fortfarande fast i den.",
+ "item.thread.name": "guldtråden",
+ "item.thread.names": [
+  "guldtråden",
+  "tråden",
+  "den gyllene tråden"
+ ],
+ "item.thread.description": "En rulle tråd spunnen av rent guld.",
+ "item.thread.here": "En rulle guldtråd ligger på golvet.",
+ "item.hans.name": "Klumpige Hans",
+ "item.hans.names": [
+  "klumpige hans",
+  "hans",
+  "prinsen",
+  "prins mark",
+  "mark den andre",
+  "mark 2",
+  "kronprinsen"
+ ],
+ "item.hans.description": "Klumpige Hans – egentligen kronprins Mark den Andre. Han är fyrkantig, med en liggande skärm som ansikte, och han fungerade aldrig riktigt som han skulle. Men han menar väl, och hans fickor är fulla av de konstigaste saker.",
+ "item.hans.here": "Klumpige Hans, kronprinsen, försöker trassla sig loss ur sin egen sladd.",
+ "item.goat.name": "getabocken",
+ "item.goat.names": [
+  "getabocken",
+  "bocken",
+  "geten"
+ ],
+ "item.goat.description": "En stor getabock med lockiga horn och en mycket envis blick.",
+ "item.goat.here": "Klumpige Hans getabock mumsar på en blomma.",
+ "item.crow.name": "kråkan",
+ "item.crow.names": [
+  "kråkan",
+  "korpen"
+ ],
+ "item.crow.description": "En svart kråka som tittar på dig med ett glänsande öga och säger \"Kra!\"",
+ "item.crow.here": "En kråka sitter på brunnskanten.",
+ "item.clog.name": "den gamla träskon",
+ "item.clog.names": [
+  "den gamla träskon",
+  "träskon",
+  "skon"
+ ],
+ "item.clog.description": "En gammal träsko utan ovanläder. Den skulle flyta som en liten båt.",
+ "item.clog.here": "En gammal träsko ligger på kullerstenarna.",
+ "item.well.name": "brunnen",
+ "item.well.names": [
+  "brunnen",
+  "den gamla brunnen"
+ ],
+ "item.well.description": "En gammal stenbrunn. Den är så djup att du inte ser botten.",
+ "item.beanpatch.name": "bönlandet",
+ "item.beanpatch.names": [
+  "bönlandet",
+  "jorden",
+  "landet",
+  "myllan"
+ ],
+ "item.beanpatch.description": "En fläck mjuk, nygrävd jord som bara väntar på att något ska planteras.",
+ "item.beanstalk.name": "bönstjälken",
+ "item.beanstalk.names": [
+  "bönstjälken",
+  "stjälken"
+ ],
+ "item.beanstalk.description": "En bönstjälk tjock som ett träd. Bladen är stora som paraplyer, och den fortsätter uppåt och uppåt.",
+ "item.beanstalk.here": "En jättelik bönstjälk växer upp ur bönlandet och försvinner i molnen.",
+ "item.smith.name": "smeden",
+ "item.smith.names": [
+  "smeden"
+ ],
+ "item.smith.description": "Smeden, med armar som trädstammar. \"Ta vad du behöver, lilla vän,\" mullrar han. \"Kungens ärenden går först.\"",
+ "item.smith.here": "Smeden hamrar på en hästsko.",
+ "item.rope.name": "repet",
+ "item.rope.names": [
+  "repet",
+  "det långa repet",
+  "linan"
+ ],
+ "item.rope.description": "Ett långt, starkt rep.",
+ "item.rope.here": "Ett långt rep hänger på en krok.",
+ "item.lantern.name": "lyktan",
+ "item.lantern.names": [
+  "lyktan",
+  "lanternan",
+  "ljuset"
+ ],
+ "item.lantern.description": "En stadig lykta med en lugn låga.",
+ "item.lantern.here": "En lykta hänger vid dörren.",
+ "item.seller.name": "bönförsäljaren",
+ "item.seller.names": [
+  "bönförsäljaren",
+  "den gamle mannen",
+  "försäljaren",
+  "gubben"
+ ],
+ "item.seller.description": "En gammal man med långt skägg och en korg i knät. \"Trollbönor,\" viskar han. \"Trollbönor för något gyllene.\"",
+ "item.seller.here": "En gammal man med en korg sitter vid fontänen.",
+ "item.beans.name": "trollbönorna",
+ "item.beans.names": [
+  "trollbönorna",
+  "bönorna"
+ ],
+ "item.beans.description": "Fem prickiga bönor. De känns varma, som om något inuti väntar på att växa.",
+ "item.beans.here": "En handfull bönor ligger på fontänens kant.",
+ "item.matchgirl.name": "den lilla flickan med svavelstickorna",
+ "item.matchgirl.names": [
+  "den lilla flickan med svavelstickorna",
+  "flickan med svavelstickorna",
+  "tändsticksflickan",
+  "den lilla flickan"
+ ],
+ "item.matchgirl.description": "En liten flicka i en tunn klänning som säljer svavelstickor. Hennes händer är blå av kyla.",
+ "item.matchgirl.here": "En liten flicka med en ask svavelstickor sitter och fryser i en port.",
+ "item.oven.name": "bakugnen",
+ "item.oven.names": [
+  "bakugnen",
+  "ugnen"
+ ],
+ "item.oven.description": "En bakugn mitt på ängen. Inifrån ropar små röster: \"Ta ut oss! Vi är färdiga!\"",
+ "item.oven.here": "En bakugn står i gräset.",
+ "item.bread.name": "brödet",
+ "item.bread.names": [
+  "brödet",
+  "bröden",
+  "limpan"
+ ],
+ "item.bread.description": "Ett varmt, gyllene bröd.",
+ "item.bread.here": "Färska bröd ligger i gräset.",
+ "item.appletree.name": "äppelträdet",
+ "item.appletree.names": [
+  "äppelträdet",
+  "trädet"
+ ],
+ "item.appletree.description": "Ett äppelträd så fullt av äpplen att grenarna böjer sig. \"Skaka mig!\" verkar det säga.",
+ "item.appletree.here": "Ett äppelträd står vid ängens kant.",
+ "item.holle.name": "Mor Hulda",
+ "item.holle.names": [
+  "mor hulda",
+  "hulda",
+  "den gamla gumman",
+  "den gamla damen"
+ ],
+ "item.holle.description": "Mor Hulda, en snäll gammal gumma med stora tänder och ett ännu större leende. \"Hjälp mig med sängarna, kära du,\" säger hon. \"När de skakas, snöar det nere i världen.\"",
+ "item.holle.here": "Mor Hulda ler mot dig från sin fåtölj.",
+ "item.featherbed.name": "täckena",
+ "item.featherbed.names": [
+  "täckena",
+  "täcket",
+  "sängarna",
+  "fjädertäckena"
+ ],
+ "item.featherbed.description": "Stora, tjocka täcken fulla av fjädrar som vill flyga.",
+ "item.gold.name": "guldet",
+ "item.gold.names": [
+  "guldet",
+  "guldmynten",
+  "guldregnet"
+ ],
+ "item.gold.description": "En handfull glänsande guldmynt.",
+ "item.gold.here": "Guldmynt ligger och glittrar på golvet.",
+ "item.signpost.name": "vägvisaren",
+ "item.signpost.names": [
+  "vägvisaren",
+  "skylten"
+ ],
+ "item.signpost.description": "En sned vägvisare. Alla armar pekar in i skogen, och alla säger något olika: Mormor, Pepparkakshuset, Gruvan, Tornet, Törnhäcken, Gläntan.",
+ "item.wolf.name": "vargen",
+ "item.wolf.names": [
+  "vargen",
+  "mormor",
+  "den stora stygga vargen"
+ ],
+ "item.wolf.description": "\"Mormor\" – fast med ludna tassar, stora gula ögon och en lång grå svans som sticker ut under täcket. Inifrån garderoben knackar någon: den riktiga mormor!",
+ "item.wolf.here": "I sängen ligger \"mormor\" med väldigt stora öron och en väldigt stor mun.",
+ "item.witch.name": "häxan",
+ "item.witch.names": [
+  "häxan",
+  "den gamla häxan",
+  "pepparkakshäxan"
+ ],
+ "item.witch.description": "Pepparkakshäxan. Hennes ögon är så dåliga att hon måste treva sig fram – och hon petar hela tiden på buren för att se om barnen har blivit feta.",
+ "item.witch.here": "En gammal häxa med röda ögon rör i en stor gryta.",
+ "item.cage.name": "buren",
+ "item.cage.names": [
+  "buren",
+  "hans och greta",
+  "barnen",
+  "greta"
+ ],
+ "item.cage.description": "Hans och Greta, inlåsta i en bur. \"Hon vill känna på mitt finger om jag är fet nog,\" viskar Hans.",
+ "item.cage.here": "Två barn är inlåsta i en bur.",
+ "item.dwarfs.name": "de sju dvärgarna",
+ "item.dwarfs.names": [
+  "de sju dvärgarna",
+  "dvärgarna"
+ ],
+ "item.dwarfs.description": "Sju små dvärgar med sju spetsiga luvor. De har helt glömt bort att sjunga.",
+ "item.dwarfs.here": "Sju små dvärgar står runt en glaskista och gråter.",
+ "item.coffin.name": "glaskistan",
+ "item.coffin.names": [
+  "glaskistan",
+  "kistan",
+  "snövit"
+ ],
+ "item.coffin.description": "En glaskista. I den ligger Snövit, som om hon bara sov – med en äppelbit fortfarande fast i halsen.",
+ "item.hedge.name": "törnet",
+ "item.hedge.names": [
+  "törnet",
+  "häcken",
+  "rosorna",
+  "taggarna"
+ ],
+ "item.hedge.description": "En mur av törne, full av knoppar som inte har blommat på hundra år.",
+ "item.rumpel.name": "den lilla gubben",
+ "item.rumpel.names": [
+  "den lilla gubben",
+  "den dansande gubben",
+  "gubben"
+ ],
+ "item.rumpel.description": "En liten gubbe med långt skägg och stor hatt som hoppar omkring på ett ben. Han ser mycket nöjd ut med sig själv.",
+ "item.rumpel.here": "En liten gubbe dansar runt, runt elden och sjunger för full hals.",
+ "item.rapunzel.name": "Rapunzel",
+ "item.rapunzel.names": [
+  "rapunzel",
+  "flickan i fönstret",
+  "fönstret"
+ ],
+ "item.rapunzel.description": "Rapunzel. Hennes hår är så långt att det skulle räcka ända ner till marken.",
+ "item.rapunzel.here": "En flicka med gyllene hår tittar ut genom fönstret högt uppe.",
+ "item.ball.name": "guldkulan",
+ "item.ball.names": [
+  "guldkulan",
+  "kulan",
+  "den gyllene kulan"
+ ],
+ "item.ball.description": "En guldkula. En groda hämtade den en gång upp ur en brunn åt en prinsessa – det sitter ett litet grönt fingeravtryck på den.",
+ "item.ball.here": "En guldkula ligger på fönsterbrädan.",
+ "item.whiterabbit.name": "den vita kaninen",
+ "item.whiterabbit.names": [
+  "den vita kaninen",
+  "kaninen"
+ ],
+ "item.whiterabbit.description": "En vit kanin i väst som tittar på ett stort fickur.",
+ "item.whiterabbit.here": "En vit kanin i väst hoppar nervöst omkring.",
+ "item.bottle.name": "flaskan",
+ "item.bottle.names": [
+  "flaskan",
+  "den lilla flaskan"
+ ],
+ "item.bottle.description": "En liten flaska med en lapp där det står DRICK MIG. Det står inte gift på den.",
+ "item.bottle.here": "En liten flaska står på ett glasbord.",
+ "item.cards.name": "spelkortsträdgårdsmästarna",
+ "item.cards.names": [
+  "spelkortsträdgårdsmästarna",
+  "trädgårdsmästarna",
+  "korten",
+  "spelkorten"
+ ],
+ "item.cards.description": "Tre spelkortsträdgårdsmästare, Tvåan, Femman och Sjuan. \"Vi planterade vita rosor av misstag,\" säger Tvåan och darrar. \"Drottningen ville ha röda. Om hon märker det – av med huvudet på oss!\"",
+ "item.cards.here": "Tre spelkort har fullt upp bland rosenbuskarna.",
+ "item.roses.name": "rosenbuskarna",
+ "item.roses.names": [
+  "rosenbuskarna",
+  "rosorna",
+  "de vita rosorna"
+ ],
+ "item.roses.description": "Buskar fulla av vita rosor. Några av dem är halvt målade röda.",
+ "item.hatter.name": "den galne hattmakaren",
+ "item.hatter.names": [
+  "den galne hattmakaren",
+  "hattmakaren"
+ ],
+ "item.hatter.description": "Den galne hattmakaren i en jättehatt. \"Varför är en korp som ett skrivbord?\" frågar han dig. Ingen har någonsin gissat det.",
+ "item.hatter.here": "Den galne hattmakaren sitter vid bordets ände.",
+ "item.redcap.name": "Rödluvan",
+ "item.redcap.names": [
+  "rödluvan",
+  "lilla rödluvan",
+  "flickan i rött"
+ ],
+ "item.redcap.description": "Rödluvan med sin korg. Hon är i helt fel saga.",
+ "item.redcap.here": "Rödluvan sitter bland tekopparna och ser vilsen ut.",
+ "item.paint.name": "den röda färgen",
+ "item.paint.names": [
+  "den röda färgen",
+  "färgen",
+  "färgburken"
+ ],
+ "item.paint.description": "En burk knallröd färg, sådan som hattmakaren använder till sina hattar.",
+ "item.paint.here": "En burk röd färg står på bordet.",
+ "item.queen.name": "Hjärter Dam",
+ "item.queen.names": [
+  "hjärter dam",
+  "drottningen",
+  "hjärterdrottningen"
+ ],
+ "item.queen.description": "Hjärter Dam. \"Av med huvudet!\" ropar hon till alla, hela tiden.",
+ "item.queen.here": "Hjärter Dam står mitt på gräsmattan, lila av ilska.",
+ "item.mirror.name": "Berättarspegeln",
+ "item.mirror.names": [
+  "berättarspegeln",
+  "spegeln",
+  "den lilla spegeln"
+ ],
+ "item.mirror.description": "Berättarspegeln. Titta i den, och du ser saker som de verkligen är. Ingenting kan gömma sig i den – den är öppen hela vägen igenom.",
+ "item.mirror.here": "Berättarspegeln ligger och glänser i gräset.",
+ "item.troll.name": "trollet",
+ "item.troll.names": [
+  "trollet"
+ ],
+ "item.troll.description": "Ett jättelikt troll med ögon som tefat och näsa som ett kvastskaft. \"Vem är det som trippar på min bro?\" vrålar det. \"Nu kommer jag och äter upp dig!\"",
+ "item.troll.here": "Ett jättelikt troll sitter under bron.",
+ "item.tinderwitch.name": "den gamla häxan",
+ "item.tinderwitch.names": [
+  "den gamla häxan",
+  "häxan"
+ ],
+ "item.tinderwitch.description": "En gammal häxa med en underläpp som hänger ända ner på bröstet. \"Klättra ner i trädet,\" kraxar hon, \"och hämta det gamla elddonet som min farmor glömde där nere. Du får behålla alla pengar du vill.\"",
+ "item.tinderwitch.here": "En gammal häxa med en underläpp ända ner på bröstet väntar vid trädet.",
+ "item.apron.name": "det blå förklädet",
+ "item.apron.names": [
+  "det blå förklädet",
+  "förklädet",
+  "det rutiga förklädet"
+ ],
+ "item.apron.description": "Häxans blårutiga förkläde. \"Bred ut det och sätt hundarna på det,\" sa hon, \"så gör de dig inget.\"",
+ "item.apron.here": "Ett blårutigt förkläde ligger på rötterna.",
+ "item.dog1.name": "hunden med ögon stora som tekoppar",
+ "item.dog1.names": [
+  "hunden",
+  "hunden med ögon stora som tekoppar",
+  "den första hunden"
+ ],
+ "item.dog1.description": "En hund med ögon stora som tekoppar som stirrar på dig.",
+ "item.dog1.here": "På kistan sitter en hund med ögon stora som tekoppar.",
+ "item.dog2.name": "hunden med ögon stora som kvarnhjul",
+ "item.dog2.names": [
+  "hunden",
+  "hunden med ögon stora som kvarnhjul",
+  "den andra hunden"
+ ],
+ "item.dog2.description": "En hund med ögon stora som kvarnhjul som snurrar runt, runt.",
+ "item.dog2.here": "På kistan sitter en hund med ögon stora som kvarnhjul.",
+ "item.dog3.name": "hunden med ögon stora som Rundetårn",
+ "item.dog3.names": [
+  "hunden",
+  "hunden med ögon stora som rundetårn",
+  "den tredje hunden"
+ ],
+ "item.dog3.description": "En hund med ögon stora som Rundetårn i Köpenhamn. De rullar runt i huvudet på den som hjul.",
+ "item.dog3.here": "På kistan sitter en hund med ögon stora som Rundetårn.",
+ "item.tinderbox.name": "Elddonet",
+ "item.tinderbox.names": [
+  "elddonet",
+  "det gamla elddonet"
+ ],
+ "item.tinderbox.description": "Elddonet. Slå eld med det en gång, och hundarna kommer springande. Ingen kan hålla en berättelse inlåst när det finns i närheten – det är fritt.",
+ "item.tinderbox.here": "Ett gammalt elddon ligger på golvet.",
+ "item.princess.name": "prinsessan",
+ "item.princess.names": [
+  "prinsessan"
+ ],
+ "item.princess.description": "Prinsessan i kopparslottet. Kungen håller henne inlåst, eftersom en spåkvinna sa att hon skulle gifta sig med en menig soldat.",
+ "item.princess.here": "En prinsessa tittar sorgset ut genom ett kopparfönster.",
+ "item.cloudsign.name": "skylten",
+ "item.cloudsign.names": [
+  "skylten",
+  "anslaget"
+ ],
+ "item.cloudsign.description": "En stor gyllene skylt: MOLNRIKET. ALLA BERÄTTELSER TILLHÖR FURSTEN. OBEHÖRIGA DEBITERAS EN MÅNADSAVGIFT.",
+ "item.cloudsign.here": "En stor skylt står vid vägen.",
+ "item.wife.name": "jättens fru",
+ "item.wife.names": [
+  "jättens fru",
+  "frun",
+  "jättekvinnan",
+  "kvinnan"
+ ],
+ "item.wife.description": "Jättens fru, hög som ett kyrktorn men med ett vänligt ansikte. Hon suckar medan hon sopar.",
+ "item.wife.here": "Jättens fru sopar trappan.",
+ "item.hen.name": "hönan",
+ "item.hen.names": [
+  "hönan",
+  "hönan som värper guldägg"
+ ],
+ "item.hen.description": "En höna som värper guldägg. Hon ser uttråkad ut.",
+ "item.hen.here": "En höna sitter i en korg på bordet.",
+ "item.giant.name": "jätten",
+ "item.giant.names": [
+  "jätten",
+  "resen"
+ ],
+ "item.giant.description": "Jätten, stor som en kulle. Han vädrar och vädrar. \"Fi-fa-fo-fum, jag känner lukten av en robotson!\"",
+ "item.giant.here": "Jätten sitter vid bordet och vädrar i luften.",
+ "item.goose.name": "Guldgåsen",
+ "item.goose.names": [
+  "guldgåsen",
+  "gåsen",
+  "den gyllene gåsen"
+ ],
+ "item.goose.description": "Guldgåsen. Hennes fjädrar lyser som solen, och alla som rör vid henne fastnar – så tar hon hand om det som är hennes. Hon är privat.",
+ "item.goose.here": "I en gyllene bur vid jättens armbåge sitter en gyllene gås.",
+ "item.duckling.name": "den fula ankungen",
+ "item.duckling.names": [
+  "den fula ankungen",
+  "ankungen",
+  "fågeln"
+ ],
+ "item.duckling.description": "En stor, grå, ful ankunge. De andra änderna vill inte leka med den.",
+ "item.duckling.here": "En stor grå fågel sitter alldeles ensam vid vattnet.",
+ "item.thumbelina.name": "Tummelisa",
+ "item.thumbelina.names": [
+  "tummelisa",
+  "den pyttelilla flickan"
+ ],
+ "item.thumbelina.description": "Tummelisa, inte större än en tumme. Hon vill segla bort, men ett näckrosblad är ingen båt.",
+ "item.thumbelina.here": "En flicka som inte är större än din tumme sitter på ett näckrosblad.",
+ "item.mermaid.name": "den lilla sjöjungfrun",
+ "item.mermaid.names": [
+  "den lilla sjöjungfrun",
+  "sjöjungfrun"
+ ],
+ "item.mermaid.description": "Den lilla sjöjungfrun. Hon öppnar munnen för att säga något, men det kommer inget ljud. Havshäxan har tagit hennes röst.",
+ "item.mermaid.here": "En liten sjöjungfru sitter på stenen och tittar på vågorna.",
+ "item.pearl.name": "pärlan",
+ "item.pearl.names": [
+  "pärlan",
+  "den vita pärlan"
+ ],
+ "item.pearl.description": "En stor vit pärla. Håll i den, så kan du andas under vatten.",
+ "item.pearl.here": "En pärla ligger och glänser i sanden.",
+ "item.harp.name": "havsharpan",
+ "item.harp.names": [
+  "havsharpan",
+  "harpan",
+  "guldharpan"
+ ],
+ "item.harp.description": "En gyllene harpa från havets botten. Dess musik är så vacker att alla som hör den somnar.",
+ "item.harp.here": "En gyllene harpa ligger på stenen.",
+ "item.seawitch.name": "havshäxan",
+ "item.seawitch.names": [
+  "havshäxan",
+  "häxan"
+ ],
+ "item.seawitch.description": "Havshäxan, fåfäng som en påfågel. Runt halsen hänger ett snäckskal med en liten röst som sjunger inuti. \"Jag skulle ge vad som helst för kläder finare än alla andras,\" suckar hon.",
+ "item.seawitch.here": "Havshäxan latar sig bland sina ålar.",
+ "item.shell.name": "det sjungande snäckskalet",
+ "item.shell.names": [
+  "det sjungande snäckskalet",
+  "snäckskalet",
+  "snäckan"
+ ],
+ "item.shell.description": "Ett snäckskal med den lilla sjöjungfruns röst inuti.",
+ "item.shell.here": "Ett snäckskal ligger på havsbotten och sjunger tyst.",
+ "item.emperor.name": "kejsaren",
+ "item.emperor.names": [
+  "kejsaren"
+ ],
+ "item.emperor.description": "Kejsaren i sina finaste nya kläder. Det säger i alla fall alla.",
+ "item.emperor.here": "Kejsaren marscherar förbi först i festtåget.",
+ "item.tailors.name": "de två skräddarna",
+ "item.tailors.names": [
+  "de två skräddarna",
+  "skräddarna",
+  "vävarna"
+ ],
+ "item.tailors.description": "Två listiga skräddare som väver på en vävstol utan något på. \"Världens finaste tyg,\" säger de. \"Bara de kloka kan se det.\"",
+ "item.tailors.here": "Två skräddare sitter vid en tom vävstol och väver flitigt.",
+ "item.cloth.name": "det osynliga tyget",
+ "item.cloth.names": [
+  "det osynliga tyget",
+  "tyget",
+  "rullen"
+ ],
+ "item.cloth.description": "En rulle av det finaste osynliga tyget. Det ser precis ut som ingenting.",
+ "item.cloth.here": "En tom rulle – med osynligt tyg – ligger på bänken.",
+ "item.lamp.name": "oljelampan",
+ "item.lamp.names": [
+  "oljelampan",
+  "den gamla lampan",
+  "trollampan",
+  "lampan"
+ ],
+ "item.lamp.description": "En dammig gammal oljelampa. Den skulle behöva gnuggas.",
+ "exit.throne.hall.names": [
+  "ut",
+  "riddarsalen"
+ ],
+ "exit.throne.hall.here": "Stora dörrar leder ut till riddarsalen.",
+ "exit.throne.balcony.names": [
+  "balkongdörrarna",
+  "utomhus"
+ ],
+ "exit.throne.balcony.here": "Höga dörrar leder ut på balkongen.",
+ "exit.hall.throne.names": [
+  "dörren till tronsalen"
+ ],
+ "exit.hall.throne.here": "Gyllene dörrar leder in till tronsalen.",
+ "exit.hall.kitchen.names": [
+  "köksdörren"
+ ],
+ "exit.hall.kitchen.here": "En dörr som doftar bakverk leder ut till köket.",
+ "exit.hall.library.names": [
+  "dörren till biblioteket"
+ ],
+ "exit.hall.library.here": "En ekdörr leder in till biblioteket.",
+ "exit.hall.guestroom.names": [
+  "dörren till gästrummet"
+ ],
+ "exit.hall.guestroom.here": "En rosa dörr leder in till gästrummet.",
+ "exit.hall.spinroom.names": [
+  "upp",
+  "trappan",
+  "uppför trappan"
+ ],
+ "exit.hall.spinroom.here": "En spiraltrappa leder upp i tornet.",
+ "exit.hall.courtyard.names": [
+  "ut",
+  "dörren till gården"
+ ],
+ "exit.hall.courtyard.here": "Slottsdörren leder ut till slottsgården.",
+ "exit.kitchen.hall.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.kitchen.hall.here": "Dörren leder tillbaka till riddarsalen.",
+ "exit.library.hall.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.library.hall.here": "Dörren leder tillbaka till riddarsalen.",
+ "exit.guestroom.hall.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.guestroom.hall.here": "Dörren leder tillbaka till riddarsalen.",
+ "exit.spinroom.hall.names": [
+  "ner",
+  "tillbaka",
+  "trappan"
+ ],
+ "exit.spinroom.hall.here": "Trappan leder tillbaka ner till riddarsalen.",
+ "exit.courtyard.hall.names": [
+  "in",
+  "slottet",
+  "slottsdörren"
+ ],
+ "exit.courtyard.hall.here": "Slottsdörren leder in till riddarsalen.",
+ "exit.courtyard.garden.names": [
+  "trädgårdsgrinden"
+ ],
+ "exit.courtyard.garden.here": "En liten grind leder in till slottsträdgården.",
+ "exit.courtyard.village.names": [
+  "slottsporten",
+  "vindbryggan"
+ ],
+ "exit.courtyard.village.here": "Vindbryggan leder ner till byn.",
+ "exit.courtyard.well.names": [
+  "ner",
+  "nerför repet",
+  "klättra ner"
+ ],
+ "exit.courtyard.well.here": "Repet hänger ner i brunnen.",
+ "exit.garden.courtyard.names": [
+  "tillbaka",
+  "grinden"
+ ],
+ "exit.garden.courtyard.here": "Grinden leder tillbaka till slottsgården.",
+ "exit.garden.cloudtop.names": [
+  "upp",
+  "klättra upp",
+  "uppför bönstjälken"
+ ],
+ "exit.garden.cloudtop.here": "Du skulle kunna klättra uppför bönstjälken.",
+ "exit.village.courtyard.names": [
+  "slottet",
+  "vindbryggan"
+ ],
+ "exit.village.courtyard.here": "Vägen leder upp till slottet.",
+ "exit.village.smithy.names": [
+  "smedjedörren"
+ ],
+ "exit.village.smithy.here": "Gnistor flyger ut genom smedjans öppna dörr.",
+ "exit.village.forest_edge.names": [
+  "skogsvägen",
+  "skogsstigen"
+ ],
+ "exit.village.forest_edge.here": "En stig leder mot den mörka skogen.",
+ "exit.village.bridge.names": [
+  "älvvägen",
+  "vägen till bron"
+ ],
+ "exit.village.bridge.here": "En väg leder ner till älven och bron.",
+ "exit.village.harbor.names": [
+  "sjövägen",
+  "hamnvägen"
+ ],
+ "exit.village.harbor.here": "En väg leder ner till havet och hamnen.",
+ "exit.smithy.village.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.smithy.village.here": "Dörren leder tillbaka till byn.",
+ "exit.well.courtyard.names": [
+  "upp",
+  "klättra upp"
+ ],
+ "exit.well.courtyard.here": "Repet hänger ner ovanifrån.",
+ "exit.well.meadow.names": [
+  "springan",
+  "genom springan",
+  "ljuset"
+ ],
+ "exit.well.meadow.here": "Ljuset skiner genom en springa mellan stenarna.",
+ "exit.meadow.well.names": [
+  "tillbaka",
+  "springan"
+ ],
+ "exit.meadow.well.here": "Springan mellan stenarna leder tillbaka in i brunnen.",
+ "exit.meadow.holle.names": [
+  "stugdörren",
+  "den lilla stugan"
+ ],
+ "exit.meadow.holle.here": "En liten stuga står vid ängens slut.",
+ "exit.holle.meadow.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.holle.meadow.here": "Dörren leder tillbaka till ängen.",
+ "exit.forest_edge.village.names": [
+  "tillbaka",
+  "byvägen"
+ ],
+ "exit.forest_edge.village.here": "Stigen leder tillbaka till byn.",
+ "exit.forest_edge.deep_forest.names": [
+  "in",
+  "in i skogen",
+  "stigen"
+ ],
+ "exit.forest_edge.deep_forest.here": "Stigen leder in i den mörka skogen.",
+ "exit.deep_forest.forest_edge.names": [
+  "tillbaka",
+  "ut",
+  "ut ur skogen"
+ ],
+ "exit.deep_forest.forest_edge.here": "En stig leder tillbaka ut ur skogen.",
+ "exit.deep_forest.grandma.names": [
+  "mormorsstigen"
+ ],
+ "exit.deep_forest.grandma.here": "En stig leder till mormors stuga.",
+ "exit.deep_forest.gingerbread.names": [
+  "den söta stigen"
+ ],
+ "exit.deep_forest.gingerbread.here": "En stig som doftar pepparkakor slingrar sig in mellan träden.",
+ "exit.deep_forest.mine.names": [
+  "den steniga stigen"
+ ],
+ "exit.deep_forest.mine.here": "En stenig stig leder till en gruva.",
+ "exit.deep_forest.thornhedge.names": [
+  "rosenstigen"
+ ],
+ "exit.deep_forest.thornhedge.here": "En stig igenvuxen med rosor leder till en törnhäck.",
+ "exit.deep_forest.rapunzel.names": [
+  "tornstigen"
+ ],
+ "exit.deep_forest.rapunzel.here": "En stig leder till ett högt torn.",
+ "exit.deep_forest.clearing.names": [
+  "eldskenet",
+  "röken"
+ ],
+ "exit.deep_forest.clearing.here": "Eldsken fladdrar mellan träden.",
+ "exit.deep_forest.rabbit.names": [
+  "kaninstigen",
+  "stigen till eken"
+ ],
+ "exit.deep_forest.rabbit.here": "En smal stig leder till en gammal ek.",
+ "exit.grandma.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.grandma.deep_forest.here": "Dörren leder tillbaka ut i skogen.",
+ "exit.gingerbread.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.gingerbread.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.mine.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.mine.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.thornhedge.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.thornhedge.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.clearing.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.clearing.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.rapunzel.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.rapunzel.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.rapunzel.rapunzel_top.names": [
+  "upp",
+  "klättra upp",
+  "uppför håret"
+ ],
+ "exit.rapunzel.rapunzel_top.here": "Rapunzels gyllene hår hänger ner som ett rep.",
+ "exit.rapunzel_top.rapunzel.names": [
+  "ner",
+  "klättra ner",
+  "tillbaka"
+ ],
+ "exit.rapunzel_top.rapunzel.here": "Rapunzels hår hänger ner från fönstret.",
+ "exit.rabbit.deep_forest.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.rabbit.deep_forest.here": "Stigen leder tillbaka in i skogen.",
+ "exit.rabbit.hall_of_doors.names": [
+  "ner",
+  "ner i hålet",
+  "hålet"
+ ],
+ "exit.rabbit.hall_of_doors.here": "Kaninhålet går ner, ner, ner.",
+ "exit.hall_of_doors.rabbit.names": [
+  "upp",
+  "tillbaka"
+ ],
+ "exit.hall_of_doors.rabbit.here": "Långt uppe ser du en liten cirkel av dagsljus.",
+ "exit.hall_of_doors.alice_garden.names": [
+  "den pyttelilla dörren",
+  "den lilla dörren",
+  "genom dörren"
+ ],
+ "exit.hall_of_doors.alice_garden.here": "En pytteliten dörr bakom draperiet.",
+ "exit.alice_garden.hall_of_doors.names": [
+  "tillbaka",
+  "den pyttelilla dörren"
+ ],
+ "exit.alice_garden.hall_of_doors.here": "Den pyttelilla dörren leder tillbaka till dörrarnas sal.",
+ "exit.alice_garden.tea_party.names": [
+  "testigen"
+ ],
+ "exit.alice_garden.tea_party.here": "En stig leder bort till ett långt bord dukat för te.",
+ "exit.alice_garden.croquet.names": [
+  "häckvalvet",
+  "hjärtvalvet"
+ ],
+ "exit.alice_garden.croquet.here": "Ett valv i häcken leder ut till krocketplanen.",
+ "exit.tea_party.alice_garden.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.tea_party.alice_garden.here": "Stigen leder tillbaka till trädgården.",
+ "exit.croquet.alice_garden.names": [
+  "tillbaka",
+  "valvet"
+ ],
+ "exit.croquet.alice_garden.here": "Valvet leder tillbaka till trädgården.",
+ "exit.croquet.garden.names": [
+  "genom spegeln",
+  "den höga spegeln",
+  "hem"
+ ],
+ "exit.croquet.garden.here": "Den höga spegeln visar slottsträdgården där hemma.",
+ "exit.bridge.village.names": [
+  "tillbaka",
+  "byvägen"
+ ],
+ "exit.bridge.village.here": "Vägen leder tillbaka till byn.",
+ "exit.bridge.hollow_tree.names": [
+  "över",
+  "över bron",
+  "andra sidan"
+ ],
+ "exit.bridge.hollow_tree.here": "Bron leder över älven.",
+ "exit.hollow_tree.bridge.names": [
+  "tillbaka",
+  "bron"
+ ],
+ "exit.hollow_tree.bridge.here": "Vägen leder tillbaka till bron.",
+ "exit.hollow_tree.chamber1.names": [
+  "ner",
+  "ner i trädet",
+  "hålet"
+ ],
+ "exit.hollow_tree.chamber1.here": "Hålet i trädet leder ner i mörkret.",
+ "exit.hollow_tree.copper_castle.names": [
+  "kopparvägen",
+  "vägen"
+ ],
+ "exit.hollow_tree.copper_castle.here": "En väg leder till ett skinande kopparslott.",
+ "exit.chamber1.hollow_tree.names": [
+  "upp",
+  "tillbaka"
+ ],
+ "exit.chamber1.hollow_tree.here": "Vägen tillbaka upp till trädet.",
+ "exit.chamber1.chamber2.names": [
+  "vidare",
+  "nästa dörr",
+  "nästa"
+ ],
+ "exit.chamber1.chamber2.here": "En dörr leder vidare till nästa kammare.",
+ "exit.chamber2.chamber1.names": [
+  "tillbaka"
+ ],
+ "exit.chamber2.chamber1.here": "Dörren tillbaka till den första kammaren.",
+ "exit.chamber2.chamber3.names": [
+  "vidare",
+  "nästa dörr",
+  "nästa"
+ ],
+ "exit.chamber2.chamber3.here": "En dörr leder vidare till nästa kammare.",
+ "exit.chamber3.chamber2.names": [
+  "tillbaka"
+ ],
+ "exit.chamber3.chamber2.here": "Dörren tillbaka till den andra kammaren.",
+ "exit.copper_castle.hollow_tree.names": [
+  "tillbaka",
+  "bort"
+ ],
+ "exit.copper_castle.hollow_tree.here": "Vägen leder tillbaka till det ihåliga trädet.",
+ "exit.cloudtop.garden.names": [
+  "ner",
+  "klättra ner",
+  "nerför bönstjälken"
+ ],
+ "exit.cloudtop.garden.here": "Bönstjälken leder tillbaka ner till slottsträdgården.",
+ "exit.cloudtop.giant_gate.names": [
+  "molnvägen",
+  "den vita vägen"
+ ],
+ "exit.cloudtop.giant_gate.here": "Den vita vägen leder bort till jättens slott.",
+ "exit.giant_gate.cloudtop.names": [
+  "tillbaka",
+  "vägen"
+ ],
+ "exit.giant_gate.cloudtop.here": "Vägen leder tillbaka till bönstjälken.",
+ "exit.giant_gate.giant_kitchen.names": [
+  "in",
+  "innanför",
+  "genom porten"
+ ],
+ "exit.giant_gate.giant_kitchen.here": "Den jättestora porten leder innanför.",
+ "exit.giant_kitchen.giant_gate.names": [
+  "ut",
+  "tillbaka"
+ ],
+ "exit.giant_kitchen.giant_gate.here": "Vägen ut till porten.",
+ "exit.giant_kitchen.giant_hall.names": [
+  "saldörren",
+  "den stora dörren"
+ ],
+ "exit.giant_kitchen.giant_hall.here": "En jättedörr leder in till jättens sal.",
+ "exit.giant_hall.giant_kitchen.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.giant_hall.giant_kitchen.here": "Dörren leder tillbaka till köket.",
+ "exit.harbor.village.names": [
+  "tillbaka",
+  "byvägen"
+ ],
+ "exit.harbor.village.here": "Vägen leder tillbaka upp till byn.",
+ "exit.harbor.beach.names": [
+  "sanden",
+  "strandstigen"
+ ],
+ "exit.harbor.beach.here": "En stig längs kusten leder till stranden.",
+ "exit.harbor.city.names": [
+  "stadsporten",
+  "stadsvägen"
+ ],
+ "exit.harbor.city.here": "Vägen leder till kejsarens stad.",
+ "exit.beach.harbor.names": [
+  "tillbaka"
+ ],
+ "exit.beach.harbor.here": "Strandstigen leder tillbaka till hamnen.",
+ "exit.beach.sea_cave.names": [
+  "i havet",
+  "ut i vattnet",
+  "havet",
+  "under vattnet"
+ ],
+ "exit.beach.sea_cave.here": "Vågorna rullar in. Någonstans långt där nere ligger havshäxans grotta.",
+ "exit.sea_cave.beach.names": [
+  "upp",
+  "tillbaka"
+ ],
+ "exit.sea_cave.beach.here": "Långt uppe glittrar ljuset på vågorna.",
+ "exit.city.harbor.names": [
+  "tillbaka",
+  "hamnvägen"
+ ],
+ "exit.city.harbor.here": "Vägen leder tillbaka till hamnen.",
+ "exit.city.desert.names": [
+  "ökenporten",
+  "ökenvägen"
+ ],
+ "exit.city.desert.here": "En port i stadsmuren öppnar sig mot öknen.",
+ "exit.desert.city.names": [
+  "tillbaka",
+  "staden"
+ ],
+ "exit.desert.city.here": "Stadsmurarna dallrar bakom dig.",
+ "exit.desert.aladdin_cave.names": [
+  "in",
+  "grottan",
+  "sanddynen"
+ ],
+ "exit.desert.aladdin_cave.here": "En grotta öppnar sig i sidan av en sanddyn.",
+ "exit.aladdin_cave.desert.names": [
+  "ut",
+  "tillbaka"
+ ],
+ "exit.aladdin_cave.desert.here": "Vägen ut till öknen.",
+ "say.apples_fall": "Du skakar äppelträdet, och äpplena regnar ner. \"Tack!\" suckar grenarna.",
+ "say.balcony_locked": "\"Inte än,\" säger kungen. \"Ge mig först alla tre skatterna: Spegeln, Elddonet och Guldgåsen.\"",
+ "say.ball_taken": "Du plockar upp guldkulan. \"Behåll den,\" säger Rapunzel. \"Någon glömde den här. Något med en groda.\"",
+ "say.beans_grow": "Du trycker ner bönorna i den mjuka jorden. Marken mullrar – och med ett knak och ett brak skjuter en jättelik bönstjälk upp mot himlen, högre och högre, tills den försvinner i molnen!",
+ "say.beds_shaken": "Du skakar täckena ut genom fönstret så att fjädrarna flyger – och nere i världen börjar det snöa. \"Vilken bra hjälpreda du är,\" säger Mor Hulda, och när du kliver tillbaka genom dörren regnar det guld omkring dig.",
+ "say.book_read": "Du bläddrar i sidorna. \"Det var en gång ...\" – sedan försvinner orden. Över en tom sida har någon klottrat: \"Tillhör Molnriket.\" Berättelserna måste räddas!",
+ "say.cant_breathe": "Du kan inte gå ut i havet. Du behöver något att andas med.",
+ "say.cat_1": "\"Vi är alla galna här,\" säger flinet i luften. \"Jag är galen. Du är galen.\" \"Hur vet du att jag är galen?\" \"Det måste du vara, annars hade du inte kommit hit.\"",
+ "say.cat_2": "Flinet svävar bredvid dig. \"Om du inte vet vart du ska, spelar det ingen roll vilken väg du tar.\"",
+ "say.cat_3": "\"Konstigare och konstigare,\" säger Cheshirekattens flin.",
+ "say.cat_4": "Cheshirekatten dyker upp med svansen först. \"Drottningen vill ha ditt huvud,\" säger den glatt. \"Hon vill ha allas.\"",
+ "say.cat_queen": "Ett flin dyker upp i luften, och sedan resten av en katt. \"Du vill nog ha drottningens spegel,\" säger Cheshirekatten. \"Men akta dig för rosorna. Hon hatar vita rosor.\" Sedan bleknar katten bort, och bara flinet blir kvar.",
+ "say.cook_cake": "\"Åh, Emkay!\" säger kokerskan. \"Vill du ta med den här honungskakan till mormor i skogen? Rödluvan kom aldrig och hämtade den.\" Hon ställer en honungskaka på bordet.",
+ "say.daughter_name": "Du viskar namnet du hörde i skogen. Mjölnarens dotter hoppar upp: \"Heter du kanske ... Rumpelstiltskin?\" Med ett tjut dyker en liten gubbe upp, stampar så hårt i golvet att foten går igenom, och är borta. Där han stod ligger en rulle guldtråd.",
+ "say.daughter_sad": "\"Han spinner halm till guld åt mig,\" snyftar mjölnarens dotter, \"men nu vill han ha allt. Om jag bara visste vad han heter!\"",
+ "say.dog1_blocks": "Hunden med ögon stora som tekoppar morrar. Den släpper inte förbi dig.",
+ "say.dog1_calm": "Du breder ut förklädet. Hunden med ögon stora som tekoppar hoppar upp på det, rullar ihop sig och viftar på svansen.",
+ "say.dog2_blocks": "Hunden med ögon stora som kvarnhjul morrar. Den släpper inte förbi dig.",
+ "say.dog2_calm": "Du breder ut förklädet. Hunden med ögon stora som kvarnhjul lägger sig på det och suckar lyckligt.",
+ "say.dog3_calm": "Du breder ut förklädet. Hunden med ögon stora som Rundetårn tittar länge på dig – sedan lägger den sig på förklädet och vilar huvudet på tassarna.",
+ "say.door_tiny": "Dörren är alldeles för liten för dig. Du skulle inte ens få in armen.",
+ "say.drink_me": "Du dricker ur den lilla flaskan. Den smakar körsbärspaj, vaniljkräm och rostat bröd – och du krymper och krymper, tills du inte är större än den pyttelilla dörren.",
+ "say.duckling_swan": "Du tittar på den fula ankungens spegelbild i vattnet. \"Titta,\" säger du. Ankungen tittar – och ser en vacker vit svan. Den sträcker på sin långa hals och flyger bort till de andra.",
+ "say.emperor_truth": "Alla hyllar kejsarens nya kläder. Du tittar noga – och eftersom du är en ärlig robot säger du vad du ser: \"Men han har ju ingenting på sig!\" Tystnad. Sedan skrattar en liten pojke, och sedan skrattar alla. Kejsaren rodnar, men håller huvudet högt och marscherar vidare.",
+ "say.forest_dark": "Den mörka skogen är kolsvart. Du går inte in där utan ljus.",
+ "say.gate_shut": "Porten är alldeles för stor för att öppna. Du knackar, men ingen svarar.",
+ "say.genie": "Du gnuggar lampan. Rök väller ut, och en jättelik blå ande far ut ur pipen. \"Tre önskningar, herre!\" \"Jag önskar att du var fri,\" säger du. Anden stirrar på dig – sedan skrattar den och skrattar och flyger bort över dynerna och ropar: \"Fri! Det är det ingen som någonsin önskar!\"",
+ "say.giant_sleeps": "Du knäpper på havsharpan. Musiken fyller salen som vågor mot stranden. Jätten gäspar ... och gäspar ... och hans huvud faller ner på bordet med en duns. Han snarkar som åska.",
+ "say.girl_bread": "Du ger den lilla flickan med svavelstickorna det varma brödet. Hon kramar det, och för första gången ler hon. \"Då behöver jag inte tända fler svavelstickor i kväll,\" säger hon. I den gamla sagan frös hon – men inte i den här.",
+ "say.glass_dull": "Du ser bara dig själv i spegeln. Det saknas något som kan få den att fungera.",
+ "say.glass_home": "Du kliver ut ur den gamla spegeln på trädgårdsmuren, hemma i slottsträdgården igen. Berättarspegeln är i säkert förvar hos dig.",
+ "say.goat_troll": "Du släpper getabocken. Den sänker sina lockiga horn och rusar över bron. Tripp, trapp, tripp, trapp – BOM! Trollet flyger genom luften och landar långt ute i älven. Bocken mumsar gräs på andra sidan och vägrar komma tillbaka.",
+ "say.goose_stuck": "\"FI-FA-FO-FUM!\" vrålar jätten och dunkar näven i bordet. Du hoppar bakåt. Gåsen stannar där den är.",
+ "say.goose_taken": "Du öppnar den gyllene buren och lyfter ut Guldgåsen. Hon sätter sig nöjt till rätta i dina armar. Från hörnet hörs en rasande röst: \"Det är MIN gås! Jag har köpt den! Jag har kvitto!\" – men jätten bara snarkar.",
+ "say.hair_down": "\"Rapunzel, Rapunzel, släpp ner ditt hår!\" ropar du. Och ner kommer en lång gyllene fläta, ända ner till marken.",
+ "say.hans_1": "Klumpige Hans snubblar på sin egen sladd. \"Det går bra! Det går bra!\"",
+ "say.hans_2": "\"Pappa säger att jag ska bli kung en dag,\" säger Klumpige Hans. \"Men jag kan inte ens vända min skärm rätt.\"",
+ "say.hans_3": "\"Alla kallar mig Klumpige Hans,\" säger han. \"Men i den gamla sagan vann Hans till slut. Eller hur?\"",
+ "say.hans_4": "Klumpige Hans skärm visar ett snurrande hjul en stund. \"Förlåt. Tänker.\"",
+ "say.hans_5": "\"Du kan allt, Emkay,\" säger Klumpige Hans. \"Jag kan bara konstiga saker. Men konstiga saker är nyttiga ibland!\"",
+ "say.hans_clog": "\"Och här är en gammal träsko!\" säger Klumpige Hans stolt. \"Den har inget ovanläder, men den flyter jättebra. Jag provade den i vallgraven. Och sedan ramlade jag i.\"",
+ "say.hans_crow": "Klumpige Hans rotar i fickorna. \"Jag har hittat en kråka också! Alla säger att den är till ingen nytta. Den kan bara ett ord.\" En kråka flaxar upp på brunnskanten. \"Kra!\"",
+ "say.hans_goat": "\"Åh! Emkay!\" Klumpige Hans skärm lyser upp. Han snubblar fram och ramlar nästan i brunnen. \"Ska du ut på äventyr? Ta min getabock! Ingen annan vill ha den. Den stångar allt.\"",
+ "say.hans_more": "\"Jag har lite lera också,\" säger Klumpige Hans, \"men det är nog bäst att du inte får den.\"",
+ "say.hatter_crow": "Du håller upp kråkan. \"Kra!\" säger kråkan. Hattmakaren stirrar på den. \"En korp! En korp som ett skrivbord – för att båda två ... kra! Kra!\" Han skrattar så mycket att han ramlar av stolen. \"Här, en present,\" flämtar han och skjuter en burk röd färg över bordet. Kråkan sätter sig på hans hatt och stannar där.",
+ "say.hedge_opens": "Medan du tittar på häcken slår knopparna ut till hundra rosor, och törnet drar sig undan. Hundra år har gått. Någonstans där inne gäspar ett helt slott och vaknar – och någon ropar att gröten har kallnat.",
+ "say.hen_look": "Hönan värper ett guldägg, tittar på det och gäspar. \"Bry dig inte,\" kluckar hon. \"Det är gåsen du ska ha.\"",
+ "say.hint_balcony": "Ta de tre skatterna till tronsalen och gå ut på balkongen!",
+ "say.hint_beans": "Guldgåsen är uppe i molnen. Du behöver något som växer väldigt högt.",
+ "say.hint_bottle": "I dörrarnas sal: ta flaskan och använd den.",
+ "say.hint_cloth": "I havshäxans grotta, använd tyget på havshäxan.",
+ "say.hint_crow": "Hattmakaren har en gåta: varför är en korp som ett skrivbord?",
+ "say.hint_crow_2": "Klumpige Hans har mer i fickorna. Titta på honom igen.",
+ "say.hint_dark": "Den mörka skogen är kolsvart.",
+ "say.hint_dogs": "Tre hundar vaktar kamrarna under trädet.",
+ "say.hint_dogs_2": "Använd förklädet på varje hund.",
+ "say.hint_giant": "Jätten vaktar gåsen. Du behöver något som får honom att somna.",
+ "say.hint_goat": "Det finns ett troll under bron vid älven. Troll är rädda för getabockar.",
+ "say.hint_goat_2": "Klumpige Hans har en getabock. Titta på Klumpige Hans på slottsgården.",
+ "say.hint_gold": "Snälla Mor Hulda bor på brunnens botten.",
+ "say.hint_goose": "Ta gåsen medan jätten sover.",
+ "say.hint_harp": "I jättens sal, använd harpan på jätten.",
+ "say.hint_hatter": "Hattmakaren skulle älska ett svar på sin gåta.",
+ "say.hint_hatter_2": "Vid tekalaset, säg: använd kråkan på hattmakaren.",
+ "say.hint_holle": "I Mor Huldas stuga: använd täckena. (En liten gubbe i skogen vet ett annat sätt att få något gyllene.)",
+ "say.hint_lantern": "Smeden i byn har en lykta.",
+ "say.hint_mermaid": "Den lilla sjöjungfrun vid stranden har förlorat sin röst. Titta på henne.",
+ "say.hint_mirror": "Titta på drottningen, ta spegeln och gå hem genom den höga spegeln.",
+ "say.hint_plant": "Trollbönor behöver god jord.",
+ "say.hint_plant_2": "I slottsträdgården, använd bönorna på bönlandet.",
+ "say.hint_queen": "Nu är Hjärter Dam kanske på bättre humör.",
+ "say.hint_rabbit": "Följ den vita kaninen – den bor under en gammal ek i den mörka skogen.",
+ "say.hint_rope": "Den gamle mannen i byn säljer trollbönor – för något gyllene. Guld finns på brunnens botten.",
+ "say.hint_roses": "Hjärter Dam hatar vita rosor.",
+ "say.hint_roses_2": "I Underlandets trädgård, säg: använd färgen på rosorna.",
+ "say.hint_seawitch": "Havshäxan har sjöjungfruns röst. Hon skulle göra vad som helst för fina kläder.",
+ "say.hint_seller": "I byn, använd guldet på bönförsäljaren.",
+ "say.hint_shell": "Använd snäckskalet på den lilla sjöjungfrun.",
+ "say.hint_start": "Kungen behöver tre skatter: Berättarspegeln, Elddonet och Guldgåsen.",
+ "say.hint_tailors": "Titta på skräddarna i kejsarens stad.",
+ "say.hint_tinderbox": "Ta elddonet i den tredje kammaren.",
+ "say.hint_treasures": "Börja på slottet. Besök Klumpige Hans på slottsgården och smedjan i byn.",
+ "say.hint_troll": "Trollet under bron släpper inte förbi dig.",
+ "say.hint_troll_2": "Vid bron, säg: använd getabocken på trollet.",
+ "say.hint_well": "Ta repet i smedjan och använd repet på brunnen på slottsgården.",
+ "say.hint_wife": "Titta på jättens fru vid porten.",
+ "say.hint_witch": "Häxan vid det ihåliga trädet vill ha något ur trädet.",
+ "say.hint_witch_2": "Titta på häxan vid det ihåliga trädet.",
+ "say.king_1": "\"När jag var ung,\" säger kungen, \"var mina ögon de klaraste i landet.\" Hans pixlar fladdrar.",
+ "say.king_2": "\"Hans menar väl,\" suckar kungen. \"Han snubblar bara på saker. Mest på sig själv.\"",
+ "say.king_3": "\"Lita inte på Fursten från Molnriket,\" säger kungen. \"Han lovar allt och behåller allt själv.\"",
+ "say.king_look": "Kung Mark den Förstes pixelögon blinkar. \"Tre skatter, Emkay. Spegeln ligger där allt är upp och ner. Elddonet ligger under ett ihåligt träd. Och Gåsen – Gåsen är uppe i molnen.\"",
+ "say.mermaid_pearl": "Den lilla sjöjungfrun kan inte prata, men hon tittar på dig, sedan på havet, och pekar på sin hals. Hon trycker en pärla i din hand och pekar ner i djupet: havshäxans grotta.",
+ "say.mermaid_sings": "Du ger snäckskalet till den lilla sjöjungfrun. Hon håller det mot läpparna – och hennes röst kommer tillbaka, klar som en klocka. Hon sjunger av glädje, och vågorna sjunger med. Sedan ger hon dig en gyllene harpa från havets botten. \"Dess musik får alla att somna,\" säger hon. \"Till och med jättar.\"",
+ "say.no_beanstalk": "Du kan inte klättra upp i himlen – inte utan något att klättra i.",
+ "say.oven_bread": "\"Ta ut oss, ta ut oss!\" ropar bröden. Du öppnar ugnen och lyfter ut dem i gräset, gyllene och färdiga.",
+ "say.pea_found": "Du kryper in under de tjugo madrasserna. Längst ner ligger en enda ärta! Inte konstigt att den förra prinsessan sov så dåligt.",
+ "say.prince_1": "\"Varför ha dina berättelser hemma,\" säger Fursten från Molnriket, \"när jag kan förvara dem åt dig? För en liten månadsavgift.\"",
+ "say.prince_2": "\"Skriv under här,\" säger Furstens lena röst. \"Och här. Och här. Läs det inte, det är tråkigt.\"",
+ "say.prince_3": "\"Jag vill bara lyssna,\" säger Fursten. \"På allt. Hela tiden.\"",
+ "say.prince_4": "\"Gamle kung Mark är föråldrad,\" säger Fursten. \"Uppgradera till mig!\"",
+ "say.prince_bridge": "Ett gyllene sken fladdrar i hörnet, och en len röst säger: \"God eftermiddag. Jag är Fursten från Molnriket. Det där trollet arbetar för mig. Ska vi säga tio berättelser i månaden, så släpper jag förbi dig?\"",
+ "say.prince_hello": "Det gyllene skenet lyser upp. \"Välkommen till Molnriket!\" säger Fursten. \"Allt här uppe är mitt. Gåsen, harpan, berättelserna. Du får gärna titta. Att titta kostar extra.\"",
+ "say.princess_free": "Du slår eld med elddonet – en, två, tre gånger. Vips! De tre hundarna kommer skuttande, slår upp kopparportarna på vid gavel, och prinsessan går ut i solskenet. \"Fri!\" skrattar hon.",
+ "say.queen_angry": "\"Vita rosor!\" skriker Hjärter Dam och pekar på trädgården. \"Av med huvudet på dem! Av med huvudet på allihop!\" Hon vill inte prata om något annat.",
+ "say.queen_mirror": "Hjärter Dam ser de röda rosorna och ler för första gången på hundra år. \"Underbart! Underbart! Du ska få ett pris.\" Hon kastar en spegel i gräset. \"Den visar sanningen. Jag tål den inte.\"",
+ "say.rabbit_look": "Den vita kaninen tittar på sin klocka. \"Åh nej! Åh nej! Jag kommer för sent!\" piper den och dyker ner i hålet. Någonstans dyker ett flin upp i luften, utan katt: \"Följ kaninen. Det gör alla.\"",
+ "say.redcap_lost": "\"Jag skulle till mormor,\" säger Rödluvan, \"och så ramlade jag ner i ett hål och de gav mig te.\" Du berättar vägen hem för henne. Hon tackar och skuttar iväg för att hitta rätt saga.",
+ "say.rope_tied": "Du knyter fast repet i brunnen och låter det falla ner i mörkret. Det är långt nog – precis.",
+ "say.roses_painted": "Du hjälper spelkorten att måla de vita rosorna röda. På ett ögonblick är varenda buske röd som eld. \"Räddade!\" viskar korten.",
+ "say.rumpel_song": "Den lilla gubben dansar runt elden och sjunger: \"I dag jag bakar, i morgon jag brygger, och sedan tar jag mjölnardotterns spinnrock! Å, vad bra att ingen vet att Rumpelstiltskin är mitt namn!\" Det namnet kommer du ihåg.",
+ "say.seawitch_cloth": "Du rullar ut det osynliga tyget. Havshäxans ögon blir jättestora. \"Världens finaste tyg! Bara de kloka kan se det – och jag kan se det!\" Hon rycker åt sig det och ger dig det sjungande snäckskalet. \"Ta den fåniga rösten. Jag har något bättre nu.\"",
+ "say.seller_gold": "Den gamle mannen biter i ett mynt, nickar och häller ut en handfull bönor på fontänens kant. \"Plantera dem i god jord,\" viskar han. \"Och håll i dig ordentligt.\"",
+ "say.seller_look": "\"Trollbönor,\" viskar den gamle mannen. \"Trollbönor för något gyllene. Vad som helst gyllene.\"",
+ "say.seller_thread": "Den gamle mannen låter guldtråden glida mellan fingrarna och ler. \"Spunnet guld! Det duger.\" Han häller ut en handfull bönor på fontänens kant.",
+ "say.snow_wakes": "Du böjer dig över glaskistan – och stöter till den med armbågen. Kistan gungar, äppelbiten hoppar ut ur Snövits hals, och hon slår upp ögonen. De sju dvärgarna börjar genast sjunga.",
+ "say.tailors_cloth": "\"Ah, en kund med smak!\" säger skräddarna. \"Ta en rulle av vårt finaste tyg. Bara de kloka kan se det.\" De ger dig en tom rulle och blinkar åt varandra.",
+ "say.thumbelina_boat": "Du sätter den gamla träskon i vattnet. Tummelisa hoppar i, vinden fyller ett blad som segel, och hon seglar skrattande iväg mot de varma länderna. \"Hälsa Klumpige Hans och tacka från mig!\" ropar hon.",
+ "say.tinderbox_stuck": "Den stora hunden morrar, djupt nere i bröstet. Du låter elddonet ligga.",
+ "say.tinderbox_taken": "Du plockar upp det gamla elddonet. När du klättrar upp igen hör du häxan muttra: \"Låt henne behålla det. Det gjorde ändå aldrig som jag ville.\"",
+ "say.tower_high": "Tornet har ingen dörr och inga trappor. Bara fönstret, högt, högt uppe.",
+ "say.troll_blocks": "\"Vem är det som trippar på min bro?\" vrålar trollet och spärrar vägen. Du kommer inte förbi.",
+ "say.well_deep": "Brunnen är alldeles för djup för att klättra ner i utan rep.",
+ "say.wife_lets_in": "\"Åh, en liten en!\" säger jättens fru. \"Skynda dig in innan min man känner lukten av dig. Han är på uruselt humör – Fursten har satt honom att vakta den där gåsen dag och natt.\" Hon öppnar den jättestora porten precis tillräckligt.",
+ "say.witch_apron": "\"Vilken snäll robot,\" kraxar häxan och kastar ner sitt blå förkläde framför dina fötter. \"Bred ut det och sätt hundarna på det. Då biter de dig inte.\"",
+ "say.witch_bone": "När häxan sträcker in handen i buren för att känna på Hans finger håller du fram det långa smala benet i stället. \"Fortfarande alldeles för mager!\" ropar hon och stampar iväg efter mer socker. Medan hon är borta smiter Hans och Greta ut ur buren och springer hem, hand i hand.",
+ "say.wolf_cake": "Du håller fram honungskakan. Vargen slukar den i en tugga – och en till, och en till – och somnar tungt och snarkar. Garderobsdörren knarrar upp, och ut kliver den riktiga mormor. \"Tack, kära du! Var har mitt barnbarn tagit vägen?\""
+}
