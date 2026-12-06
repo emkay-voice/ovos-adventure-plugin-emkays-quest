@@ -38,6 +38,8 @@ Christian Andersen's story, his useless things turn out to be exactly what you n
 
 ## Play
 
+Installing this adventure installs [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure) too, which plays it.
+
 Install it next to `ovos-skill-adventure`, and say:
 
 ```
