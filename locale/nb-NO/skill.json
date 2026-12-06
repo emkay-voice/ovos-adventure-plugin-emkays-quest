@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkays Eventyr",
+  "description": "Gamle kong Mark den Første holder på å slukne, og eventyrene i Fortelleland blander seg sammen. Unge Emkay må finne de tre skattene før den siste siden i den store eventyrboka blir blank.",
+  "examples": [
+    "spill Emkays Eventyr",
+    "se på kongen",
+    "gå til riddersalen",
+    "gå til kjøkkenet",
+    "hjelp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spill"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Recerca d'Emkay",
+  "description": "El vell rei Mark Primer s'està apagant a poc a poc, i els contes del País dels Contes s'estan embolicant. La jove Emkay ha de trobar els tres tresors abans que l'última pàgina del gran llibre de contes quedi en blanc.",
+  "examples": [
+    "juga a La Recerca d'Emkay",
+    "mira el rei",
+    "ves al gran saló",
+    "ves a la cuina",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "joc"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkay's Quest",
+  "description": "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Young Emkay must find the three treasures before the last page of the great storybook goes blank.",
+  "examples": [
+    "play Emkay's Quest",
+    "look at the king",
+    "go to the great hall",
+    "go to the kitchen",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

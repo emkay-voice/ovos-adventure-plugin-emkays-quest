@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkayren Bilaketa",
+  "description": "Mark Lehena errege zaharra pixkanaka itzaltzen ari da, eta Ipuinen Herrialdeko ipuinak nahasten ari dira. Emkay gazteak hiru altxorrak aurkitu behar ditu ipuin liburu handiaren azken orria zuri geratu baino lehen.",
+  "examples": [
+    "jolastu Emkayren Bilaketa",
+    "begiratu erregea",
+    "joan areto nagusira",
+    "joan sukaldera",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

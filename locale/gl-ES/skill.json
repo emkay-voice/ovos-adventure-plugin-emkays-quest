@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A Procura de Emkay",
+  "description": "O vello rei Mark Primeiro estase apagando pouco a pouco, e os contos do País dos Contos estanse enguedellando. A nova Emkay debe atopar os tres tesouros antes de que a última páxina do gran libro de contos quede en branco.",
+  "examples": [
+    "xoga a A Procura de Emkay",
+    "mira o rei",
+    "vai ao gran salón",
+    "vai á cociña",
+    "axuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "xogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

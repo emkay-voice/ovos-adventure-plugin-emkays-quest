@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkays Avontuur",
+  "description": "De oude koning Mark de Eerste dooft langzaam uit, en de sprookjes van Sprookjesland raken in de war. De jonge Emkay moet de drie schatten vinden voordat de laatste bladzijde van het grote sprookjesboek leeg is.",
+  "examples": [
+    "speel Emkays Avontuur",
+    "bekijk de koning",
+    "ga naar de ridderzaal",
+    "ga naar de keuken",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

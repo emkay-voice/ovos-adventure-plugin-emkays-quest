@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Ricerca di Emkay",
+  "description": "Il vecchio re Mark Primo si sta lentamente spegnendo, e le fiabe del Paese delle Fiabe si stanno ingarbugliando. La giovane Emkay deve trovare i tre tesori prima che l'ultima pagina del grande libro delle fiabe diventi bianca.",
+  "examples": [
+    "gioca a La Ricerca di Emkay",
+    "guarda il re",
+    "vai al salone",
+    "vai alla cucina",
+    "aiuto"
+  ],
+  "tags": [
+    "emkay",
+    "avventura",
+    "gioco"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

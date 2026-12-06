@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Emkays Abenteuer",
+  "description": "Der alte König Mark der Erste erlischt langsam, und die Märchen im Märchenland geraten durcheinander. Die junge Emkay muss die drei Schätze finden, bevor die letzte Seite des großen Märchenbuchs leer wird.",
+  "examples": [
+    "spiel Emkays Abenteuer",
+    "untersuche den könig",
+    "geh zum rittersaal",
+    "geh in die küche",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

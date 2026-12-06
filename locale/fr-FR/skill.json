@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Quête d'Emkay",
+  "description": "Le vieux roi Mark Premier s'éteint peu à peu, et les contes du Pays des Contes s'emmêlent. La jeune Emkay doit trouver les trois trésors avant que la dernière page du grand livre de contes soit blanche.",
+  "examples": [
+    "joue à La Quête d'Emkay",
+    "regarde le roi",
+    "va à la grande salle",
+    "va à la cuisine",
+    "aide"
+  ],
+  "tags": [
+    "emkay",
+    "aventure",
+    "jeu"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
+  "package_name": "ovos-adventure-plugin-emkays-quest",
+  "pip_spec": "ovos-adventure-plugin-emkays-quest",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "A Jornada de Emkay",
+  "description": "O velho rei Mark Primeiro está se apagando pouco a pouco, e os contos do País dos Contos estão se embaralhando. A jovem Emkay precisa encontrar os três tesouros antes que a última página do grande livro de contos fique em branco.",
+  "examples": [
+    "jogar A Jornada de Emkay",
+    "olhe o rei",
+    "vá para o grande salão",
+    "vá para a cozinha",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "jogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}
