@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#4527A0' width='50' height='50' style='vertical-align:bottom'/> Emkay's Quest
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png' card_color='#4527A0' width='50' height='50' style='vertical-align:bottom'/> Emkay's Quest
 
 **A big fairy-tale adventure: help old King Mark the First keep Storyland's stories free.** A voice
 adventure for [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure), the size of
